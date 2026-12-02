@@ -196,3 +196,27 @@ def french_date(value):
         return datetime(int(match.group(3)), month, int(match.group(1))).strftime("%Y-%m-%d")
     except ValueError:
         return None
+
+
+_ENGLISH_MONTHS = ("january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+                   "november", "december")
+
+
+def year_month(value):
+    """A month and a year written out in English -> 'YYYY-MM': 'February 2022' and 'Oct 2025' are
+    2022-02 and 2025-10 (full month names and their three-letter abbreviations, 'Sept' too, any case,
+    with or without a dot). A bare year (2025, '2025') comes back as '2025'; a value that already
+    starts with 'YYYY-MM' keeps that. None for None, for a text without both parts in that order
+    ('14+ years', '2022 February') and for a word that is no month ('Smarch 2026')."""
+    written = str(value).strip() if isinstance(value, (str, int)) and not isinstance(value, bool) else ""
+    match = re.match(r"^((?:19|20)\d{2})(-(?:0[1-9]|1[0-2]))?(?!\d)", written)
+    if match and (match.group(2) or match.end() == len(written)):
+        return match.group(0)
+    match = re.match(r"^([A-Za-z]{3,9})\.?\s+((?:19|20)\d{2})$", written)
+    if not match:
+        return None
+    word = match.group(1).lower()
+    for number, name in enumerate(_ENGLISH_MONTHS, 1):
+        if word in (name, name[:3]) or (word == "sept" and number == 9):
+            return f"{match.group(2)}-{number:02d}"
+    return None

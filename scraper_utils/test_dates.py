@@ -76,3 +76,12 @@ def test_french_date_reads_a_date_written_out_in_french():
     assert D.french_date("November 18, 2026") is None and D.french_date("novembre 2026") is None
     assert D.french_date("31 février 2026") is None and D.french_date("30 smarch 2026") is None
     assert D.french_date(None) is None and D.french_date(20261118) is None
+
+
+def test_year_month_reads_a_month_and_a_year():
+    assert D.year_month("February 2022") == "2022-02" and D.year_month("Oct 2025") == "2025-10"
+    assert D.year_month("Sept. 2019") == "2019-09" and D.year_month("DEC 2016") == "2016-12" and D.year_month("May 2024") == "2024-05"
+    assert D.year_month(2025) == "2025" and D.year_month("2025") == "2025" and D.year_month("2025-03-17T10:00:00Z") == "2025-03"
+    assert D.year_month("14+ years") is None and D.year_month("2022 February") is None and D.year_month("Smarch 2026") is None
+    assert D.year_month("Marchy 2026") is None and D.year_month("20251") is None
+    assert D.year_month(None) is None and D.year_month("") is None and D.year_month(True) is None
