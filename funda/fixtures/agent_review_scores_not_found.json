@@ -1,0 +1,7 @@
+{
+  "error": true,
+  "url": "https://www.funda.nl/beoordeel-makelaar/api/reviews-bff/api/v1/Wonen/offices/99999999/scores/",
+  "statusCode": 404,
+  "statusMessage": "Reviews API responded with 404",
+  "message": "Reviews API responded with 404"
+}

@@ -1,0 +1,4997 @@
+{
+ "took": 16,
+ "responses": [
+  {
+   "took": 16,
+   "timed_out": false,
+   "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+   },
+   "hits": {
+    "total": {
+     "value": 1515,
+     "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7943236",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+         "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+         "is_primary": true,
+         "logo_id": 204507832,
+         "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+         "name": "Eefje Voogd Makelaardij",
+         "association": "NVM",
+         "id": 24705
+        }
+       ],
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Amstel III/Bullewijk",
+        "city": "Amsterdam",
+        "neighbourhood": "Amstel III deel A/B-Noord",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-hogehilweg",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/amstel-iii-deel-a-b-noord",
+         "amsterdam/wijk-amstel-iii-bullewijk",
+         "1101cd",
+         "1101",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "B117",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "12",
+        "postal_code": "1101CD",
+        "street_name": "Hogehilweg"
+       },
+       "handover_date_range": {
+        "gte": "2026-03-02T00:00:00+01:00"
+       },
+       "object_type": "apartment",
+       "sale_date_range": {
+        "gte": "2024-07-01T00:00:00+02:00",
+        "lte": "2024-07-01T00:00:00+02:00"
+       },
+       "photo_image_id": [
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/12a547ae-727d-4302-ab66-26b9208f95a2",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/53565bb6-dadc-4a68-9485-295c7b54eb73",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/f2893f21-55a9-4e2d-b15d-e9211a47a146",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/7cc07d0b-b2f2-464f-8f52-0a38747a4acc",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/5956ebd1-22d1-42d6-b5da-fa79e53056be",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/3971fe0a-3b22-4bd9-a79e-014eb2d31927",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/9a06b1e0-7b22-47ea-bf7d-3feebe098222",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/2d6e542f-7498-4d55-8a0e-0c1c2a7b022c",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/9938140d-9f3b-418f-8866-cc668083b20c",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/362eb348-7ea9-418f-80f7-9494fcc1e2b4",
+        "valentina_media/226/496/669.jpg",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/5a3295a6-7c05-48d8-9311-6e3c48eddc97",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/b9898e50-7684-4fb6-9fb6-212ae62bdf9b",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/f0724ab3-a173-406e-9767-843e70417513",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/d14d511f-38d9-4ceb-8263-c5065fa74f82",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/253c9ba8-9eda-47cd-ab47-6d545cd57d8f",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/93ac7ed9-710e-4e99-8e36-3932d4e969d0",
+        "valentina_media/226/496/766.jpg",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/26d9af3b-37ea-4c50-8121-fabbb4800356",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/7575ca87-1ab7-4966-ba91-9cd1953e53f7",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/6fe6c1d2-f69e-469a-8fa8-16a1758e5d74",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/4b0da61e-5049-4d1a-bb4a-0848c7b7f4e0",
+        "valentina_media/226/496/769.jpg",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/6f2c7361-953a-4d34-9dfe-497f92e58577",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/9d05d669-c199-49e0-b98f-01098699d105",
+        "valentina_media/226/496/770.jpg",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/4a2252fd-f0dd-41c4-a4c4-5604b15be93e",
+        "valentina_media/226/496/774.jpg",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/11d65923-9ec1-4531-bdc2-929cc603ada5",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/62232169-6dc2-49fc-ab15-6902b06761c9",
+        "valentina_media/226/496/776.jpg",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/21023c38-7fe3-42c6-9842-0b9d4c4e2d74",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/2aac54f9-ac23-4140-924a-ec081d78a99e",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/7e9bbb4f-2454-4547-8133-dd9ad472c86a",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/6a22733a-602f-4483-bcf5-d72b40d68f46",
+        "valentina_media/226/496/779.jpg",
+        "valentina_media/226/496/780.jpg",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/377076da-0031-4fec-ad0a-0ec97a48421b",
+        "tiara-media/8d7a4349-1d58-4e8c-afac-44ffbf969b04/8c8c045f-7336-456c-aa49-1b5081dc84de",
+        "valentina_media/226/496/781.jpg"
+       ],
+       "energy_label": "A+++",
+       "project": {
+        "agent": [
+         {
+          "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+          "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+          "is_primary": true,
+          "logo_id": 204507832,
+          "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+          "name": "Eefje Voogd Makelaardij",
+          "association": "NVM",
+          "id": 24705
+         }
+        ],
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Amstel III/Bullewijk",
+         "city": "Amsterdam",
+         "neighbourhood": "Amstel III deel A/B-Noord",
+         "house_number_suffix": "C26",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "3",
+         "postal_code": "1101DA",
+         "street_name": ""
+        },
+        "in_preparation_date_range": {
+         "lte": "2024-07-01T00:00:00+02:00"
+        },
+        "handover_date_range": {
+         "gte": "2026-03-02T00:00:00+01:00"
+        },
+        "sale_date_range": {
+         "gte": "2024-07-01T00:00:00+02:00",
+         "lte": "2024-07-01T00:00:00+02:00"
+        },
+        "photo_image_id": [
+         "tiara-media/b1b6fb3c-4fc0-4c9d-a8ac-0a4dfdfc588c/2bd343d1-7623-4ae5-b9e7-a900b1be2abf",
+         "valentina_media/218/477/326.jpg",
+         "tiara-media/b1b6fb3c-4fc0-4c9d-a8ac-0a4dfdfc588c/642c87d3-7e06-412c-9b42-54bd08225532",
+         "tiara-media/b1b6fb3c-4fc0-4c9d-a8ac-0a4dfdfc588c/4251d0b9-bbd9-46d5-8a3c-87e82ef8cffb",
+         "tiara-media/b1b6fb3c-4fc0-4c9d-a8ac-0a4dfdfc588c/7c5e08cd-ea7d-465b-8e7a-c1e4270d365f",
+         "valentina_media/226/276/191.jpg",
+         "valentina_media/226/276/190.jpg",
+         "valentina_media/226/276/192.jpg",
+         "valentina_media/218/477/321.jpg",
+         "valentina_media/226/276/183.jpg",
+         "valentina_media/226/276/184.jpg",
+         "valentina_media/226/276/185.jpg",
+         "valentina_media/226/276/187.jpg",
+         "valentina_media/226/276/188.jpg",
+         "valentina_media/192/803/986.jpg",
+         "valentina_media/192/803/982.jpg",
+         "valentina_media/192/803/989.jpg",
+         "valentina_media/192/803/979.jpg",
+         "valentina_media/225/266/126.jpg",
+         "valentina_media/225/266/127.jpg",
+         "valentina_media/226/276/193.jpg",
+         "valentina_media/226/276/194.jpg",
+         "valentina_media/226/276/195.jpg",
+         "valentina_media/226/276/196.jpg",
+         "valentina_media/192/804/007.jpg",
+         "tiara-media/b1b6fb3c-4fc0-4c9d-a8ac-0a4dfdfc588c/e0fa9266-c3f1-49ab-859c-a6729469ca54",
+         "tiara-media/b1b6fb3c-4fc0-4c9d-a8ac-0a4dfdfc588c/b1ca64b7-a7a3-49cb-81b0-477fbedc1efd"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 63,
+         "lte": 165
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-spot-amsterdam-scarlet/43549030/",
+        "price": {
+         "selling_price": [
+          425000,
+          769000
+         ],
+         "selling_price_range": {
+          "gte": 425000,
+          "lte": 769000
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "SPOT Amsterdam | Scarlet",
+        "construction_date_range": {
+         "gte": "2022-07-11T00:00:00+02:00",
+         "lte": "2026-03-02T00:00:00+01:00"
+        },
+        "id": 7194677,
+        "tiny_id": "43549030",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "04ac5b21-4822-4217-bc4f-6976afd79c57",
+          "open_house_date_range": {
+           "gte": "2025-05-09T12:00:00+02:00",
+           "lte": "2025-05-09T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-05-09T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "0bcaf19e-4f53-4901-8e5c-fa21d0a35304",
+          "open_house_date_range": {
+           "gte": "2025-07-18T12:00:00+02:00",
+           "lte": "2025-07-18T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-07-18T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "0c82952e-b859-442c-ba0b-ca6ef084287f",
+          "open_house_date_range": {
+           "gte": "2025-11-21T12:00:00+01:00",
+           "lte": "2025-11-21T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-11-21T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "189f39ab-363d-4215-9cec-2e20b9604972",
+          "open_house_date_range": {
+           "gte": "2025-08-29T12:00:00+02:00",
+           "lte": "2025-08-29T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-08-29T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "1e512bae-d571-4467-a389-283f0b107efc",
+          "open_house_date_range": {
+           "gte": "2025-06-06T12:00:00+02:00",
+           "lte": "2025-06-06T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-06-06T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "2013fa19-49ad-44a2-8f28-495ea6854177",
+          "open_house_date_range": {
+           "gte": "2025-03-14T12:00:00+01:00",
+           "lte": "2025-03-14T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-03-14T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "43ca541e-8d84-4143-aa67-8d98827a4a23",
+          "open_house_date_range": {
+           "gte": "2025-06-20T12:00:00+02:00",
+           "lte": "2025-06-20T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-06-20T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "50808e6e-a51e-4eac-a05d-dd3ac35b3907",
+          "open_house_date_range": {
+           "gte": "2025-01-31T15:00:00+01:00",
+           "lte": "2025-01-31T17:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-01-31T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "59248160-19b6-4949-beb6-1fc604e6d723",
+          "open_house_date_range": {
+           "gte": "2025-08-01T12:00:00+02:00",
+           "lte": "2025-08-01T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-08-01T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "62f067a7-cd1b-4661-80cb-bac7464bae92",
+          "open_house_date_range": {
+           "gte": "2025-10-10T12:00:00+02:00",
+           "lte": "2025-10-10T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-10-10T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "70b5a9c5-db0f-4748-8ddc-0d3bda63ea02",
+          "open_house_date_range": {
+           "gte": "2025-11-07T12:00:00+01:00",
+           "lte": "2025-11-07T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-11-07T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "7e93f8e7-e45f-46ae-8c12-0d08ea37fc96",
+          "open_house_date_range": {
+           "gte": "2025-10-04T11:00:00+02:00",
+           "lte": "2025-10-04T15:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-10-04T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "8a526b4d-4bde-408b-8b3a-2532f5c25a07",
+          "open_house_date_range": {
+           "gte": "2025-08-15T12:00:00+02:00",
+           "lte": "2025-08-15T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-08-15T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "b9ef53c5-208b-4607-adbe-d8b27a7ee19f",
+          "open_house_date_range": {
+           "gte": "2025-04-05T11:00:00+02:00",
+           "lte": "2025-04-05T15:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-04-05T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "cc562812-d408-4ce5-a9e6-3d9400c4a4be",
+          "open_house_date_range": {
+           "gte": "2025-07-04T12:00:00+02:00",
+           "lte": "2025-07-04T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-07-04T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "d3a9433a-d88d-4567-97cb-1074d5b71ea3",
+          "open_house_date_range": {
+           "gte": "2025-09-26T12:00:00+02:00",
+           "lte": "2025-09-26T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-09-26T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "05a6c6ed-55e7-4524-b85a-3133102a023e",
+          "open_house_date_range": {
+           "gte": "2025-12-19T12:00:00+01:00",
+           "lte": "2025-12-19T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-12-19T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "0a801b41-da4b-4e60-933f-9864e3e611af",
+          "open_house_date_range": {
+           "gte": "2025-09-12T12:00:00+02:00",
+           "lte": "2025-09-12T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-09-12T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "10f5af20-9379-4dc0-9174-d0b8265b7c10",
+          "open_house_date_range": {
+           "gte": "2026-02-13T12:00:00+01:00",
+           "lte": "2026-02-13T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-02-13T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "2280241f-d8df-4c1b-871a-5d9028e2c04b",
+          "open_house_date_range": {
+           "gte": "2025-12-05T12:00:00+01:00",
+           "lte": "2025-12-05T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-12-05T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "2779984d-27f1-4c3b-b6d5-db9330e988f9",
+          "open_house_date_range": {
+           "gte": "2026-01-30T12:00:00+01:00",
+           "lte": "2026-01-30T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-01-30T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "3aa03331-7b83-4fec-9133-92cf4d104420",
+          "open_house_date_range": {
+           "gte": "2026-02-14T10:00:00+01:00",
+           "lte": "2026-02-14T12:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-02-14T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "4e5e25f2-6f94-44e3-824e-467905a3b31a",
+          "open_house_date_range": {
+           "gte": "2026-03-27T12:00:00+01:00",
+           "lte": "2026-03-27T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-03-27T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "695da4dc-cdd0-4a9d-a49c-447ed78cb290",
+          "open_house_date_range": {
+           "gte": "2026-01-16T12:00:00+01:00",
+           "lte": "2026-01-16T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-01-16T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "6bbaf631-356d-4cce-b321-c7fe03aa54d3",
+          "open_house_date_range": {
+           "gte": "2026-02-27T12:00:00+01:00",
+           "lte": "2026-02-27T14:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-02-27T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "884daf73-f138-4776-92cf-24e40a73f8c7",
+          "open_house_date_range": {
+           "gte": "2025-10-24T12:00:00+02:00",
+           "lte": "2025-10-24T14:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-10-24T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "c6b97259-9f7f-4608-9009-f0a7f3e55d50",
+          "open_house_date_range": {
+           "gte": "2025-09-13T13:00:00+02:00",
+           "lte": "2025-09-13T15:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-09-13T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2024-06-21T20:30:03.3500000+02:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "floorplan",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "video",
+         "ranking_position_c",
+         "medium_photo",
+         "map_result_price_marker",
+         "association_logo",
+         "brochure",
+         "agent_name",
+         "agent_profile_link",
+         "ldp_agent_logo",
+         "ldp_personal_contact_block",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area": [
+        103
+       ],
+       "floor_area_range": {
+        "gte": 103,
+        "lte": 103
+       },
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         713000
+        ],
+        "selling_price_range": {
+         "gte": 713000,
+         "lte": 713000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2022-07-11T00:00:00+02:00",
+        "lte": "2026-03-02T00:00:00+01:00"
+       },
+       "id": 7943236,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-03-30T00:00:03.0500000+02:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "video",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-hogehilweg-12-b117/43398699/",
+       "status": "none",
+       "number_of_rooms": 3
+      },
+      "fields": {
+       "collapse_id": [
+        "7194677"
+       ]
+      },
+      "sort": [
+       47500,
+       7943236
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 27,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8141789",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "0caaf257-3ff7-49a0-aaa4-0f8e448d0d5f",
+         "relative_url": "/makelaar/24697-lunshof-makelaardij-amsterdam/",
+         "is_primary": true,
+         "logo_id": 146251741,
+         "logo_url": "https://cloud.funda.nl/valentina_media/146/251/741.jpg",
+         "name": "Lunshof Makelaardij Amsterdam",
+         "association": "NVM",
+         "id": 24697
+        },
+        {
+         "office_id": "8797ebc6-0693-4e7e-8384-210f6bbe9cfc",
+         "relative_url": "/makelaar/24587-van-de-steege-projectmakelaars/",
+         "is_primary": false,
+         "logo_id": 140973435,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/973/435.jpg",
+         "name": "Van de Steege Projectmakelaars",
+         "association": "NVM",
+         "id": 24587
+        }
+       ],
+       "promo_text": "Nog appartementen beschikbaar! Neem contact op met de makelaar!",
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Elzenhagen",
+        "city": "Amsterdam",
+        "neighbourhood": "Elzenhagen-Zuid",
+        "identifiers": [
+         "nl",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/elzenhagen-zuid",
+         "amsterdam/wijk-elzenhagen",
+         "1025wk",
+         "1025",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "319",
+        "postal_code": "1025WK",
+        "street_name": ""
+       },
+       "blikvanger": {
+        "text": "Nog appartementen beschikbaar! Neem contact op met de makelaar!",
+        "enabled": true
+       },
+       "sale_date_range": {
+        "gte": "2026-09-22T00:00:00+02:00"
+       },
+       "photo_image_id": [
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/b8f1959a-f1ff-4957-b355-a830371f8360",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/410ed493-8e62-45c9-bd73-593caaf7c0a3",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/c1868de4-dbd0-4daa-b1be-6af38f727a7a",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/0283273d-df70-4f1e-81cc-be00ceb4bb31",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/15d2b8bb-e72f-467c-927c-b792a2b921f9",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/2d453cfd-bace-4126-bbce-8404002321e6",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/4cb19f41-99f1-4a37-a379-fc86cfb9271a",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/09891cd7-0c4e-4ff5-99c3-60ce34f33488",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/9aff0679-d860-41a9-8fc6-af19a3284618",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/e6302d7c-f451-458e-b6c1-3dc3ee0614bf",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/067edf5a-d5d9-49c3-97fd-73615d5b4ab9",
+        "tiara-media/cf7a246a-d5ed-4a54-951a-38a416aa0898/1fab38de-a9b7-408b-803b-afc1f3f8ec3e"
+       ],
+       "energy_label": "unknown",
+       "floor_area": [
+        80,
+        203
+       ],
+       "floor_area_range": {
+        "gte": 80,
+        "lte": 203
+       },
+       "type": "group",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         501000,
+         1225000
+        ],
+        "selling_price_range": {
+         "gte": 501000,
+         "lte": 1225000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "name": "Elzenhagen Zuidbuurt Parkvilla 15",
+       "id": 8141789,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "884006e8-676f-4d40-b30f-5f301d0db0e1",
+         "open_house_date_range": {
+          "gte": "2026-10-31T10:00:00+01:00",
+          "lte": "2026-10-31T12:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-10-31T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2026-09-08T18:59:25.2900000+02:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "blikvanger",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "extra_large_photo",
+        "extra_photos",
+        "preview_gallery",
+        "gallery_scroll_large",
+        "promo_text",
+        "map_result_price_marker",
+        "blikvanger_label",
+        "association_logo",
+        "brochure",
+        "agent_name",
+        "agent_profile_link",
+        "search_large_agent_logo",
+        "ldp_agent_logo",
+        "search_personal_contact_block",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/nieuwbouw/amsterdam/project-elzenhagen-zuidbuurt-parkvilla-15/44596142/",
+       "status": "none"
+      },
+      "fields": {
+       "collapse_id": [
+        "8141789"
+       ]
+      },
+      "sort": [
+       40000,
+       8141789
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 20,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7998463",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "0caaf257-3ff7-49a0-aaa4-0f8e448d0d5f",
+         "relative_url": "/makelaar/24697-lunshof-makelaardij-amsterdam/",
+         "is_primary": true,
+         "logo_id": 146251741,
+         "logo_url": "https://cloud.funda.nl/valentina_media/146/251/741.jpg",
+         "name": "Lunshof Makelaardij Amsterdam",
+         "association": "NVM",
+         "id": 24697
+        },
+        {
+         "office_id": "8797ebc6-0693-4e7e-8384-210f6bbe9cfc",
+         "relative_url": "/makelaar/24587-van-de-steege-projectmakelaars/",
+         "is_primary": false,
+         "logo_id": 140973435,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/973/435.jpg",
+         "name": "Van de Steege Projectmakelaars",
+         "association": "NVM",
+         "id": 24587
+        }
+       ],
+       "promo_text": "Ruim en gezinsvriendelijk wonen! Nog enkele woningen beschikbaar.",
+       "blikvanger": {
+        "text": "Ruim en gezinsvriendelijk wonen! Nog enkele woningen beschikbaar.",
+        "enabled": true
+       },
+       "sale_date_range": {
+        "gte": "2026-06-18T00:00:00+02:00",
+        "lte": "2026-12-28T00:00:00+01:00"
+       },
+       "photo_image_id": [
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/efe43d55-8420-4580-9abc-ffb4d5951ffd",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/ca4c30fc-9b6b-48a9-bbab-70ac0d48eebe",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/04c3aa43-f22c-4bb6-899a-a43c951be7ae",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/909f535c-d6c0-4889-8758-7e753b6fc61e",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/d186f17a-d656-4669-8d1e-f7fed404a1e8",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/3fbbebb5-1510-43e4-a705-b05355085657",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/ee727c13-7412-4f45-aa3b-29624c2fbbbc",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/28e80bc0-a370-4a59-9268-a70bb23ed037",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/35fafffd-8999-44ec-8179-b9bdcb228a2e",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/2cebe3c9-52b3-4323-b680-4dff124d25e5",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/129d790c-c83b-4fef-92ec-97b02dc70227",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/2b9e7239-3b6a-4d2d-9c60-9625acfc5e30",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/09d94263-4d8d-4c7a-b328-d3e81fb3b45d",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/7f97df9a-a688-4b83-bbd8-a8529a82d428",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/43a6faea-2d07-405d-87f2-eb0798b706c2",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/9d15b7d2-a188-478c-9548-e73af05d1b83",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/47a9225e-509c-407d-83fa-b5cb407d30df",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/504d18d2-1018-44de-89cf-752c115536ac",
+        "tiara-media/70a1bc28-aca3-42fa-ab6b-6acb1c459f94/acb4844f-e408-4f5f-bf02-77088261c37c"
+       ],
+       "energy_label": "unknown",
+       "floor_area_range": {
+        "gte": 119,
+        "lte": 174
+       },
+       "type": "group",
+       "price": {
+        "selling_price": [
+         586527,
+         770863
+        ],
+        "selling_price_range": {
+         "gte": 586527,
+         "lte": 770863
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2026-12-28T00:00:00+01:00",
+        "lte": "2028-12-31T00:00:00+01:00"
+       },
+       "id": 7998463,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "1cc643ee-3fa5-4c5c-96aa-32dce188de0e",
+         "open_house_date_range": {
+          "gte": "2026-10-31T10:00:00+01:00",
+          "lte": "2026-10-31T12:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-10-31T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "product_entitlement": [
+        "all_characteristics",
+        "blikvanger",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "extra_large_photo",
+        "extra_photos",
+        "preview_gallery",
+        "gallery_scroll_large",
+        "promo_text",
+        "map_result_price_marker",
+        "blikvanger_label",
+        "association_logo",
+        "brochure",
+        "agent_name",
+        "agent_profile_link",
+        "search_large_agent_logo",
+        "ldp_agent_logo",
+        "search_personal_contact_block",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Elzenhagen",
+        "city": "Amsterdam",
+        "neighbourhood": "Elzenhagen-Zuid",
+        "identifiers": [
+         "nl",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/elzenhagen-zuid",
+         "amsterdam/wijk-elzenhagen",
+         "1025wk",
+         "1025",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "319",
+        "postal_code": "1025WK",
+        "street_name": ""
+       },
+       "handover_date_range": {
+        "gte": "2028-12-31T00:00:00+01:00"
+       },
+       "floor_area": [
+        119,
+        174
+       ],
+       "agent_personal_contact": [
+        {
+         "office_id": "0caaf257-3ff7-49a0-aaa4-0f8e448d0d5f",
+         "office_name": "Lunshof Makelaardij Amsterdam",
+         "full_name": "S.B. Djoemena (Stefano)",
+         "office_relative_url": "/makelaar/24697-lunshof-makelaardij-amsterdam/",
+         "image_url": "https://cloud.funda.nl/valentina_media/179/744/400.jpg",
+         "tiara_office_id": 24697,
+         "office_association": "NVM",
+         "employee_id": "9ddeb325-2d11-489a-87a9-299ba5bdf688",
+         "office_logo_id": 146251741
+        }
+       ],
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "name": "Elzenhagen Noordhof 6 | Nu in verkoop",
+       "publish_date": "2026-05-13T15:16:00+02:00",
+       "object_detail_page_relative_url": "/detail/nieuwbouw/amsterdam/project-elzenhagen-noordhof-6-nu-in-verkoop/43343826/",
+       "status": "none"
+      },
+      "fields": {
+       "collapse_id": [
+        "7998463"
+       ]
+      },
+      "sort": [
+       40000,
+       7998463
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 12,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7893669",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+         "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+         "is_primary": true,
+         "logo_id": 204507832,
+         "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+         "name": "Eefje Voogd Makelaardij",
+         "association": "NVM",
+         "id": 24705
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Amstel III/Bullewijk",
+        "city": "Amsterdam",
+        "neighbourhood": "Amstel III deel A/B-Noord",
+        "identifiers": [
+         "nl",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/amstel-iii-deel-a-b-noord",
+         "amsterdam/wijk-amstel-iii-bullewijk",
+         "1101da",
+         "1101",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "C26",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "3",
+        "postal_code": "1101DA",
+        "street_name": ""
+       },
+       "handover_date_range": {
+        "gte": "2026-06-11T00:00:00+02:00"
+       },
+       "sale_date_range": {
+        "gte": "2026-02-16T00:00:00+01:00",
+        "lte": "2026-02-16T00:00:00+01:00"
+       },
+       "photo_image_id": [
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/48c73543-0f82-40ac-b963-a664387aeed6",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/527514f2-f52f-4f03-abda-b6f008193fb5",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/e2444860-b7ce-460b-ac1f-24c318bec046",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/ba20b9bf-b20c-46bf-9403-4a0ec32cc2f5",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/d74e0a93-f750-4117-a38b-91d2c44db91e",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/95b3b4ef-f461-49c5-9f2a-05417f2c4309",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/afd4110d-ea16-4d62-a09e-89817a2e75c7",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/59541f8b-478a-406a-90c6-af7bb000166b",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/4f2fbc59-9527-4810-8805-1bff0bb89b4c",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/40b273fb-42b7-4136-8a9a-0febc85d854d",
+        "tiara-media/24059521-a102-4e24-9569-0d98450ec895/2cbd613d-8841-444a-8445-f8cbbefc30cc",
+        "valentina_media/225/796/563.jpg",
+        "valentina_media/225/796/564.jpg",
+        "valentina_media/225/796/566.jpg",
+        "valentina_media/224/606/554.jpg",
+        "valentina_media/224/606/555.jpg",
+        "valentina_media/224/606/557.jpg",
+        "valentina_media/224/606/558.jpg",
+        "valentina_media/224/606/559.jpg",
+        "valentina_media/224/606/560.jpg",
+        "valentina_media/224/606/561.jpg",
+        "valentina_media/224/606/562.jpg",
+        "valentina_media/224/606/563.jpg",
+        "valentina_media/224/606/564.jpg",
+        "valentina_media/224/606/565.jpg",
+        "valentina_media/224/606/566.jpg"
+       ],
+       "energy_label": "unknown",
+       "floor_area": [
+        71,
+        119
+       ],
+       "floor_area_range": {
+        "gte": 71,
+        "lte": 119
+       },
+       "type": "group",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         500000,
+         799000
+        ],
+        "selling_price_range": {
+         "gte": 500000,
+         "lte": 799000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "name": "SPOT Amsterdam | Crystal",
+       "construction_date_range": {
+        "gte": "2021-09-23T00:00:00+02:00",
+        "lte": "2026-06-11T00:00:00+02:00"
+       },
+       "id": 7893669,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "0a750b44-5247-4708-aa04-bd456a9b2743",
+         "open_house_date_range": {
+          "gte": "2026-06-16T16:30:00+02:00",
+          "lte": "2026-06-16T18:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-06-16T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "27e0e3b6-1d5d-4fcf-91c6-062c8ff7deae",
+         "open_house_date_range": {
+          "gte": "2026-06-19T12:00:00+02:00",
+          "lte": "2026-06-19T14:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-06-19T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "363f07af-6a15-47bd-a211-0f3bddd04431",
+         "open_house_date_range": {
+          "gte": "2026-07-03T12:00:00+02:00",
+          "lte": "2026-07-03T14:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-07-03T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "41f997d4-8363-413c-8bc6-368c133a507b",
+         "open_house_date_range": {
+          "gte": "2026-03-27T12:00:00+01:00",
+          "lte": "2026-03-27T14:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-03-27T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "8b5f5f59-7ee5-4a38-95d1-0e2b93fdc375",
+         "open_house_date_range": {
+          "gte": "2026-08-14T12:00:00+02:00",
+          "lte": "2026-08-14T14:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-08-14T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "98c05fd9-60b8-4015-9f29-a67361760384",
+         "open_house_date_range": {
+          "gte": "2026-05-22T12:00:00+02:00",
+          "lte": "2026-05-22T14:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-05-22T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "a5adce22-ab39-4314-8a76-6d7b28ebd6d8",
+         "open_house_date_range": {
+          "gte": "2026-05-08T12:00:00+02:00",
+          "lte": "2026-05-08T14:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-05-08T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "b402f9b4-07c4-43ce-8bec-4c585165c2cf",
+         "open_house_date_range": {
+          "gte": "2026-04-10T12:00:00+02:00",
+          "lte": "2026-04-10T14:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-04-10T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "c8dc345a-c0dc-46ee-9a00-af088ac7fc12",
+         "open_house_date_range": {
+          "gte": "2026-04-24T12:00:00+02:00",
+          "lte": "2026-04-24T14:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-04-24T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "c9947d4d-dd8a-404f-a69c-2ee39a061865",
+         "open_house_date_range": {
+          "gte": "2026-06-05T12:00:00+02:00",
+          "lte": "2026-06-05T14:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-06-05T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "ccdb4aa4-65b3-4239-9d3a-5f3bb5a4bf15",
+         "open_house_date_range": {
+          "gte": "2026-02-27T12:00:00+01:00",
+          "lte": "2026-02-27T14:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-02-27T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2026-02-17T14:30:05.6000000+01:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "association_logo",
+        "brochure",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/nieuwbouw/amsterdam/project-spot-amsterdam-crystal/43248022/",
+       "status": "none"
+      },
+      "fields": {
+       "collapse_id": [
+        "7893669"
+       ]
+      },
+      "sort": [
+       40000,
+       7893669
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 8,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7475669",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "0caaf257-3ff7-49a0-aaa4-0f8e448d0d5f",
+         "relative_url": "/makelaar/24697-lunshof-makelaardij-amsterdam/",
+         "is_primary": true,
+         "logo_id": 146251741,
+         "logo_url": "https://cloud.funda.nl/valentina_media/146/251/741.jpg",
+         "name": "Lunshof Makelaardij Amsterdam",
+         "association": "NVM",
+         "id": 24697
+        },
+        {
+         "office_id": "8797ebc6-0693-4e7e-8384-210f6bbe9cfc",
+         "relative_url": "/makelaar/24587-van-de-steege-projectmakelaars/",
+         "is_primary": false,
+         "logo_id": 140973435,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/973/435.jpg",
+         "name": "Van de Steege Projectmakelaars",
+         "association": "NVM",
+         "id": 24587
+        }
+       ],
+       "promo_text": "Autovrij wonen omgeven door groen en water. ",
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Elzenhagen",
+        "city": "Amsterdam",
+        "neighbourhood": "Elzenhagen-Zuid",
+        "identifiers": [
+         "nl",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/elzenhagen-zuid",
+         "amsterdam/wijk-elzenhagen",
+         "1025wk",
+         "1025",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "319",
+        "postal_code": "1025WK",
+        "street_name": ""
+       },
+       "handover_date_range": {
+        "gte": "2028-03-15T00:00:00+01:00"
+       },
+       "blikvanger": {
+        "text": "Autovrij wonen omgeven door groen en water. ",
+        "enabled": true
+       },
+       "sale_date_range": {
+        "gte": "2025-05-13T00:00:00+02:00",
+        "lte": "2026-03-10T00:00:00+01:00"
+       },
+       "photo_image_id": [
+        "valentina_media/205/882/360.jpg",
+        "tiara-media/eb859dbb-7811-40df-805b-c55653e26fc7/f6a2966d-2960-471b-a150-dd005c00a16d",
+        "valentina_media/205/882/346.jpg",
+        "valentina_media/209/008/739.jpg",
+        "valentina_media/205/882/351.jpg",
+        "tiara-media/eb859dbb-7811-40df-805b-c55653e26fc7/ca6cbb5e-06dc-43da-8aba-7e1c912dd096",
+        "valentina_media/209/008/740.jpg",
+        "valentina_media/205/882/344.jpg",
+        "valentina_media/209/008/742.jpg",
+        "valentina_media/205/882/362.jpg",
+        "valentina_media/205/882/363.jpg",
+        "valentina_media/205/882/365.jpg",
+        "valentina_media/205/882/367.jpg",
+        "valentina_media/205/882/369.jpg",
+        "valentina_media/205/882/371.jpg",
+        "valentina_media/205/882/372.jpg",
+        "valentina_media/209/008/743.jpg"
+       ],
+       "energy_label": "unknown",
+       "floor_area": [
+        67,
+        164
+       ],
+       "floor_area_range": {
+        "gte": 67,
+        "lte": 164
+       },
+       "type": "group",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         438000,
+         990000
+        ],
+        "selling_price_range": {
+         "gte": 438000,
+         "lte": 990000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "name": "Elzenhagen Zuidbuurt Parkvilla's 10, 11 en 12 - nog enkele woningen beschikbaar",
+       "construction_date_range": {
+        "gte": "2026-03-10T00:00:00+01:00",
+        "lte": "2028-03-15T00:00:00+01:00"
+       },
+       "id": 7475669,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "097c3ffb-003a-48d2-8b37-cb758eec49bd",
+         "open_house_date_range": {
+          "gte": "2026-03-28T11:00:00+01:00",
+          "lte": "2026-03-28T13:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-03-28T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "285ce2d6-613f-4b46-99a9-ab7e580b5f21",
+         "open_house_date_range": {
+          "gte": "2025-11-08T12:00:00+01:00",
+          "lte": "2025-11-08T14:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2025-11-08T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "2b15dfba-157d-41fe-a908-7f28403adf05",
+         "open_house_date_range": {
+          "gte": "2025-10-04T10:00:00+02:00",
+          "lte": "2025-10-04T12:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2025-10-04T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "54013478-50ae-4df1-96c9-76e538d4a646",
+         "open_house_date_range": {
+          "gte": "2026-10-31T10:00:00+01:00",
+          "lte": "2026-10-31T12:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-10-31T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "921d88f3-8940-44e9-ae52-12ffb0ab0c57",
+         "open_house_date_range": {
+          "gte": "2025-11-29T11:00:00+01:00",
+          "lte": "2025-11-29T13:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2025-11-29T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2025-03-05T14:49:17.3470000+01:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "blikvanger",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "extra_large_photo",
+        "extra_photos",
+        "preview_gallery",
+        "gallery_scroll_large",
+        "promo_text",
+        "map_result_price_marker",
+        "blikvanger_label",
+        "association_logo",
+        "brochure",
+        "agent_name",
+        "agent_profile_link",
+        "search_large_agent_logo",
+        "ldp_agent_logo",
+        "search_personal_contact_block",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/nieuwbouw/amsterdam/project-elzenhagen-zuidbuurt-parkvilla-s-10-11-en-12-nog-enkele-woningen-beschikbaar/43820022/",
+       "status": "none"
+      },
+      "fields": {
+       "collapse_id": [
+        "7475669"
+       ]
+      },
+      "sort": [
+       40000,
+       7475669
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 4,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7167644",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+         "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+         "is_primary": true,
+         "logo_id": 204507832,
+         "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+         "name": "Eefje Voogd Makelaardij",
+         "association": "NVM",
+         "id": 24705
+        },
+        {
+         "office_id": "b8cb9202-ba4e-4af4-8913-9f31a97289c2",
+         "relative_url": "/makelaar/24592-ramon-mossel-makelaardij-og-bv/",
+         "is_primary": false,
+         "logo_id": 167549775,
+         "logo_url": "https://cloud.funda.nl/valentina_media/167/549/775.jpg",
+         "name": "Ramón Mossel Makelaardij o.g. B.V.",
+         "association": "NVM",
+         "id": 24592
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Zeeburgereiland/Bovendiep",
+        "city": "Amsterdam",
+        "neighbourhood": "Sluisbuurt",
+        "identifiers": [
+         "nl",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/sluisbuurt",
+         "amsterdam/wijk-zeeburgereiland-bovendiep",
+         "1095pa",
+         "1095",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "9",
+        "postal_code": "1095PA",
+        "street_name": ""
+       },
+       "sale_date_range": {
+        "gte": "2024-09-17T00:00:00+02:00"
+       },
+       "photo_image_id": [
+        "valentina_media/197/145/341.jpg",
+        "valentina_media/197/145/324.jpg",
+        "valentina_media/197/145/321.jpg",
+        "valentina_media/197/145/328.jpg",
+        "valentina_media/197/145/332.jpg",
+        "valentina_media/197/145/334.jpg",
+        "valentina_media/197/145/337.jpg",
+        "valentina_media/197/145/343.jpg",
+        "valentina_media/197/145/346.jpg",
+        "valentina_media/197/145/349.jpg",
+        "valentina_media/197/145/352.jpg",
+        "valentina_media/197/145/354.jpg",
+        "valentina_media/197/145/356.jpg",
+        "valentina_media/197/145/357.jpg",
+        "valentina_media/197/145/360.jpg",
+        "valentina_media/197/145/362.jpg",
+        "valentina_media/197/145/364.jpg",
+        "valentina_media/197/145/366.jpg",
+        "valentina_media/197/145/368.jpg",
+        "valentina_media/197/145/370.jpg",
+        "valentina_media/197/145/398.jpg",
+        "valentina_media/197/145/372.jpg"
+       ],
+       "energy_label": "unknown",
+       "floor_area": [
+        40,
+        167
+       ],
+       "floor_area_range": {
+        "gte": 40,
+        "lte": 167
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+         "office_name": "Eefje Voogd Makelaardij",
+         "full_name": "T. van de Steege",
+         "office_relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+         "image_url": "https://cloud.funda.nl/valentina_media/218/594/977.jpg",
+         "tiara_office_id": 24705,
+         "office_association": "NVM",
+         "employee_id": "190db940-e37f-46a7-93ea-578d9fc7f03f",
+         "office_logo_id": 204507832
+        }
+       ],
+       "type": "group",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         400000,
+         1630000
+        ],
+        "selling_price_range": {
+         "gte": 400000,
+         "lte": 1630000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "name": "Zoë",
+       "id": 7167644,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "0c99cd6d-0a23-4f10-9536-76038a8282db",
+         "open_house_date_range": {
+          "gte": "2026-10-03T10:00:00+02:00",
+          "lte": "2026-10-03T12:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-10-03T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2024-06-03T18:45:02.8670000+02:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "association_logo",
+        "brochure",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/nieuwbouw/amsterdam/project-zoe/43512007/",
+       "status": "none"
+      },
+      "fields": {
+       "collapse_id": [
+        "7167644"
+       ]
+      },
+      "sort": [
+       40000,
+       7167644
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 37,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7783525",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+         "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+         "is_primary": true,
+         "logo_id": 204507832,
+         "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+         "name": "Eefje Voogd Makelaardij",
+         "association": "NVM",
+         "id": 24705
+        },
+        {
+         "office_id": "022fda2a-e01b-41a2-aa36-4ea8c83f2d75",
+         "relative_url": "/makelaar/24545-booij-makelaardij-amsterdam/",
+         "is_primary": false,
+         "logo_id": 140974688,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/974/688.jpg",
+         "name": "Booij Makelaardij Amsterdam",
+         "association": "NVM",
+         "id": 24545
+        }
+       ],
+       "promo_text": "Living the Heights! Met 2 - 4-kamerappartementen van ca. 57 tot 109m²",
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Slotervaart-Zuid",
+        "city": "Amsterdam",
+        "neighbourhood": "Staalmanbuurt",
+        "identifiers": [
+         "nl",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/staalmanbuurt",
+         "amsterdam/wijk-slotervaart-zuid",
+         "1066bp",
+         "1066",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "5",
+        "postal_code": "1066BP",
+        "street_name": ""
+       },
+       "blikvanger": {
+        "text": "Living the Heights! Met 2 - 4-kamerappartementen van ca. 57 tot 109m²",
+        "enabled": true
+       },
+       "sale_date_range": {
+        "gte": "2026-01-30T00:00:00+01:00"
+       },
+       "photo_image_id": [
+        "valentina_media/220/520/377.jpg",
+        "valentina_media/220/208/308.jpg",
+        "valentina_media/220/208/305.jpg",
+        "valentina_media/220/208/304.jpg",
+        "valentina_media/220/208/306.jpg",
+        "valentina_media/220/208/307.jpg",
+        "valentina_media/220/208/309.jpg",
+        "valentina_media/220/208/310.jpg",
+        "valentina_media/220/208/303.jpg"
+       ],
+       "energy_label": "unknown",
+       "floor_area": [
+        56,
+        109
+       ],
+       "floor_area_range": {
+        "gte": 56,
+        "lte": 109
+       },
+       "type": "group",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         372500,
+         745000
+        ],
+        "selling_price_range": {
+         "gte": 372500,
+         "lte": 745000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "name": "Aletta Heights | Amsterdam",
+       "id": 7783525,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "146f2fd1-2019-4970-bf7b-c0b94970c675",
+         "open_house_date_range": {
+          "gte": "2026-05-21T16:00:00+02:00",
+          "lte": "2026-05-21T18:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-05-21T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2025-11-03T17:11:02.5300000+01:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "blikvanger",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "extra_large_photo",
+        "extra_photos",
+        "preview_gallery",
+        "gallery_scroll_large",
+        "promo_text",
+        "map_result_price_marker",
+        "blikvanger_label",
+        "association_logo",
+        "brochure",
+        "agent_name",
+        "agent_profile_link",
+        "search_large_agent_logo",
+        "ldp_agent_logo",
+        "search_personal_contact_block",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/nieuwbouw/amsterdam/project-aletta-heights-amsterdam/43138988/",
+       "status": "none"
+      },
+      "fields": {
+       "collapse_id": [
+        "7783525"
+       ]
+      },
+      "sort": [
+       39000,
+       7783525
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 45,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7571511",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "b8cb9202-ba4e-4af4-8913-9f31a97289c2",
+         "relative_url": "/makelaar/24592-ramon-mossel-makelaardij-og-bv/",
+         "is_primary": true,
+         "logo_id": 167549775,
+         "logo_url": "https://cloud.funda.nl/valentina_media/167/549/775.jpg",
+         "name": "Ramón Mossel Makelaardij o.g. B.V.",
+         "association": "NVM",
+         "id": 24592
+        },
+        {
+         "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+         "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+         "is_primary": false,
+         "logo_id": 204507832,
+         "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+         "name": "Eefje Voogd Makelaardij",
+         "association": "NVM",
+         "id": 24705
+        }
+       ],
+       "sale_date_range": {
+        "gte": "2025-07-01T00:00:00+02:00",
+        "lte": "2026-04-01T00:00:00+02:00"
+       },
+       "photo_image_id": [
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/88b82cb1-b3b6-40e1-94fc-d68986266f69",
+        "valentina_media/210/248/278.jpg",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/33297468-1699-4a0f-aa57-7177c41f57fa",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/b628e228-b520-43bf-9315-e5e7d855b05b",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/bf342043-35ca-4f0c-8bc0-1effa12c3bef",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/8c22ad46-722d-4e88-8411-6d4340380137",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/53197f5e-1f91-42c8-9ce4-4f4c09b6f204",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/94fc8f1b-d228-4b3d-988a-9edb30ed6234",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/ece7cffe-4a71-4cd5-8409-feeddf5e1b71",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/e2977f4d-e9c6-4f91-b336-26bc4cac6cf7",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/9be88020-b7cb-47a9-9ef0-b478c3816f61",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/a23e7a15-e689-405d-97c3-69fd262473a4",
+        "tiara-media/082270a8-19d4-4654-9cdc-128cb21141e5/0737e1be-54fa-4f13-a046-d21b2dd85d33"
+       ],
+       "energy_label": "A+++",
+       "project": {
+        "agent": [
+         {
+          "office_id": "b8cb9202-ba4e-4af4-8913-9f31a97289c2",
+          "relative_url": "/makelaar/24592-ramon-mossel-makelaardij-og-bv/",
+          "is_primary": true,
+          "logo_id": 167549775,
+          "logo_url": "https://cloud.funda.nl/valentina_media/167/549/775.jpg",
+          "name": "Ramón Mossel Makelaardij o.g. B.V.",
+          "association": "NVM",
+          "id": 24592
+         },
+         {
+          "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+          "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+          "is_primary": false,
+          "logo_id": 204507832,
+          "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+          "name": "Eefje Voogd Makelaardij",
+          "association": "NVM",
+          "id": 24705
+         }
+        ],
+        "promo_text": "De erfpachtcanon is voor 50 jaar afgekocht! Géén canonbetaling!",
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Overtoomse Veld",
+         "city": "Amsterdam",
+         "neighbourhood": "Overtoomse Veld-Noord",
+         "house_number_suffix": "",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "179",
+         "postal_code": "1061AR",
+         "street_name": ""
+        },
+        "in_preparation_date_range": {
+         "lte": "2025-07-01T00:00:00+02:00"
+        },
+        "handover_date_range": {
+         "gte": "2028-01-01T00:00:00+01:00"
+        },
+        "blikvanger": {
+         "text": "De erfpachtcanon is voor 50 jaar afgekocht! Géén canonbetaling!",
+         "enabled": true
+        },
+        "sale_date_range": {
+         "gte": "2025-07-01T00:00:00+02:00",
+         "lte": "2026-04-01T00:00:00+02:00"
+        },
+        "photo_image_id": [
+         "valentina_media/208/936/213.jpg",
+         "valentina_media/208/936/215.jpg",
+         "valentina_media/208/936/217.jpg",
+         "valentina_media/208/936/216.jpg",
+         "valentina_media/208/936/218.jpg",
+         "valentina_media/208/936/220.jpg",
+         "valentina_media/208/936/223.jpg",
+         "valentina_media/208/936/222.jpg",
+         "valentina_media/208/936/221.jpg",
+         "valentina_media/208/936/224.jpg"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 66,
+         "lte": 172
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-conrad-amsterdam/43998066/",
+        "price": {
+         "selling_price": [
+          505000,
+          1250000
+         ],
+         "selling_price_range": {
+          "gte": 505000,
+          "lte": 1250000
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "CONRAD amsterdam",
+        "construction_date_range": {
+         "gte": "2026-04-01T00:00:00+02:00",
+         "lte": "2028-01-01T00:00:00+01:00"
+        },
+        "id": 7543603,
+        "tiny_id": "43998066",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "90b17115-f052-49bb-8243-5c7255b33e5b",
+          "open_house_date_range": {
+           "gte": "2025-06-17T17:00:00+02:00",
+           "lte": "2025-06-17T19:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-06-17T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "dc3c0c4b-5138-4b0b-8e4f-0b70708b245d",
+          "open_house_date_range": {
+           "gte": "2025-10-04T11:00:00+02:00",
+           "lte": "2025-10-04T13:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-10-04T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "ed168306-eeec-4ce6-9658-9ae01a0e441d",
+          "open_house_date_range": {
+           "gte": "2026-04-08T16:00:00+02:00",
+           "lte": "2026-04-08T18:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-04-08T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2025-04-28T21:15:02.3570000+02:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "blikvanger",
+         "floorplan",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "toppositie",
+         "video",
+         "virtual_tour",
+         "woning_in_beeld",
+         "ranking_position_c",
+         "extra_large_photo",
+         "extra_photos",
+         "preview_gallery",
+         "gallery_scroll_large",
+         "promo_text",
+         "map_result_price_marker",
+         "blikvanger_label",
+         "association_logo",
+         "brochure",
+         "agent_name",
+         "agent_profile_link",
+         "search_large_agent_logo",
+         "ldp_agent_logo",
+         "search_personal_contact_block",
+         "ldp_personal_contact_block",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area_range": {
+        "gte": 125,
+        "lte": 125
+       },
+       "type": "single",
+       "price": {
+        "selling_price": [
+         1057500
+        ],
+        "selling_price_range": {
+         "gte": 1057500,
+         "lte": 1057500
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2026-04-01T00:00:00+02:00",
+        "lte": "2028-01-01T00:00:00+01:00"
+       },
+       "id": 7571511,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "1ed6dad6-f594-47ab-b4ec-fef7379ca9d9",
+         "open_house_date_range": {
+          "gte": "2026-04-08T16:00:00+02:00",
+          "lte": "2026-04-08T18:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-04-08T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "83b8b6fe-f059-45d9-91c2-0cbda10f035a",
+         "open_house_date_range": {
+          "gte": "2025-06-17T17:00:00+02:00",
+          "lte": "2025-06-17T19:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2025-06-17T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "video",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "brochure",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "number_of_bedrooms": 3,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Overtoomse Veld",
+        "city": "Amsterdam",
+        "neighbourhood": "Overtoomse Veld-Noord",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-piet-mondriaanstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/overtoomse-veld-noord",
+         "amsterdam/wijk-overtoomse-veld",
+         "1061ar",
+         "1061",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "183",
+        "postal_code": "1061AR",
+        "street_name": "Piet Mondriaanstraat"
+       },
+       "handover_date_range": {
+        "gte": "2028-01-01T00:00:00+01:00"
+       },
+       "object_type": "apartment",
+       "floor_area": [
+        125
+       ],
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "publish_date": "2025-05-19T15:30:02.8970000+02:00",
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-piet-mondriaanstraat-183/43926974/",
+       "status": "none",
+       "number_of_rooms": 4
+      },
+      "fields": {
+       "collapse_id": [
+        "7543603"
+       ]
+      },
+      "sort": [
+       38800,
+       7571511
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 33,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7720775",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "1d3f8294-5da8-4b54-ad5e-53e10d61a18a",
+         "relative_url": "/makelaar/24702-brockhoff-nieuwbouw/",
+         "is_primary": true,
+         "logo_id": 223179190,
+         "logo_url": "https://cloud.funda.nl/valentina_media/223/179/190.jpg",
+         "name": "Brockhoff Nieuwbouw",
+         "association": "NVM",
+         "id": 24702
+        }
+       ],
+       "plot_area_range": {
+        "gte": 512,
+        "lte": 512
+       },
+       "sale_date_range": {
+        "gte": "2025-09-24T00:00:00+02:00",
+        "lte": "2026-09-15T00:00:00+02:00"
+       },
+       "photo_image_id": [
+        "valentina_media/217/384/017.jpg",
+        "valentina_media/217/383/963.jpg",
+        "valentina_media/217/383/981.jpg",
+        "valentina_media/217/384/008.jpg",
+        "valentina_media/217/383/987.jpg",
+        "valentina_media/217/383/991.jpg",
+        "valentina_media/217/384/016.jpg",
+        "valentina_media/217/384/002.jpg",
+        "valentina_media/217/383/783.jpg",
+        "valentina_media/217/383/794.jpg",
+        "valentina_media/217/383/809.jpg",
+        "valentina_media/217/383/838.jpg",
+        "valentina_media/217/383/858.jpg",
+        "valentina_media/217/383/877.jpg",
+        "valentina_media/217/383/936.jpg",
+        "valentina_media/217/383/946.jpg",
+        "valentina_media/217/383/947.jpg",
+        "valentina_media/217/383/948.jpg",
+        "valentina_media/217/383/949.jpg",
+        "valentina_media/217/383/953.jpg"
+       ],
+       "energy_label": "A+++",
+       "project": {
+        "agent": [
+         {
+          "office_id": "1d3f8294-5da8-4b54-ad5e-53e10d61a18a",
+          "relative_url": "/makelaar/24702-brockhoff-nieuwbouw/",
+          "is_primary": true,
+          "logo_id": 223179190,
+          "logo_url": "https://cloud.funda.nl/valentina_media/223/179/190.jpg",
+          "name": "Brockhoff Nieuwbouw",
+          "association": "NVM",
+          "id": 24702
+         }
+        ],
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Sloten/Nieuw-Sloten",
+         "city": "Amsterdam",
+         "neighbourhood": "Sloterweg e.o.",
+         "house_number_suffix": "",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "1012",
+         "postal_code": "1066CS",
+         "street_name": ""
+        },
+        "plot_area_range": {
+         "gte": 372,
+         "lte": 631
+        },
+        "in_preparation_date_range": {
+         "lte": "2025-09-24T00:00:00+02:00"
+        },
+        "sale_date_range": {
+         "gte": "2025-09-24T00:00:00+02:00",
+         "lte": "2026-09-15T00:00:00+02:00"
+        },
+        "photo_image_id": [
+         "valentina_media/216/953/838.jpg",
+         "valentina_media/216/953/717.jpg",
+         "valentina_media/216/953/755.jpg",
+         "valentina_media/216/953/793.jpg",
+         "valentina_media/216/953/811.jpg",
+         "valentina_media/216/953/907.jpg",
+         "valentina_media/216/953/546.jpg",
+         "valentina_media/216/953/567.jpg",
+         "valentina_media/216/953/649.jpg",
+         "valentina_media/216/953/672.jpg",
+         "valentina_media/216/953/678.jpg",
+         "valentina_media/216/953/683.jpg",
+         "valentina_media/216/953/684.jpg",
+         "valentina_media/216/953/686.jpg",
+         "valentina_media/216/953/694.jpg",
+         "valentina_media/216/953/701.jpg",
+         "valentina_media/216/953/925.jpg",
+         "valentina_media/216/953/927.jpg",
+         "valentina_media/216/953/947.jpg",
+         "valentina_media/216/953/948.jpg",
+         "valentina_media/216/953/951.jpg",
+         "valentina_media/216/953/993.jpg",
+         "valentina_media/216/954/009.jpg",
+         "valentina_media/216/954/050.jpg",
+         "valentina_media/216/954/108.jpg"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 174,
+         "lte": 186
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-erf-meerzigt/43152780/",
+        "price": {
+         "selling_price": [
+          1300000,
+          1550000
+         ],
+         "selling_price_range": {
+          "gte": 1300000,
+          "lte": 1550000
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "Erf Meerzigt",
+        "construction_date_range": {
+         "gte": "2026-09-15T00:00:00+02:00"
+        },
+        "id": 7707327,
+        "tiny_id": "43152780",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "199bffc2-72db-4fc2-ac51-0eff9c284ac3",
+          "open_house_date_range": {
+           "gte": "2025-09-24T16:00:00+02:00",
+           "lte": "2025-09-24T18:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-09-24T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "54a2954b-cb4b-4fe6-9ec8-73d534e06952",
+          "open_house_date_range": {
+           "gte": "2026-03-25T16:00:00+01:00",
+           "lte": "2026-03-25T18:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-03-25T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "68bdb7f7-8031-47c9-8bb0-a369084a0b34",
+          "open_house_date_range": {
+           "gte": "2026-06-26T16:00:00+02:00",
+           "lte": "2026-06-26T17:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-06-26T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2025-09-09T16:29:00+02:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "floorplan",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "video",
+         "ranking_position_c",
+         "medium_photo",
+         "map_result_price_marker",
+         "association_logo",
+         "brochure",
+         "agent_name",
+         "agent_profile_link",
+         "ldp_agent_logo",
+         "ldp_personal_contact_block",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area_range": {
+        "gte": 179,
+        "lte": 179
+       },
+       "type": "single",
+       "price": {
+        "selling_price": [
+         1330000
+        ],
+        "selling_price_range": {
+         "gte": 1330000,
+         "lte": 1330000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2026-09-15T00:00:00+02:00"
+       },
+       "id": 7720775,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "75b45be0-6ff9-458c-9e35-6489963f3edb",
+         "open_house_date_range": {
+          "gte": "2026-06-26T16:00:00+02:00",
+          "lte": "2026-06-26T17:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-06-26T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "dd2aee84-a636-4448-b51b-d41a63a8cf56",
+         "open_house_date_range": {
+          "gte": "2025-09-24T16:00:00+02:00",
+          "lte": "2025-09-24T18:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2025-09-24T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "fb7888d1-b89c-44ca-918f-080032912caa",
+         "open_house_date_range": {
+          "gte": "2026-03-25T16:00:00+01:00",
+          "lte": "2026-03-25T18:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-03-25T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "video",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "brochure",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "number_of_bedrooms": 3,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Sloten/Nieuw-Sloten",
+        "city": "Amsterdam",
+        "neighbourhood": "Sloterweg e.o.",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-de-schuurwoning",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/sloterweg-eo",
+         "amsterdam/wijk-sloten-nieuw-sloten",
+         "1066cs",
+         "1066",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "house_number": "4",
+        "postal_code": "1066CS",
+        "street_name": "De Schuurwoning"
+       },
+       "object_type": "house",
+       "floor_area": [
+        179
+       ],
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "plot_area": [
+        512
+       ],
+       "publish_date": "2025-09-18T12:18:07.2900000+02:00",
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/huis-de-schuurwoning-bouwnr-4/43175138/",
+       "status": "sold_under_reservation",
+       "number_of_rooms": 7
+      },
+      "fields": {
+       "collapse_id": [
+        "7707327"
+       ]
+      },
+      "sort": [
+       37800,
+       7720775
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 4,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8199660",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+         "relative_url": "/makelaar/24067-broersma-wonen/",
+         "is_primary": true,
+         "logo_id": 222582925,
+         "logo_url": "https://cloud.funda.nl/valentina_media/222/582/925.jpg",
+         "name": "Broersma Wonen",
+         "association": "NVM",
+         "id": 24067
+        }
+       ],
+       "number_of_bedrooms": 5,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Museumkwartier",
+        "city": "Amsterdam",
+        "neighbourhood": "Concertgebouwbuurt",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-johannes-verhulststraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/concertgebouwbuurt",
+         "amsterdam/wijk-museumkwartier",
+         "1071mr",
+         "1071",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "H",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "23",
+        "postal_code": "1071MR",
+        "street_name": "Johannes Verhulststraat"
+       },
+       "object_type": "apartment",
+       "sale_date_range": {
+        "gte": "2026-10-21T00:00:00+02:00"
+       },
+       "photo_image_id": [
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/c307697c-8e7d-4a78-b447-ad0b6ee56259",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/8a7abd88-11f2-4f4c-9465-9d62b7a368ff",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/e22d2a8b-97b7-4a51-9bc9-57c9bab64da0",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/6536d9f5-c175-4bef-893a-b792f9134fe5",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/07af79f4-4342-4ae2-ad59-723fe93e061f",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/e1b0d13d-990f-4cd7-bae3-17008df84b0c",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/6fca4de9-e7cf-47cd-9694-fbd825f30c26",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/4fcf8b39-d5cf-4c59-88ab-78fef5d3c553",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/20d9fddd-fd6f-4cbc-9137-ad7870ab9a7c",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/3146fd67-6740-4f16-b094-d3029d8d78ac",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/f01be757-3b50-44d0-9936-2178f84e43ba",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/9379043f-424d-4332-99ab-2b4d66058273",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/aa1c8a0e-336c-4f88-bbe6-dab2923c14da",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/78cf9596-4cc0-41b5-9c25-736af14bf359",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/cf88b3e9-6bec-46ff-a255-48a3ec25da3c",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/4e5470a0-df7c-4925-92ee-e233ca957387",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/bc48d988-d44c-44a9-8093-258b8da3e9b1",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/18709eee-ea7d-4134-980e-adaaf25ef9ac",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/7863b320-ec13-4122-8a27-d97001e5fe8b",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/2712b032-8801-4501-8c03-b3298f665dcb",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/0fef12b2-a409-47ee-bbed-3d843916534e",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/4abb669e-220a-4266-9615-3ea7932498f9",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/20a55246-eb43-4a40-8512-4b1826ec7038",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/ceb49d0c-5972-4d26-9445-6a8fc3e0db9d",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/93bf058a-921a-4f54-900b-336c4f7a927c",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/04eef7ff-d1e3-4f7e-acb0-5b653ec525bd",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/70872ab7-47b7-460a-a23d-db670bd8f8a8",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/453dbfd0-3293-48c6-82bc-319b254d68ed",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/5d0a92bb-a258-4c82-b5ac-88f22360b96b",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/dded190e-14a8-4570-a38e-59c233923b7e",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/a7ad2709-ac7e-446e-9b5d-386ca9f37f3b",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/c7824a31-5419-4a11-893b-c1cc7ce2a718",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/7a02a3ae-5df4-4f86-ad0e-073ad7c8a291",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/5f74d057-119a-4cf4-bd41-8a0f9c7bca8d",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/34f0db9c-a627-4873-80f3-6c65ced6b6fa",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/b6bdd447-c8d1-4e12-af97-cea36ac4fa19",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/3c34c024-c206-4467-8adf-1a89df51ecc2",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/9102998d-abbb-47a3-a2d6-39f6e63e47cd",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/668cb0ab-a157-4e79-8146-a1b94524abe0",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/055eed3d-e504-44b3-a11c-f71ca75ab14c",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/5cf25238-3188-4f82-bafe-16ff6877d13d",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/1647cbbe-56a0-4a2e-a1cd-3c789308a6d3",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/3fed6c39-f955-48e2-a8a0-93982029ca5d",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/3b5e306e-253a-4225-ab8e-bd3c332b3024",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/b93200c7-d6f0-453c-9328-43fe12d48c5f",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/6ac3c731-ec5a-412f-84a7-b805f6d1ae13",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/22a4c32d-8117-4000-babc-0864fbaa6cfb",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/0ff0f02c-7aa3-4e22-a9d6-388ae6f8493f",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/a3d38af4-ffe5-4e6f-9f84-47f9fafae48b",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/90f17e75-2787-4c6a-ae27-36b1aa9d37f2",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/21f3ade9-8bbf-468c-b168-d31686c71ab3",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/3c594c5d-8a2a-4407-a3f4-40906414ce70",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/65d30599-2d57-433c-86b2-c18e06a605dd",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/76f589ab-e051-4eaa-9b31-6458a92c5ba3",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/5fe74526-1059-4669-9eec-ec539091061a",
+        "tiara-media/a579be20-1a73-42e2-b1e6-29fe9f95d855/c24c7e4b-a39c-4e95-9deb-f090a181094e"
+       ],
+       "energy_label": "A",
+       "project": {
+        "agent": [
+         {
+          "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+          "relative_url": "/makelaar/24067-broersma-wonen/",
+          "is_primary": true,
+          "logo_id": 222582925,
+          "logo_url": "https://cloud.funda.nl/valentina_media/222/582/925.jpg",
+          "name": "Broersma Wonen",
+          "association": "NVM",
+          "id": 24067
+         }
+        ],
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Museumkwartier",
+         "city": "Amsterdam",
+         "neighbourhood": "Concertgebouwbuurt",
+         "house_number_suffix": "2",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "25",
+         "postal_code": "1071MR",
+         "street_name": ""
+        },
+        "in_preparation_date_range": {
+         "lte": "2026-10-21T00:00:00+02:00"
+        },
+        "sale_date_range": {
+         "gte": "2026-10-21T00:00:00+02:00"
+        },
+        "photo_image_id": [
+         "tiara-media/9bb52f0c-c868-4b4b-bf75-26887e04df70/3a1c2f2a-53ee-46cd-aaaf-1a902832ae61"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 173,
+         "lte": 230
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-elisabeth-symphony/44544084/",
+        "price": {
+         "selling_price": [
+          3250000,
+          4000000
+         ],
+         "selling_price_range": {
+          "gte": 3250000,
+          "lte": 4000000
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "Elisabeth Symphony",
+        "id": 8199621,
+        "tiny_id": "44544084",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "bc324da6-2f4c-48c4-9888-5e30eacef6f0",
+          "open_house_date_range": {
+           "gte": "2026-10-29T15:30:00+01:00",
+           "lte": "2026-10-29T17:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-10-29T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2026-10-23T12:32:00+02:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "floorplan",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "toppositie",
+         "video",
+         "virtual_tour",
+         "woning_in_beeld",
+         "ranking_position_c",
+         "medium_photo",
+         "map_result_price_marker",
+         "association_logo",
+         "brochure",
+         "agent_name",
+         "agent_profile_link",
+         "ldp_agent_logo",
+         "ldp_personal_contact_block",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area": [
+        230
+       ],
+       "floor_area_range": {
+        "gte": 230,
+        "lte": 230
+       },
+       "type": "single",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         4000000
+        ],
+        "selling_price_range": {
+         "gte": 4000000,
+         "lte": 4000000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8199660,
+       "available_media_types": [
+        "floor_plan",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "f1da8d58-feaf-4a48-b7b7-01ce274c61cd",
+         "open_house_date_range": {
+          "gte": "2026-10-29T15:30:00+01:00",
+          "lte": "2026-10-29T17:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-10-29T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2026-10-21T20:00:02.5230000+02:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "brochure",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-johannes-verhulststraat-23-h/44544023/",
+       "status": "none",
+       "number_of_rooms": 7
+      },
+      "fields": {
+       "collapse_id": [
+        "8199621"
+       ]
+      },
+      "sort": [
+       37500,
+       8199660
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 3,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7849751",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "70de39d6-c4fb-4393-ac40-cb617bc14599",
+         "relative_url": "/makelaar/24605-hallie-en-van-klooster-makelaardij/",
+         "is_primary": true,
+         "logo_id": 224742835,
+         "logo_url": "https://cloud.funda.nl/valentina_media/224/742/835.jpg",
+         "name": "Hallie & Van Klooster Makelaardij",
+         "association": "NVM",
+         "id": 24605
+        },
+        {
+         "office_id": "7a40eba5-b659-4d23-9a08-72e2e0a412ae",
+         "relative_url": "/makelaar/80448-sense-vastgoed-en-makelaardij/",
+         "is_primary": false,
+         "logo_id": 182675143,
+         "logo_url": "https://cloud.funda.nl/valentina_media/182/675/143.jpg",
+         "name": "Sense Vastgoed & Makelaardij",
+         "association": "MZV",
+         "id": 80448
+        }
+       ],
+       "number_of_bedrooms": 3,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Slotermeer-Zuidoost",
+        "city": "Amsterdam",
+        "neighbourhood": "Noordoever Sloterplas",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-cortado-waterfront-95-100",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/noordoever-sloterplas",
+         "amsterdam/wijk-slotermeer-zuidoost",
+         "1064ab",
+         "1064",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "house_number": "483",
+        "postal_code": "1064AB",
+        "street_name": "Cortado Waterfront 95-100"
+       },
+       "handover_date_range": {
+        "gte": "2028-09-15T00:00:00+02:00"
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "valentina_media/222/971/319.jpg",
+        "valentina_media/222/970/900.jpg",
+        "valentina_media/222/971/324.jpg",
+        "valentina_media/222/970/863.jpg",
+        "valentina_media/222/971/160.jpg",
+        "valentina_media/222/971/332.jpg",
+        "valentina_media/222/971/169.jpg",
+        "valentina_media/222/971/335.jpg",
+        "valentina_media/222/970/895.jpg",
+        "valentina_media/222/970/866.jpg",
+        "valentina_media/222/970/883.jpg",
+        "valentina_media/222/970/869.jpg",
+        "valentina_media/222/970/872.jpg",
+        "valentina_media/222/970/875.jpg",
+        "valentina_media/222/970/914.jpg",
+        "valentina_media/222/971/338.jpg",
+        "valentina_media/222/971/206.jpg",
+        "valentina_media/222/971/230.jpg",
+        "valentina_media/222/971/342.jpg",
+        "valentina_media/222/971/239.jpg",
+        "valentina_media/222/971/270.jpg",
+        "valentina_media/222/971/351.jpg",
+        "valentina_media/222/971/275.jpg",
+        "valentina_media/222/971/304.jpg",
+        "valentina_media/222/971/308.jpg",
+        "valentina_media/222/971/311.jpg",
+        "valentina_media/222/971/314.jpg",
+        "valentina_media/222/971/329.jpg",
+        "valentina_media/222/971/347.jpg",
+        "valentina_media/222/971/356.jpg",
+        "valentina_media/222/971/368.jpg",
+        "valentina_media/222/971/370.jpg",
+        "valentina_media/222/971/382.jpg",
+        "valentina_media/222/971/389.jpg",
+        "valentina_media/222/971/393.jpg",
+        "valentina_media/222/971/396.jpg",
+        "valentina_media/222/971/400.jpg",
+        "valentina_media/222/971/404.jpg",
+        "valentina_media/222/971/413.jpg",
+        "valentina_media/222/971/421.jpg",
+        "valentina_media/222/971/425.jpg",
+        "valentina_media/222/971/428.jpg",
+        "valentina_media/222/971/431.jpg",
+        "valentina_media/222/971/434.jpg",
+        "valentina_media/222/971/442.jpg",
+        "valentina_media/222/971/445.jpg",
+        "valentina_media/222/971/451.jpg",
+        "valentina_media/222/971/455.jpg"
+       ],
+       "energy_label": "A++",
+       "project": {
+        "agent": [
+         {
+          "office_id": "70de39d6-c4fb-4393-ac40-cb617bc14599",
+          "relative_url": "/makelaar/24605-hallie-en-van-klooster-makelaardij/",
+          "is_primary": true,
+          "logo_id": 224742835,
+          "logo_url": "https://cloud.funda.nl/valentina_media/224/742/835.jpg",
+          "name": "Hallie & Van Klooster Makelaardij",
+          "association": "NVM",
+          "id": 24605
+         },
+         {
+          "office_id": "7a40eba5-b659-4d23-9a08-72e2e0a412ae",
+          "relative_url": "/makelaar/80448-sense-vastgoed-en-makelaardij/",
+          "is_primary": false,
+          "logo_id": 182675143,
+          "logo_url": "https://cloud.funda.nl/valentina_media/182/675/143.jpg",
+          "name": "Sense Vastgoed & Makelaardij",
+          "association": "MZV",
+          "id": 80448
+         }
+        ],
+        "promo_text": "Dicht bij de stad en toch in het groen, met de Sloterplas in zicht!",
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Slotermeer-Zuidoost",
+         "city": "Amsterdam",
+         "neighbourhood": "Noordoever Sloterplas",
+         "house_number_suffix": "",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "849",
+         "postal_code": "1064AB",
+         "street_name": ""
+        },
+        "handover_date_range": {
+         "gte": "2028-09-15T00:00:00+02:00"
+        },
+        "blikvanger": {
+         "text": "Dicht bij de stad en toch in het groen, met de Sloterplas in zicht!",
+         "enabled": true
+        },
+        "photo_image_id": [
+         "valentina_media/222/810/874.jpg",
+         "tiara-media/1f967beb-9c19-42ea-88d0-f29255d122b8/28d5e2c3-653e-43f4-afe9-e870ca7f32e5",
+         "valentina_media/222/810/843.jpg",
+         "valentina_media/222/810/869.jpg",
+         "valentina_media/222/833/828.jpg",
+         "valentina_media/222/810/842.jpg",
+         "valentina_media/223/452/886.jpg",
+         "valentina_media/222/810/845.jpg",
+         "valentina_media/222/833/825.jpg",
+         "valentina_media/222/810/862.jpg",
+         "valentina_media/222/810/860.jpg",
+         "valentina_media/222/810/887.jpg",
+         "valentina_media/222/810/844.jpg",
+         "valentina_media/222/810/841.jpg",
+         "valentina_media/222/810/846.jpg",
+         "valentina_media/222/810/888.jpg",
+         "valentina_media/222/810/847.jpg",
+         "valentina_media/222/810/848.jpg",
+         "valentina_media/222/810/849.jpg",
+         "valentina_media/222/810/850.jpg",
+         "valentina_media/222/810/851.jpg",
+         "valentina_media/222/833/831.jpg",
+         "valentina_media/222/810/852.jpg",
+         "valentina_media/222/810/853.jpg",
+         "valentina_media/222/810/854.jpg",
+         "valentina_media/222/810/855.jpg",
+         "valentina_media/222/810/856.jpg",
+         "valentina_media/222/810/857.jpg",
+         "valentina_media/222/810/858.jpg",
+         "valentina_media/222/810/859.jpg",
+         "valentina_media/222/810/889.jpg",
+         "valentina_media/222/810/861.jpg",
+         "valentina_media/222/810/863.jpg",
+         "valentina_media/222/810/864.jpg",
+         "valentina_media/222/810/865.jpg",
+         "valentina_media/222/833/834.jpg",
+         "valentina_media/222/810/866.jpg",
+         "valentina_media/222/810/867.jpg",
+         "valentina_media/222/810/868.jpg",
+         "valentina_media/222/810/870.jpg",
+         "valentina_media/222/810/871.jpg",
+         "valentina_media/222/810/872.jpg",
+         "valentina_media/222/810/873.jpg",
+         "valentina_media/222/810/875.jpg",
+         "valentina_media/222/810/876.jpg",
+         "valentina_media/222/810/877.jpg",
+         "valentina_media/222/810/878.jpg",
+         "valentina_media/222/810/879.jpg",
+         "valentina_media/222/833/837.jpg",
+         "valentina_media/222/810/880.jpg",
+         "valentina_media/222/810/881.jpg",
+         "valentina_media/222/810/882.jpg",
+         "valentina_media/222/810/883.jpg",
+         "valentina_media/222/810/884.jpg",
+         "valentina_media/222/810/885.jpg",
+         "valentina_media/222/810/886.jpg"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 47,
+         "lte": 170
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-ace-amsterdam-fase-2/43290934/",
+        "price": {
+         "selling_price": [
+          387000,
+          1118000
+         ],
+         "selling_price_range": {
+          "gte": 387000,
+          "lte": 1118000
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "ACE Amsterdam fase 2",
+        "construction_date_range": {
+         "gte": "2026-12-15T00:00:00+01:00",
+         "lte": "2028-09-15T00:00:00+02:00"
+        },
+        "id": 7845571,
+        "tiny_id": "43290934",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "10687b09-0a59-478d-85ba-78fec406b0f9",
+          "open_house_date_range": {
+           "gte": "2026-05-07T15:00:00+02:00",
+           "lte": "2026-05-07T17:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-05-07T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "6ca444b6-cb38-4402-93fa-81ee5c7d1731",
+          "open_house_date_range": {
+           "gte": "2026-06-18T15:00:00+02:00",
+           "lte": "2026-06-18T17:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-06-18T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "8425c9e2-90c1-4905-9732-8bdf806fc7a8",
+          "open_house_date_range": {
+           "gte": "2026-05-28T15:00:00+02:00",
+           "lte": "2026-05-28T17:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-05-28T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "8f787800-9edd-49f0-a11d-b4ac285b5aa0",
+          "open_house_date_range": {
+           "gte": "2026-07-09T15:00:00+02:00",
+           "lte": "2026-07-09T17:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-07-09T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "a817b7cc-5229-4692-b4c8-a190e226378f",
+          "open_house_date_range": {
+           "gte": "2026-09-22T15:00:00+02:00",
+           "lte": "2026-09-22T18:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-09-22T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "ffc1836d-3af9-4083-8984-01ebeb5172a9",
+          "open_house_date_range": {
+           "gte": "2026-03-10T17:00:00+01:00",
+           "lte": "2026-03-10T19:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-03-10T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2026-01-06T03:15:03.1130000+01:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "blikvanger",
+         "floorplan",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "toppositie",
+         "video",
+         "virtual_tour",
+         "woning_in_beeld",
+         "ranking_position_c",
+         "extra_large_photo",
+         "extra_photos",
+         "preview_gallery",
+         "gallery_scroll_large",
+         "promo_text",
+         "map_result_price_marker",
+         "blikvanger_label",
+         "association_logo",
+         "brochure",
+         "agent_name",
+         "agent_profile_link",
+         "search_large_agent_logo",
+         "ldp_agent_logo",
+         "search_personal_contact_block",
+         "ldp_personal_contact_block",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area": [
+        96
+       ],
+       "floor_area_range": {
+        "gte": 96,
+        "lte": 96
+       },
+       "type": "single",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         701000
+        ],
+        "selling_price_range": {
+         "gte": 701000,
+         "lte": 701000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2026-12-15T00:00:00+01:00",
+        "lte": "2028-09-15T00:00:00+02:00"
+       },
+       "id": 7849751,
+       "available_media_types": [
+        "floor_plan",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "058bdfd9-d2fd-4c2b-8f4e-acbc04fd9ec5",
+         "open_house_date_range": {
+          "gte": "2026-07-09T15:00:00+02:00",
+          "lte": "2026-07-09T17:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-07-09T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "33eafe71-41e1-42d7-a506-d9230030bd37",
+         "open_house_date_range": {
+          "gte": "2026-05-07T15:00:00+02:00",
+          "lte": "2026-05-07T17:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-05-07T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "4fca059a-395d-4ffe-ac91-a8ff251ff894",
+         "open_house_date_range": {
+          "gte": "2026-09-22T15:00:00+02:00",
+          "lte": "2026-09-22T18:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-09-22T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "699bd08a-a3b4-4138-a4db-75e142d86b36",
+         "open_house_date_range": {
+          "gte": "2026-06-18T15:00:00+02:00",
+          "lte": "2026-06-18T17:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-06-18T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "7aed3f06-fe79-4ce8-a930-6b2d397fc872",
+         "open_house_date_range": {
+          "gte": "2026-05-28T15:00:00+02:00",
+          "lte": "2026-05-28T17:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-05-28T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "86454a12-4f79-4eb8-97c3-ac134895011e",
+         "open_house_date_range": {
+          "gte": "2026-03-10T17:00:00+01:00",
+          "lte": "2026-03-10T19:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-03-10T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2026-01-08T19:30:02.0570000+01:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "brochure",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-cortado-waterfront-95-100-bouwnr-483/43294114/",
+       "status": "none",
+       "number_of_rooms": 4
+      },
+      "fields": {
+       "collapse_id": [
+        "7845571"
+       ]
+      },
+      "sort": [
+       37500,
+       7849751
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 83,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8012939",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "b8cb9202-ba4e-4af4-8913-9f31a97289c2",
+         "relative_url": "/makelaar/24592-ramon-mossel-makelaardij-og-bv/",
+         "is_primary": true,
+         "logo_id": 167549775,
+         "logo_url": "https://cloud.funda.nl/valentina_media/167/549/775.jpg",
+         "name": "Ramón Mossel Makelaardij o.g. B.V.",
+         "association": "NVM",
+         "id": 24592
+        }
+       ],
+       "promo_text": "Ruim 4-kamer appartement met balkon van 12 m2 op zuidwesten",
+       "blikvanger": {
+        "enabled": false
+       },
+       "sale_date_range": {
+        "gte": "2026-06-01T00:00:00+02:00",
+        "lte": "2027-01-01T00:00:00+01:00"
+       },
+       "photo_image_id": [
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/fc9d1479-8a6c-4920-aa4d-0d76eb221ad7",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/65d476cc-2273-4c26-b542-433ae92a680a",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/fe8af597-5e77-45c1-b557-fed8517fd519",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/7ebcb2f2-835a-4dfc-9500-b9db460a535a",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/a6752b12-e3be-4a5f-bede-6102c8588cbf",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/4d539b7c-2327-41eb-bac3-e086c779809c",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/8f29e08d-1c21-452c-9362-72c1db779b37",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/a29b6d0b-f39a-46c0-86de-2c6683361067",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/3022496d-2390-49a2-81ed-a4a400ff9e4d",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/257bbe51-9cec-494e-8894-a091c308274b",
+        "tiara-media/2addeeb0-9bce-448d-871d-5c59df027375/00bce56d-6e7a-48ef-9da0-59c088a85edc"
+       ],
+       "energy_label": "A+++",
+       "project": {
+        "agent": [
+         {
+          "office_id": "b8cb9202-ba4e-4af4-8913-9f31a97289c2",
+          "relative_url": "/makelaar/24592-ramon-mossel-makelaardij-og-bv/",
+          "is_primary": true,
+          "logo_id": 167549775,
+          "logo_url": "https://cloud.funda.nl/valentina_media/167/549/775.jpg",
+          "name": "Ramón Mossel Makelaardij o.g. B.V.",
+          "association": "NVM",
+          "id": 24592
+         }
+        ],
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Zeeburgereiland/Bovendiep",
+         "city": "Amsterdam",
+         "neighbourhood": "Sluisbuurt",
+         "house_number_suffix": "",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "243",
+         "postal_code": "1095PG",
+         "street_name": ""
+        },
+        "in_preparation_date_range": {
+         "lte": "2026-06-01T00:00:00+02:00"
+        },
+        "handover_date_range": {
+         "gte": "2028-03-01T00:00:00+01:00"
+        },
+        "sale_date_range": {
+         "gte": "2026-06-01T00:00:00+02:00",
+         "lte": "2027-01-01T00:00:00+01:00"
+        },
+        "photo_image_id": [
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/9b0359e7-252b-451b-95b0-06048f3826ad",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/c647fb72-2d46-4d6d-81a0-284d7a1efea5",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/c155985a-2459-4117-b7fa-6d0543507e24",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/d4f654da-ddb6-4056-8f51-59867c8620c8",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/bad13afd-ebce-4f25-b802-c5f604ded7c4",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/aff1a59b-caad-4f4a-9ce2-2cb4d61b8ac4",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/78dc23b6-4065-45dc-a580-f7aae2ccc993",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/9416c876-f036-45b3-9f69-3626deec56ed",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/682c066d-05d3-479e-a74c-b0a9a0c5f014",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/f1dff511-148b-4979-b0ac-f9657b4c37cb",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/dc8f5d57-34f4-4851-8fd0-043c40d7f58c",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/f6d6bda4-c3af-43e7-bf21-3512fe41e07f",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/307267ab-aaed-485f-8e17-acc1e2cf29cc",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/5b9afe0f-a72b-4afc-92e5-8af1b547cde4",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/1d5d1040-541e-43ec-9227-097e9cb5cad8",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/68b8693d-05cf-47b2-801b-bfc3caec08a2",
+         "tiara-media/3e1aace6-a466-42c1-ac91-27fae0d0bb6b/092633a2-7b03-42bf-b138-8b7e2b4ebc28"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 46,
+         "lte": 121
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-olga/43340498/",
+        "price": {
+         "selling_price": [
+          350000,
+          899000
+         ],
+         "selling_price_range": {
+          "gte": 350000,
+          "lte": 899000
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "OLGA",
+        "construction_date_range": {
+         "gte": "2027-01-01T00:00:00+01:00",
+         "lte": "2028-03-01T00:00:00+01:00"
+        },
+        "id": 7995035,
+        "tiny_id": "43340498",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "014299ab-548d-4821-8ab4-519c13dee91b",
+          "open_house_date_range": {
+           "gte": "2026-10-03T11:00:00+02:00",
+           "lte": "2026-10-03T13:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-10-03T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2026-05-09T10:51:25.4500000+02:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "floorplan",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "toppositie",
+         "video",
+         "virtual_tour",
+         "woning_in_beeld",
+         "ranking_position_c",
+         "medium_photo",
+         "map_result_price_marker",
+         "association_logo",
+         "brochure",
+         "agent_name",
+         "agent_profile_link",
+         "ldp_agent_logo",
+         "ldp_personal_contact_block",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area_range": {
+        "gte": 107,
+        "lte": 107
+       },
+       "type": "single",
+       "price": {
+        "selling_price": [
+         749000
+        ],
+        "selling_price_range": {
+         "gte": 749000,
+         "lte": 749000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2027-01-01T00:00:00+01:00",
+        "lte": "2028-03-01T00:00:00+01:00"
+       },
+       "id": 8012939,
+       "available_media_types": [
+        "floor_plan",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "821d42c8-0c6d-4614-883f-8054d740a85c",
+         "open_house_date_range": {
+          "gte": "2026-10-03T11:00:00+02:00",
+          "lte": "2026-10-03T13:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-10-03T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "brochure",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "number_of_bedrooms": 3,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Zeeburgereiland/Bovendiep",
+        "city": "Amsterdam",
+        "neighbourhood": "Sluisbuurt",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-sky-maisonnettes",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/sluisbuurt",
+         "amsterdam/wijk-zeeburgereiland-bovendiep",
+         "1095pg",
+         "1095",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "house_number": "10",
+        "postal_code": "1095PG",
+        "street_name": "Sky Maisonnettes"
+       },
+       "handover_date_range": {
+        "gte": "2028-03-01T00:00:00+01:00"
+       },
+       "object_type": "apartment",
+       "floor_area": [
+        107
+       ],
+       "agent_personal_contact": [
+        {
+         "office_id": "b8cb9202-ba4e-4af4-8913-9f31a97289c2",
+         "office_name": "Ramón Mossel Makelaardij o.g. B.V.",
+         "full_name": "Camilla Kerkhof",
+         "office_relative_url": "/makelaar/24592-ramon-mossel-makelaardij-og-bv/",
+         "image_url": "https://cloud.funda.nl/valentina_media/187/493/437.jpg",
+         "tiara_office_id": 24592,
+         "office_association": "NVM",
+         "employee_id": "086e7537-c0f9-4856-9f35-673d9795f077",
+         "office_logo_id": 167549775
+        }
+       ],
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "publish_date": "2026-05-22T13:04:58.2570000+02:00",
+       "status": "none",
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-sky-maisonnettes-bouwnr-10/44467392/",
+       "number_of_rooms": 4
+      },
+      "fields": {
+       "collapse_id": [
+        "7995035"
+       ]
+      },
+      "sort": [
+       36300,
+       8012939
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 23,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7874322",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+         "relative_url": "/makelaar/24067-broersma-wonen/",
+         "is_primary": true,
+         "logo_id": 222582925,
+         "logo_url": "https://cloud.funda.nl/valentina_media/222/582/925.jpg",
+         "name": "Broersma Wonen",
+         "association": "NVM",
+         "id": 24067
+        },
+        {
+         "office_id": "b8cb9202-ba4e-4af4-8913-9f31a97289c2",
+         "relative_url": "/makelaar/24592-ramon-mossel-makelaardij-og-bv/",
+         "is_primary": false,
+         "logo_id": 167549775,
+         "logo_url": "https://cloud.funda.nl/valentina_media/167/549/775.jpg",
+         "name": "Ramón Mossel Makelaardij o.g. B.V.",
+         "association": "NVM",
+         "id": 24592
+        }
+       ],
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Zuidas",
+        "city": "Amsterdam",
+        "neighbourhood": "VU-kwartier",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-type-b2",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/vu-kwartier",
+         "amsterdam/wijk-zuidas",
+         "1081la",
+         "1081",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "house_number": "8",
+        "postal_code": "1081LA",
+        "street_name": "Type B2"
+       },
+       "object_type": "apartment",
+       "sale_date_range": {
+        "gte": "2026-02-11T00:00:00+01:00",
+        "lte": "2026-11-02T00:00:00+01:00"
+       },
+       "photo_image_id": [
+        "valentina_media/223/881/455.jpg",
+        "valentina_media/226/677/813.jpg",
+        "valentina_media/223/881/466.jpg",
+        "valentina_media/226/173/048.jpg",
+        "valentina_media/223/881/472.jpg",
+        "valentina_media/223/881/478.jpg",
+        "valentina_media/223/881/482.jpg",
+        "valentina_media/223/881/510.jpg",
+        "valentina_media/223/881/516.jpg",
+        "valentina_media/223/881/522.jpg",
+        "valentina_media/224/077/559.jpg",
+        "valentina_media/223/881/525.jpg",
+        "valentina_media/223/881/528.jpg",
+        "valentina_media/223/881/530.jpg",
+        "valentina_media/223/881/533.jpg",
+        "valentina_media/223/881/550.jpg",
+        "valentina_media/223/881/538.jpg"
+       ],
+       "energy_label": "A+++",
+       "project": {
+        "agent": [
+         {
+          "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+          "relative_url": "/makelaar/24067-broersma-wonen/",
+          "is_primary": true,
+          "logo_id": 222582925,
+          "logo_url": "https://cloud.funda.nl/valentina_media/222/582/925.jpg",
+          "name": "Broersma Wonen",
+          "association": "NVM",
+          "id": 24067
+         },
+         {
+          "office_id": "b8cb9202-ba4e-4af4-8913-9f31a97289c2",
+          "relative_url": "/makelaar/24592-ramon-mossel-makelaardij-og-bv/",
+          "is_primary": false,
+          "logo_id": 167549775,
+          "logo_url": "https://cloud.funda.nl/valentina_media/167/549/775.jpg",
+          "name": "Ramón Mossel Makelaardij o.g. B.V.",
+          "association": "NVM",
+          "id": 24592
+         }
+        ],
+        "promo_text": "Boutique wonen op de Zuidas",
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Zuidas",
+         "city": "Amsterdam",
+         "neighbourhood": "VU-kwartier",
+         "house_number_suffix": "",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "1542",
+         "postal_code": "1081LA",
+         "street_name": ""
+        },
+        "in_preparation_date_range": {
+         "lte": "2026-02-11T00:00:00+01:00"
+        },
+        "blikvanger": {
+         "text": "Boutique wonen op de Zuidas",
+         "enabled": true
+        },
+        "sale_date_range": {
+         "gte": "2026-02-11T00:00:00+01:00",
+         "lte": "2026-11-02T00:00:00+01:00"
+        },
+        "photo_image_id": [
+         "valentina_media/222/589/625.jpg",
+         "valentina_media/222/589/626.jpg",
+         "valentina_media/222/589/639.jpg",
+         "valentina_media/222/589/627.jpg",
+         "valentina_media/222/589/635.jpg",
+         "valentina_media/222/589/628.jpg",
+         "valentina_media/222/589/638.jpg",
+         "tiara-media/bf6d5596-ee8b-427c-94d4-1501cc0ef2ab/b4d54b2f-256e-40e7-97b2-1a593b0f441a",
+         "tiara-media/bf6d5596-ee8b-427c-94d4-1501cc0ef2ab/037ad590-75d6-4ec9-86ef-0787514fe98d",
+         "valentina_media/226/975/488.jpg",
+         "valentina_media/226/975/480.jpg",
+         "valentina_media/222/589/629.jpg",
+         "valentina_media/222/589/630.jpg",
+         "valentina_media/222/589/631.jpg",
+         "valentina_media/222/589/632.jpg",
+         "valentina_media/222/589/633.jpg",
+         "valentina_media/222/589/634.jpg",
+         "valentina_media/222/589/636.jpg",
+         "valentina_media/222/589/640.jpg",
+         "valentina_media/222/589/641.jpg",
+         "valentina_media/222/589/642.jpg",
+         "valentina_media/222/589/643.jpg",
+         "valentina_media/222/589/646.jpg",
+         "valentina_media/222/589/644.jpg",
+         "valentina_media/222/589/645.jpg",
+         "valentina_media/222/589/647.jpg",
+         "valentina_media/222/589/648.jpg",
+         "valentina_media/222/589/649.jpg",
+         "valentina_media/222/586/601.jpg",
+         "valentina_media/222/586/605.jpg",
+         "valentina_media/222/586/609.jpg",
+         "valentina_media/222/586/604.jpg",
+         "valentina_media/222/586/611.jpg",
+         "valentina_media/222/586/606.jpg",
+         "valentina_media/224/077/533.jpg"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 72,
+         "lte": 213
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-ceci/43295467/",
+        "price": {
+         "selling_price": [
+          950000,
+          3450000
+         ],
+         "selling_price_range": {
+          "gte": 950000,
+          "lte": 3450000
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "Ceci",
+        "construction_date_range": {
+         "gte": "2026-11-02T00:00:00+01:00"
+        },
+        "id": 7840004,
+        "tiny_id": "43295467",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "5307f433-b51c-4660-bef8-7cecdb6e0b34",
+          "open_house_date_range": {
+           "gte": "2026-03-28T11:00:00+01:00",
+           "lte": "2026-03-28T15:00:00+01:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-03-28T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2025-12-23T21:26:00+01:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "blikvanger",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "video",
+         "ranking_position_c",
+         "extra_large_photo",
+         "extra_photos",
+         "preview_gallery",
+         "gallery_scroll_large",
+         "promo_text",
+         "map_result_price_marker",
+         "blikvanger_label",
+         "association_logo",
+         "agent_name",
+         "agent_profile_link",
+         "search_large_agent_logo",
+         "ldp_agent_logo",
+         "search_personal_contact_block",
+         "ldp_personal_contact_block",
+         "contact_block_agent_branding",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area": [
+        92
+       ],
+       "floor_area_range": {
+        "gte": 92,
+        "lte": 92
+       },
+       "type": "single",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         1075000
+        ],
+        "selling_price_range": {
+         "gte": 1075000,
+         "lte": 1075000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2026-11-02T00:00:00+01:00"
+       },
+       "id": 7874322,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "43e02f59-4cfc-4c4a-b5d3-7689d0ae5b78",
+         "open_house_date_range": {
+          "gte": "2026-03-28T11:00:00+01:00",
+          "lte": "2026-03-28T13:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-03-28T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2026-01-29T16:23:40.4170000+01:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "video",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "contact_block_agent_branding",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-type-b2-bouwnr-8/43229785/",
+       "status": "under_option",
+       "number_of_rooms": 3
+      },
+      "fields": {
+       "collapse_id": [
+        "7840004"
+       ]
+      },
+      "sort": [
+       35000,
+       7874322
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 25,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7724281",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "70de39d6-c4fb-4393-ac40-cb617bc14599",
+         "relative_url": "/makelaar/24605-hallie-en-van-klooster-makelaardij/",
+         "is_primary": true,
+         "logo_id": 224742835,
+         "logo_url": "https://cloud.funda.nl/valentina_media/224/742/835.jpg",
+         "name": "Hallie & Van Klooster Makelaardij",
+         "association": "NVM",
+         "id": 24605
+        }
+       ],
+       "sale_date_range": {
+        "gte": "2025-09-29T00:00:00+02:00",
+        "lte": "2026-03-31T00:00:00+02:00"
+       },
+       "photo_image_id": [
+        "valentina_media/217/548/062.jpg",
+        "valentina_media/217/548/064.jpg",
+        "valentina_media/217/548/065.jpg",
+        "valentina_media/217/548/066.jpg",
+        "valentina_media/217/548/067.jpg",
+        "valentina_media/217/548/068.jpg",
+        "valentina_media/217/548/069.jpg",
+        "valentina_media/217/548/070.jpg",
+        "valentina_media/217/548/071.jpg",
+        "valentina_media/217/548/072.jpg",
+        "valentina_media/217/548/073.jpg",
+        "valentina_media/217/548/074.jpg",
+        "valentina_media/217/548/076.jpg",
+        "valentina_media/217/548/077.jpg",
+        "valentina_media/217/548/078.jpg",
+        "valentina_media/217/548/079.jpg",
+        "valentina_media/217/548/083.jpg",
+        "valentina_media/217/548/080.jpg",
+        "valentina_media/217/548/081.jpg",
+        "valentina_media/217/548/082.jpg"
+       ],
+       "energy_label": "unknown",
+       "project": {
+        "agent": [
+         {
+          "office_id": "70de39d6-c4fb-4393-ac40-cb617bc14599",
+          "relative_url": "/makelaar/24605-hallie-en-van-klooster-makelaardij/",
+          "is_primary": true,
+          "logo_id": 224742835,
+          "logo_url": "https://cloud.funda.nl/valentina_media/224/742/835.jpg",
+          "name": "Hallie & Van Klooster Makelaardij",
+          "association": "NVM",
+          "id": 24605
+         }
+        ],
+        "promo_text": "In de zomer van '27 duurzaam wonen, in het centrum en op eigen grond!",
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Oostelijke Eilanden/Kadijken",
+         "city": "Amsterdam",
+         "neighbourhood": "Oostenburg",
+         "house_number_suffix": "",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "113",
+         "postal_code": "1018LL",
+         "street_name": ""
+        },
+        "in_preparation_date_range": {
+         "lte": "2025-09-29T00:00:00+02:00"
+        },
+        "handover_date_range": {
+         "gte": "2027-06-30T00:00:00+02:00"
+        },
+        "blikvanger": {
+         "text": "In de zomer van '27 duurzaam wonen, in het centrum en op eigen grond!",
+         "enabled": true
+        },
+        "sale_date_range": {
+         "gte": "2025-09-29T00:00:00+02:00",
+         "lte": "2026-03-31T00:00:00+02:00"
+        },
+        "photo_image_id": [
+         "valentina_media/217/539/074.jpg",
+         "valentina_media/217/539/073.jpg",
+         "valentina_media/217/540/720.jpg",
+         "valentina_media/217/539/075.jpg",
+         "valentina_media/217/539/076.jpg",
+         "valentina_media/217/539/077.jpg",
+         "valentina_media/217/539/078.jpg",
+         "valentina_media/217/539/080.jpg",
+         "valentina_media/217/539/081.jpg",
+         "valentina_media/217/539/082.jpg",
+         "valentina_media/217/539/084.jpg",
+         "valentina_media/217/539/085.jpg",
+         "valentina_media/217/539/086.jpg",
+         "valentina_media/217/539/088.jpg",
+         "valentina_media/217/539/089.jpg",
+         "valentina_media/217/539/091.jpg",
+         "valentina_media/217/539/093.jpg",
+         "valentina_media/217/539/094.jpg",
+         "valentina_media/217/539/095.jpg",
+         "valentina_media/217/539/096.jpg",
+         "valentina_media/217/539/098.jpg",
+         "valentina_media/217/539/099.jpg",
+         "valentina_media/217/539/100.jpg",
+         "valentina_media/217/539/101.jpg",
+         "valentina_media/217/539/104.jpg",
+         "valentina_media/217/539/105.jpg",
+         "valentina_media/217/539/106.jpg",
+         "valentina_media/217/539/107.jpg",
+         "valentina_media/217/539/108.jpg",
+         "valentina_media/217/759/371.jpg",
+         "valentina_media/217/759/373.jpg",
+         "valentina_media/217/759/375.jpg",
+         "valentina_media/217/759/376.jpg",
+         "valentina_media/217/759/378.jpg",
+         "valentina_media/217/759/379.jpg",
+         "valentina_media/217/539/109.jpg",
+         "valentina_media/219/650/750.jpg",
+         "valentina_media/217/539/113.jpg"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 51,
+         "lte": 157
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-the-triplets/43099528/",
+        "price": {
+         "selling_price": [
+          610000,
+          1999995
+         ],
+         "selling_price_range": {
+          "gte": 610000,
+          "lte": 1999995
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "The Triplets",
+        "construction_date_range": {
+         "gte": "2026-03-31T00:00:00+02:00",
+         "lte": "2027-06-30T00:00:00+02:00"
+        },
+        "id": 7644165,
+        "tiny_id": "43099528",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "5ab2517f-ffea-44a3-9e9b-b3c4e7ac64bf",
+          "open_house_date_range": {
+           "gte": "2025-10-01T18:00:00+02:00",
+           "lte": "2025-10-01T20:00:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-10-01T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         },
+         {
+          "open_house_id": "6953f516-d3c7-40f2-b9ef-37e2bba8f04f",
+          "open_house_date_range": {
+           "gte": "2026-05-02T10:00:00+02:00",
+           "lte": "2026-05-02T11:30:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2026-05-02T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2025-07-10T17:03:01.8470000+02:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "blikvanger",
+         "floorplan",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "toppositie",
+         "video",
+         "virtual_tour",
+         "woning_in_beeld",
+         "ranking_position_c",
+         "extra_large_photo",
+         "extra_photos",
+         "preview_gallery",
+         "gallery_scroll_large",
+         "promo_text",
+         "map_result_price_marker",
+         "blikvanger_label",
+         "association_logo",
+         "brochure",
+         "agent_name",
+         "agent_profile_link",
+         "search_large_agent_logo",
+         "ldp_agent_logo",
+         "search_personal_contact_block",
+         "ldp_personal_contact_block",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area_range": {
+        "gte": 147,
+        "lte": 147
+       },
+       "type": "single",
+       "price": {
+        "selling_price": [
+         1645000
+        ],
+        "selling_price_range": {
+         "gte": 1645000,
+         "lte": 1645000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2026-03-31T00:00:00+02:00",
+        "lte": "2027-06-30T00:00:00+02:00"
+       },
+       "id": 7724281,
+       "available_media_types": [
+        "floor_plan",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2026-11-14T10:00:00+01:00",
+          "lte": "2026-11-14T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-11-14T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2026-11-21T10:00:00+01:00",
+          "lte": "2026-11-21T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-11-21T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2026-11-28T10:00:00+01:00",
+          "lte": "2026-11-28T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-11-28T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2026-12-05T10:00:00+01:00",
+          "lte": "2026-12-05T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-12-05T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2026-12-12T10:00:00+01:00",
+          "lte": "2026-12-12T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-12-12T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2026-12-19T10:00:00+01:00",
+          "lte": "2026-12-19T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-12-19T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2026-12-26T10:00:00+01:00",
+          "lte": "2026-12-26T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-12-26T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-01-02T10:00:00+01:00",
+          "lte": "2027-01-02T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-02T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-01-09T10:00:00+01:00",
+          "lte": "2027-01-09T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-09T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-01-16T10:00:00+01:00",
+          "lte": "2027-01-16T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-16T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-01-23T10:00:00+01:00",
+          "lte": "2027-01-23T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-23T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-01-30T10:00:00+01:00",
+          "lte": "2027-01-30T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-30T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-02-06T10:00:00+01:00",
+          "lte": "2027-02-06T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-02-06T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-02-13T10:00:00+01:00",
+          "lte": "2027-02-13T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-02-13T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-02-20T10:00:00+01:00",
+          "lte": "2027-02-20T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-02-20T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-02-27T10:00:00+01:00",
+          "lte": "2027-02-27T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-02-27T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-03-06T10:00:00+01:00",
+          "lte": "2027-03-06T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-03-06T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-03-13T10:00:00+01:00",
+          "lte": "2027-03-13T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-03-13T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-03-20T10:00:00+01:00",
+          "lte": "2027-03-20T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-03-20T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-03-27T10:00:00+01:00",
+          "lte": "2027-03-27T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-03-27T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-04-03T10:00:00+02:00",
+          "lte": "2027-04-03T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-04-03T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-04-10T10:00:00+02:00",
+          "lte": "2027-04-10T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-04-10T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-04-17T10:00:00+02:00",
+          "lte": "2027-04-17T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-04-17T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-04-24T10:00:00+02:00",
+          "lte": "2027-04-24T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-04-24T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-05-01T10:00:00+02:00",
+          "lte": "2027-05-01T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-05-01T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "64983438-a39f-4180-8f0e-92eb53c36baa",
+         "open_house_date_range": {
+          "gte": "2027-05-08T10:00:00+02:00",
+          "lte": "2027-05-08T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-05-08T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "afb38a24-b96b-48e3-834f-7e1340b8657b",
+         "open_house_date_range": {
+          "gte": "2026-05-02T10:00:00+02:00",
+          "lte": "2026-05-02T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-05-02T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2026-11-14T10:00:00+01:00",
+          "lte": "2026-11-14T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-11-14T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2026-11-21T10:00:00+01:00",
+          "lte": "2026-11-21T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-11-21T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2026-11-28T10:00:00+01:00",
+          "lte": "2026-11-28T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-11-28T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2026-12-05T10:00:00+01:00",
+          "lte": "2026-12-05T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-12-05T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2026-12-12T10:00:00+01:00",
+          "lte": "2026-12-12T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-12-12T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2026-12-19T10:00:00+01:00",
+          "lte": "2026-12-19T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-12-19T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2026-12-26T10:00:00+01:00",
+          "lte": "2026-12-26T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-12-26T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-01-02T10:00:00+01:00",
+          "lte": "2027-01-02T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-02T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-01-09T10:00:00+01:00",
+          "lte": "2027-01-09T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-09T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-01-16T10:00:00+01:00",
+          "lte": "2027-01-16T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-16T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-01-23T10:00:00+01:00",
+          "lte": "2027-01-23T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-23T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-01-30T10:00:00+01:00",
+          "lte": "2027-01-30T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-01-30T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-02-06T10:00:00+01:00",
+          "lte": "2027-02-06T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-02-06T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-02-13T10:00:00+01:00",
+          "lte": "2027-02-13T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-02-13T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-02-20T10:00:00+01:00",
+          "lte": "2027-02-20T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-02-20T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-02-27T10:00:00+01:00",
+          "lte": "2027-02-27T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-02-27T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-03-06T10:00:00+01:00",
+          "lte": "2027-03-06T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-03-06T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-03-13T10:00:00+01:00",
+          "lte": "2027-03-13T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-03-13T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-03-20T10:00:00+01:00",
+          "lte": "2027-03-20T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-03-20T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-03-27T10:00:00+01:00",
+          "lte": "2027-03-27T11:30:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-03-27T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-04-03T10:00:00+02:00",
+          "lte": "2027-04-03T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-04-03T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-04-10T10:00:00+02:00",
+          "lte": "2027-04-10T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-04-10T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-04-17T10:00:00+02:00",
+          "lte": "2027-04-17T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-04-17T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-04-24T10:00:00+02:00",
+          "lte": "2027-04-24T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-04-24T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-05-01T10:00:00+02:00",
+          "lte": "2027-05-01T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-05-01T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "cd840a0c-45be-41d6-90a4-6f2a1db38c7a",
+         "open_house_date_range": {
+          "gte": "2027-05-08T10:00:00+02:00",
+          "lte": "2027-05-08T11:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2027-05-08T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "f457d755-154b-4998-b14b-f1a818eb6606",
+         "open_house_date_range": {
+          "gte": "2025-10-01T18:00:00+02:00",
+          "lte": "2025-10-01T20:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2025-10-01T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "toppositie",
+        "video",
+        "virtual_tour",
+        "woning_in_beeld",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "brochure",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "promotional_products_eligibility"
+       ],
+       "number_of_bedrooms": 4,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Oostelijke Eilanden/Kadijken",
+        "city": "Amsterdam",
+        "neighbourhood": "Oostenburg",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-brownstone",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/oostenburg",
+         "amsterdam/wijk-oostelijke-eilanden-kadijken",
+         "1018ll",
+         "1018",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "house_number": "3",
+        "postal_code": "1018LL",
+        "street_name": "Brownstone"
+       },
+       "handover_date_range": {
+        "gte": "2027-06-30T00:00:00+02:00"
+       },
+       "object_type": "house",
+       "floor_area": [
+        147
+       ],
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "publish_date": "2025-09-20T07:37:09.4900000+02:00",
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/huis-brownstone-bouwnr-3/43179644/",
+       "status": "none",
+       "number_of_rooms": 6
+      },
+      "fields": {
+       "collapse_id": [
+        "7644165"
+       ]
+      },
+      "sort": [
+       34400,
+       7724281
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 21,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7195588",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+         "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+         "is_primary": true,
+         "logo_id": 204507832,
+         "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+         "name": "Eefje Voogd Makelaardij",
+         "association": "NVM",
+         "id": 24705
+        }
+       ],
+       "number_of_bedrooms": 3,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Spaarndammerbuurt/Zeeheldenbuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "Spaarndammerbuurt-Noordwest",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-bredius",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/spaarndammerbuurt-noordwest",
+         "amsterdam/wijk-spaarndammerbuurt-zeeheldenbuurt",
+         "1013sg",
+         "1013",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "house_number": "21",
+        "postal_code": "1013SG",
+        "street_name": "Bredius"
+       },
+       "object_type": "apartment",
+       "sale_date_range": {
+        "gte": "2024-06-24T00:00:00+02:00",
+        "lte": "2024-10-22T00:00:00+02:00"
+       },
+       "photo_image_id": [
+        "valentina_media/192/851/635.jpg",
+        "valentina_media/224/633/553.jpg",
+        "valentina_media/192/851/639.jpg",
+        "valentina_media/192/851/644.jpg",
+        "valentina_media/192/851/649.jpg",
+        "valentina_media/192/851/655.jpg",
+        "valentina_media/192/851/661.jpg",
+        "valentina_media/192/851/665.jpg"
+       ],
+       "energy_label": "unknown",
+       "project": {
+        "agent": [
+         {
+          "office_id": "3626e2ff-53b6-45c6-87a0-09a0aacb3dac",
+          "relative_url": "/makelaar/24705-eefje-voogd-makelaardij/",
+          "is_primary": true,
+          "logo_id": 204507832,
+          "logo_url": "https://cloud.funda.nl/valentina_media/204/507/832.jpg",
+          "name": "Eefje Voogd Makelaardij",
+          "association": "NVM",
+          "id": 24705
+         }
+        ],
+        "address": {
+         "country": "NL",
+         "province": "Noord-Holland",
+         "wijk": "Spaarndammerbuurt/Zeeheldenbuurt",
+         "city": "Amsterdam",
+         "neighbourhood": "Spaarndammerbuurt-Noordwest",
+         "house_number_suffix": "",
+         "municipality": "Amsterdam",
+         "is_bag_address": true,
+         "house_number": "355",
+         "postal_code": "1013SG",
+         "street_name": ""
+        },
+        "in_preparation_date_range": {
+         "lte": "2024-06-24T00:00:00+02:00"
+        },
+        "sale_date_range": {
+         "gte": "2024-06-24T00:00:00+02:00",
+         "lte": "2024-10-22T00:00:00+02:00"
+        },
+        "photo_image_id": [
+         "valentina_media/185/430/523.jpg",
+         "valentina_media/219/034/105.jpg",
+         "valentina_media/185/430/577.jpg",
+         "valentina_media/185/430/538.jpg",
+         "valentina_media/185/430/548.jpg",
+         "valentina_media/185/430/570.jpg",
+         "valentina_media/185/430/528.jpg",
+         "valentina_media/185/430/564.jpg",
+         "valentina_media/185/430/580.jpg",
+         "valentina_media/185/430/568.jpg",
+         "valentina_media/185/430/567.jpg"
+        ],
+        "isValid": true,
+        "floor_area_range": {
+         "gte": 87,
+         "lte": 128
+        },
+        "type": "construction",
+        "url": "/detail/nieuwbouw/amsterdam/project-bredius/43469687/",
+        "price": {
+         "selling_price": [
+          966781,
+          1345723
+         ],
+         "selling_price_range": {
+          "gte": 966781,
+          "lte": 1345723
+         },
+         "selling_price_type": "regular",
+         "selling_price_condition": "vrij_op_naam"
+        },
+        "name": "Bredius",
+        "construction_date_range": {
+         "gte": "2024-10-22T00:00:00+02:00"
+        },
+        "id": 7014224,
+        "tiny_id": "43469687",
+        "open_house_datetime_slot": [
+         {
+          "open_house_id": "bc529fce-4842-436d-94ca-b104b25d65b2",
+          "open_house_date_range": {
+           "gte": "2025-09-19T15:00:00+02:00",
+           "lte": "2025-09-19T16:30:00+02:00"
+          },
+          "is_nvm_open_house_day_participant": false,
+          "open_house_date": "2025-09-19T00:00:00Z",
+          "is_nvm_open_house_day": "false"
+         }
+        ],
+        "publish_date": "2024-01-24T20:30:06.0430000+01:00",
+        "status": "none",
+        "product_entitlement": [
+         "all_characteristics",
+         "foto360",
+         "multiple_pictures",
+         "has_multiple_pictures",
+         "publication",
+         "video",
+         "ranking_position_c",
+         "medium_photo",
+         "map_result_price_marker",
+         "association_logo",
+         "brochure",
+         "agent_name",
+         "agent_profile_link",
+         "ldp_agent_logo",
+         "ldp_personal_contact_block",
+         "contact_block_agent_branding",
+         "promotional_products_eligibility"
+        ]
+       },
+       "floor_area": [
+        94
+       ],
+       "floor_area_range": {
+        "gte": 94,
+        "lte": 94
+       },
+       "type": "single",
+       "construction_type": "newly_built",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         1041234
+        ],
+        "selling_price_range": {
+         "gte": 1041234,
+         "lte": 1041234
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "construction_date_range": {
+        "gte": "2024-10-22T00:00:00+02:00"
+       },
+       "id": 7195588,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "55b77de9-7667-43be-9573-8a8d60358b98",
+         "open_house_date_range": {
+          "gte": "2025-09-19T15:00:00+02:00",
+          "lte": "2025-09-19T16:30:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2025-09-19T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2024-06-24T14:45:01.6170000+02:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "floorplan",
+        "foto360",
+        "multiple_pictures",
+        "has_multiple_pictures",
+        "publication",
+        "video",
+        "ranking_position_c",
+        "medium_photo",
+        "map_result_price_marker",
+        "comparable_objects_list",
+        "association_logo",
+        "brochure",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "agent_name",
+        "agent_profile_link",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "contact_block_agent_branding",
+        "promotional_products_eligibility"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-bredius-bouwnr-21/43540941/",
+       "status": "none",
+       "number_of_rooms": 4
+      },
+      "fields": {
+       "collapse_id": [
+        "7014224"
+       ]
+      },
+      "sort": [
+       34300,
+       7195588
+      ],
+      "inner_hits": {
+       "objects": {
+        "hits": {
+         "total": {
+          "value": 3,
+          "relation": "eq"
+         },
+         "max_score": null,
+         "hits": []
+        }
+       }
+      }
+     }
+    ]
+   },
+   "status": 200
+  }
+ ]
+}

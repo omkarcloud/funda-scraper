@@ -1,0 +1,7 @@
+{
+  "error": true,
+  "url": "https://www.funda.nl/makelaar-zoeken/api/agents/",
+  "statusCode": 400,
+  "statusMessage": "Server Error",
+  "message": "There are only 391 elements in the results, and page #40 with a size of 10 exceeds the number of results"
+}

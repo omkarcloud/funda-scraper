@@ -1,0 +1,7 @@
+{
+  "error": true,
+  "url": "https://www.funda.nl/makelaar-zoeken/api/agents/",
+  "statusCode": 400,
+  "statusMessage": "Server Error",
+  "message": "Invalid request body"
+}

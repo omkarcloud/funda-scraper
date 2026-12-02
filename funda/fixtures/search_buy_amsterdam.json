@@ -1,0 +1,2467 @@
+{
+ "took": 4,
+ "responses": [
+  {
+   "took": 4,
+   "timed_out": false,
+   "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+   },
+   "hits": {
+    "total": {
+     "value": 7110,
+     "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246812",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "48efa811-3218-40ed-9d1c-816c724e217f",
+         "relative_url": "/makelaar/82109-expat-property/",
+         "is_primary": true,
+         "logo_id": 0,
+         "logo_url": "https://cloud.funda.nl/funda-brokerpresentation/7c18736c-a16c-48eb-b0bc-1e81c6633708",
+         "name": "Expat property",
+         "association": "MZV",
+         "id": 82109
+        }
+       ],
+       "promo_text": "Stylish 91 m² 2-bed apartment with 48 m² south-facing garden",
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Buitenveldert-West",
+        "city": "Amsterdam",
+        "neighbourhood": "Buitenveldert-Zuidwest",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-bolestein",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/buitenveldert-zuidwest",
+         "amsterdam/wijk-buitenveldert-west",
+         "1081eh",
+         "1081",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "506",
+        "postal_code": "1081EH",
+        "street_name": "Bolestein"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/2f5a6b85-e586-405b-ae68-0c148fa4f9d4",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/890834ae-e327-48de-ae96-38aa01352e90",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/c5ad1ec6-f77a-4189-aedc-2fe9a3288110",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/6f147f2a-bdb6-42a6-9ff8-9b2450d6032a",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/f3c8811a-807e-410e-9236-9caea310fcda",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/1804e1b4-12e4-4800-b7e0-4be70d5ca4fd",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/4aafa92d-a93d-4dd0-af6c-bae205853016",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/b9bff538-a49f-4823-b9e0-55be8edbb785",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/8b028f0f-d775-438f-a636-33c26bcc98a2",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/1ea0cadc-87f6-4cd1-95dc-fdb37ea1f0b2",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/a4db5f9c-e5c0-4606-9377-6fee513483c1",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/976e9087-074d-4467-8759-f66f1baad7bd",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/f939100e-5658-4ea2-a5b3-d8de87a806fa",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/edf0e7f7-be46-4b25-b18e-9c6bdba9269c",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/c1cbc468-b3d2-42e6-a91d-7678ee832937",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/d2a38124-075e-4eb4-9aaa-df1a82844f51",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/d8d70939-0042-4139-8bd3-4b3c5c856b19",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/18ed3daf-674f-4c1d-b991-e10c56028ea1",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/8aaa1dd6-8ea1-4081-af87-efaeb5c1bb78",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/3bd78a88-d5ea-451b-8366-8794ba5b1ddf",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/537d2c2d-da04-4362-8ac7-fbdc361bd404",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/884e7cad-e834-48d7-b41f-10a0d2f12d51",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/9f85283e-2b30-43a6-b21d-b2a3560d5138",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/d833b88f-7c12-40fb-b40c-24c291771b0a",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/71bff344-7b47-4fea-b465-09fb0b22ba05",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/c8e27066-0198-46fc-9fe8-4db0580cb5cc",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/3919d85c-a7de-4966-a706-71b643532a43",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/aa18c99a-9adc-4d7f-a2f3-d955482bf5b6",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/6c852184-60c7-4649-9907-001cdf4c1df2",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/7e81062b-6fcb-468d-a7c6-d126f1c8dad3",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/77d4e2cd-6e45-4f9f-b2d4-41b3a7d9b880",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/47f85c00-9527-4eef-b169-1e31e375102f",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/257c3362-536c-4d0f-b97b-db4ba22617bd",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/59ff2926-c34f-43ef-852c-f1cb188f7241",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/1985b32f-3f46-4d31-b03b-9adf86855b5b",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/d156bcc8-b8a2-453e-9882-b535197e9022",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/8ec1cb66-6c42-4ecb-a17a-ed55ef94a19f",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/e74d2f74-29c3-4702-a0cd-ccf3e681927d",
+        "tiara-media/c3def560-e55f-4c77-9528-cf7d7d2d57c1/c0fcf1f9-5bc0-4c4e-aad6-73ba09a0e934"
+       ],
+       "energy_label": "D",
+       "floor_area": [
+        91
+       ],
+       "floor_area_range": {
+        "gte": 91,
+        "lte": 91
+       },
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         700000
+        ],
+        "selling_price_range": {
+         "gte": 700000,
+         "lte": 700000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246812,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T20:10:15.0652392+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_dedicated_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-bolestein-506/80055811/",
+       "status": "none",
+       "number_of_rooms": 3
+      },
+      "sort": [
+       50000,
+       8246812
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246671",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "b2597883-befb-48c0-892f-dd7737c2fca1",
+         "relative_url": "/makelaar/24736-stuurman-en-stuurman-makelaars-en-taxateurs/",
+         "is_primary": true,
+         "logo_id": 146608858,
+         "logo_url": "https://cloud.funda.nl/valentina_media/146/608/858.jpg",
+         "name": "Stuurman en Stuurman Makelaars en Taxateurs",
+         "association": "NVM",
+         "id": 24736
+        }
+       ],
+       "number_of_bedrooms": 1,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Nieuwe Pijp",
+        "city": "Amsterdam",
+        "neighbourhood": "Cornelis Troostbuurt",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-van-ostadestraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/cornelis-troostbuurt",
+         "amsterdam/wijk-nieuwe-pijp",
+         "1072sn",
+         "1072",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "2",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "51",
+        "postal_code": "1072SN",
+        "street_name": "Van Ostadestraat"
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/544f19e8-221a-4256-94a4-c12df7566e62",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/955c9b1d-bc32-4b3f-ab34-527aa1e136c8",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/b8b120b0-5bcc-49ae-ad73-d8be16fd0e8e",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/d3e96a39-4b40-4e01-92e8-457a0eebd261",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/51b236dc-d668-48a6-98ec-3744eb1597a8",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/c55f298e-b47d-44bf-97ff-e56aa2eeb711",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/07872a47-3141-4ab1-affa-8ee7c11556d7",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/ca54cdad-373d-4458-9695-efaa2c7c2e3d",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/f5c486db-1e21-4dbd-b9bf-f552891ab2bb",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/7bff1170-d3d6-4e86-87a8-66ee3acdc099",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/1f06d943-afd2-4383-ad58-b103a7bb78bb",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/c686c2c7-98fa-4e3c-ab0d-fa2aa9c000a9",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/3ab9296f-0234-4bd1-847d-cf6e961ff26f",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/24711ed5-818f-442c-9181-08cd29981cc7",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/1cd9b6ff-f077-4338-98f7-4f68e245dd45",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/3a0fe41a-f905-41ed-9aca-eaef628230cb",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/64dcdeda-ab83-49b8-908b-5ba32631fd8f",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/12e3d2b6-35e5-40f9-a6bd-2dc3bc0c144b",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/f43f558b-6920-4a86-bd88-7f442e4f195f",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/d53bdbce-78ce-4d75-8953-b0926647c7f6",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/65618e80-0a0d-4353-9096-06ad34ead9ee",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/699b41ce-abae-44aa-81e9-b0d332791bbc",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/a5cc7818-6eec-486d-b1a6-a1085f82c426",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/a586a972-eea7-45c3-9937-bf9f5170adee",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/75b158c3-a399-4454-8472-9bc11db67c48",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/9f106507-8dc2-45c8-8585-cca017401ea1",
+        "tiara-media/413d4dad-d15e-4f8d-a4f4-2737e5dc9dfe/a7a470ac-5a8c-4cf0-a94a-ddba1b621eb0"
+       ],
+       "energy_label": "C",
+       "floor_area": [
+        39
+       ],
+       "floor_area_range": {
+        "gte": 39,
+        "lte": 39
+       },
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         395000
+        ],
+        "selling_price_range": {
+         "gte": 395000,
+         "lte": 395000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246671,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T18:00:11.1920430+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-van-ostadestraat-51-2/44691034/",
+       "status": "none",
+       "number_of_rooms": 2
+      },
+      "sort": [
+       50000,
+       8246671
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246647",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "13631b08-195e-4470-a330-9d02e728212d",
+         "relative_url": "/makelaar/24858-your-home-makelaars-amsterdam/",
+         "is_primary": true,
+         "logo_id": 186861047,
+         "logo_url": "https://cloud.funda.nl/valentina_media/186/861/047.jpg",
+         "name": "Your Home Makelaars Amsterdam",
+         "association": "NVM",
+         "id": 24858
+        }
+       ],
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Schinkelbuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "Schinkelbuurt-Noord",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-sluisstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/schinkelbuurt-noord",
+         "amsterdam/wijk-schinkelbuurt",
+         "1075te",
+         "1075",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "H",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "12",
+        "postal_code": "1075TE",
+        "street_name": "Sluisstraat"
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/f7d294a1-01ec-4f73-9f48-8a5c18ee0d90",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/355876ff-43d3-4178-8541-9a997fac50b3",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/a0cb96c8-7304-4ba7-bb9d-e219eb407c77",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/00f331d3-acf3-4bb0-9f90-005b829d6951",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/345e1cc4-4d03-41cf-8787-e41b6b8fcec0",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/eab39da4-57b4-4350-a1e3-799ccdde1b3d",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/793c80a2-777b-48c0-94ab-b3fc5188d40e",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/6c43c7ee-d4d4-4607-b3f6-239b9353ae64",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/24d5d23c-a2f6-4cba-b850-64cb41c0790a",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/615ee0ad-08b5-43fc-85a4-35e9b0198187",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/bd66c329-af86-43ea-88ed-60b8fa29e4d4",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/d3c990f9-d4be-4119-8439-4392a50c38ef",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/fdba00cf-6421-4f8a-aaa3-5b982eb4ecfd",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/5e3048bf-26f2-4bce-97c1-a42b0d959501",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/3a967b50-f13a-40a4-b7c0-501aa30b15c8",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/e332c714-0676-44c9-86e3-77307e57698f",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/4bd2a2e5-e5b8-4a7b-a43b-c54ad01a5059",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/a46dd735-85c3-466d-ba17-7a3e01570385",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/39ece58b-ae39-476a-934e-20d980e5a22b",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/48b02d7f-0b57-4735-8659-db2eac579aec",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/a15f83c5-d6ea-4e28-bf67-6f77d93bbf15",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/3be29aad-d00b-4f9b-867f-7ba36815e840",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/deda230f-2954-49dd-8cef-aadec34b1985",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/4713eea0-f20d-41ef-b164-fcccdfc16053",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/33a4ceab-d80a-4a3b-9c01-13da3c0dc4a2",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/799f2b02-b156-47e6-b64d-8f07d4474d46",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/46402900-68e4-49fd-9cdc-817e0473e3f3",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/5ceefb6c-6847-4601-b4a6-388b29bf33a1",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/18ca12bf-15e5-4b08-ad00-9f39d5030dc4",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/274045a0-c2fa-4ee3-b614-51e337c1199b",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/97167a86-8b5e-4a1c-97b5-23bc552d39f1",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/2e5994f0-4f19-49e6-b3e8-924369974858",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/a512de8c-499d-4fef-a293-7696267a2828",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/2aaca23f-23e5-4f7f-8547-9b91961b3a58",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/1cf2882a-6366-4d63-a2ac-e123a6beae03",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/2790de39-0b27-4b3f-bfda-bd4fe393e390",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/d4685860-7f0b-43a4-8c84-824812a1403f",
+        "tiara-media/096b1920-6771-44b0-8480-3c478033d421/839e83e7-c95e-41bc-a4fe-f37d62573754"
+       ],
+       "energy_label": "C",
+       "floor_area": [
+        78
+       ],
+       "floor_area_range": {
+        "gte": 78,
+        "lte": 78
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "13631b08-195e-4470-a330-9d02e728212d",
+         "office_name": "Your Home Makelaars Amsterdam",
+         "full_name": "Michael Wielinga",
+         "office_relative_url": "/makelaar/24858-your-home-makelaars-amsterdam/",
+         "image_url": "https://cloud.funda.nl/valentina_media/218/912/415.jpg",
+         "tiara_office_id": 24858,
+         "office_association": "NVM",
+         "employee_id": "79202db0-1aba-42d8-98ae-dec4a46b6acf",
+         "office_logo_id": 186861047
+        }
+       ],
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         750000
+        ],
+        "selling_price_range": {
+         "gte": 750000,
+         "lte": 750000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246647,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-28T00:00:12.9540447+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-sluisstraat-12-h/44691000/",
+       "status": "none",
+       "number_of_rooms": 4
+      },
+      "sort": [
+       50000,
+       8246647
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246567",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "f3c83f82-2e73-448f-815d-02c6c4dbc19d",
+         "relative_url": "/makelaar/24770-makelaar-bert/",
+         "is_primary": true,
+         "logo_id": 161000413,
+         "logo_url": "https://cloud.funda.nl/valentina_media/161/000/413.jpg",
+         "name": "MAKELAAR BERT",
+         "association": "NVM",
+         "id": 24770
+        }
+       ],
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Landlust",
+        "city": "Amsterdam",
+        "neighbourhood": "Landlust-Noord",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-karel-doormanstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/landlust-noord",
+         "amsterdam/wijk-landlust",
+         "1055vh",
+         "1055",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "H",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "118",
+        "postal_code": "1055VH",
+        "street_name": "Karel Doormanstraat"
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/58e461ec-60ad-4cc2-aeb9-167e52179638",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/d2376313-d21c-4d05-b32c-a0f311083313",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/d0173591-1af4-4bae-a544-dafccbf0123d",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/cc17163f-9469-4c28-8295-a3d2d919d0fe",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/4012c0cf-be6e-4cfc-9fcd-76a87d9c7a65",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/752697c9-af52-4c4e-8394-bed1a0a9d1e0",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/2e0187cb-cd88-4e28-87e6-de3771bdafa7",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/6bcb2451-eec6-410e-96a5-6e000baec8c5",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/7344b8cc-e288-4954-9b3a-60f3aab0d677",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/8fff21a5-70ec-4ddf-9659-1beac1176d23",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/0a334083-1c31-4d29-bfab-f9d454aef415",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/c74fd29a-c7fc-44d6-8b98-776d19ab1181",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/0552bf02-a035-4b6b-9a84-b79f85c110d3",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/80c119af-10a3-4971-b847-7ffc009c0fa6",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/6cc4371e-3f7b-4224-a87e-22604d898607",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/62354cff-3c9b-4f7c-91f0-380e00163700",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/56db8e01-9122-4f3e-84bd-8fc8587ab8b5",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/182217f8-0f2b-476c-893b-f47145771380",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/0b03c236-3347-4972-826f-86dfce878954",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/20aed196-4c83-45ab-8513-f26f1eca7996",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/25044442-2ff6-40e2-9d9d-be64383377f7",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/3ed73f5f-92f3-4e7e-8fb5-4046366ddfa0",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/e6fcc207-351f-4026-9969-1c02147f032e",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/cce7508b-0477-408a-b36a-55066f0c3331",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/d1ed79d7-6996-40a3-b157-cc594153eb90",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/1090ae0c-e165-4570-a5d4-fef8b7fea74e",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/8f10aed5-3c30-42f2-8284-64919db2ee6d",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/9ce6ad29-b2f5-4096-a122-9f14f7451b22",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/43a92359-9889-4ef7-9ebe-f3d94eeed297",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/a3bc5a1c-34ff-4110-8666-eb5fbffb0559",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/deddbd49-e07f-4abd-9554-eed52cacb66e",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/75692f06-ea1e-43af-9220-4411fb37fa0c",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/5e3b67ea-1f11-4338-8d38-b17c25ae475c",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/744e0001-4a05-4f2a-8721-71297bcd0084",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/2100a389-5a1c-4839-8c33-1bdb863aed99",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/f0709a2d-9063-4e20-ade5-c8e444547131",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/1ee28b75-b2fa-4da1-88bc-096fadc7ca1e",
+        "tiara-media/dac4c4a9-27e6-4102-a8cc-2435305adff8/d5200071-1f2c-44c6-9416-60db19508848"
+       ],
+       "energy_label": "D",
+       "floor_area": [
+        51
+       ],
+       "floor_area_range": {
+        "gte": 51,
+        "lte": 51
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "f3c83f82-2e73-448f-815d-02c6c4dbc19d",
+         "office_name": "MAKELAAR BERT",
+         "full_name": "Salvador Toornend",
+         "office_relative_url": "/makelaar/24770-makelaar-bert/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/e6c08b18-eaa4-4357-ac39-fd66782e3c2d",
+         "tiara_office_id": 24770,
+         "office_association": "NVM",
+         "employee_id": "635cf4bc-0f16-4c2b-8063-6b2485eabc30",
+         "office_logo_id": 161000413
+        }
+       ],
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         400000
+        ],
+        "selling_price_range": {
+         "gte": 400000,
+         "lte": 400000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246567,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T18:00:08.5960458+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-karel-doormanstraat-118-h/44691920/",
+       "status": "none",
+       "number_of_rooms": 3
+      },
+      "sort": [
+       50000,
+       8246567
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246559",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "d4875cc0-2007-4e2f-ac02-deac185598d8",
+         "relative_url": "/makelaar/24933-mokum-makelaardij/",
+         "is_primary": true,
+         "logo_id": 236167032,
+         "logo_url": "https://cloud.funda.nl/valentina_media/236/167/032.jpg",
+         "name": "Mokum Makelaardij",
+         "association": "NVM",
+         "id": 24933
+        }
+       ],
+       "promo_text": "Ruim wonen met vier slaapkamers, groen uitzicht en energielabel A!",
+       "number_of_bedrooms": 4,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Buikslotermeer",
+        "city": "Amsterdam",
+        "neighbourhood": "Plan van Gool",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-het-hoogt",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/plan-van-gool",
+         "amsterdam/wijk-buikslotermeer",
+         "1025hl",
+         "1025",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "426",
+        "postal_code": "1025HL",
+        "street_name": "Het Hoogt"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/7a96fb29-2666-4fd8-83ce-3a8500755b87",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/4f625165-933f-4ea8-ba9b-d9679d6ad4de",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/8156bc5b-9eb2-48cc-aec2-37ef5d46240a",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/3a7d41b9-68ce-4084-92d8-2351bab5db0b",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/9e36f13b-22ef-4fc5-ac8c-1ba5b5a81d15",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/46de8d14-ea0d-47b6-b1ab-c815cf5ab490",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/ca7aae2a-a0c8-41f9-bb01-38d247cbde35",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/1fd43d87-1052-4710-a298-9a48b705a102",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/7bbaff1c-327d-4308-a43d-c240d0aa40c6",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/475ef9c6-7011-4a30-a6b4-38255936f318",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/a5036d91-4a57-4a0e-a8e1-6ac680fb89ee",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/44d2bb13-085c-42d4-aa68-33c6101dc132",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/edda46b5-e33f-478e-8812-48101d37ac05",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/39af2287-b589-4ca6-bbff-9bf1caecc36b",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/aac53fe1-7ab6-4be3-8408-9988a50ed413",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/432488d3-ca79-4303-b914-dd3e16fc2621",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/6af8ce8c-7b04-4add-906d-0b316e373c3c",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/991a84b6-a2eb-4a38-a779-e5f652c68ee1",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/d52056a0-426e-4184-aecf-f7fa47734a15",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/958d5374-faec-42e6-af8d-1241254eabd3",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/18781f3b-18cb-4331-adac-5a5b70eef1cb",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/111d72df-fd35-43ad-b69a-02716c3b6cc0",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/cbda0e26-5d00-45dc-ae4f-c28038eaaade",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/4603d952-3adf-402e-987a-fb1c63320efb",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/4c06a355-f898-4dfc-834a-375fd6fcd7cf",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/984fb26b-f8a5-4c30-85fb-f9993525936b",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/88c59b4c-cb4c-4984-ae41-68ce95269189",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/17bd50b4-dcd8-45d2-9f0b-b309f6191668",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/fc01349b-8e49-4f5f-b295-9cabe62b8b43",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/a39a2949-1af3-40f2-be5b-fba894a2ef8a",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/bf0163db-d2bf-4b5e-9a8c-866ca7cc57aa",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/524498b6-e546-496c-aa57-45b58b6ff524",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/5416e2c2-407f-4b6f-a1cb-160b7c73eab3",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/d88c47d3-c13f-447c-ab80-b00261ae834d",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/e33ffdc2-9ed5-420e-8b43-0b2f23f81c9f",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/2148b5a8-3de5-4cd9-b4b1-cba332128e1d",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/df99de46-9b26-4817-85b7-21f9eb00a5d2",
+        "tiara-media/e04528d6-d5b4-4a0f-b7cc-2b4d57a18e89/ba5c8fa7-c580-47aa-85f5-2052f43a70d1"
+       ],
+       "energy_label": "A",
+       "floor_area": [
+        94
+       ],
+       "floor_area_range": {
+        "gte": 94,
+        "lte": 94
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "d4875cc0-2007-4e2f-ac02-deac185598d8",
+         "office_name": "Mokum Makelaardij",
+         "full_name": "Jochem Kuijs",
+         "office_relative_url": "/makelaar/24933-mokum-makelaardij/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/c884d83d-f055-4659-99db-b5a70a435680",
+         "tiara_office_id": 24933,
+         "office_association": "NVM",
+         "employee_id": "23fba523-fcc4-484a-9f7d-aca37f5ab237",
+         "office_logo_id": 236167032
+        }
+       ],
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         460000
+        ],
+        "selling_price_range": {
+         "gte": 460000,
+         "lte": 460000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246559,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T17:00:19.2749096+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "contact_block_agent_dedicated_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-het-hoogt-426/44691912/",
+       "status": "none",
+       "number_of_rooms": 5
+      },
+      "sort": [
+       50000,
+       8246559
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246532",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "d4875cc0-2007-4e2f-ac02-deac185598d8",
+         "relative_url": "/makelaar/24933-mokum-makelaardij/",
+         "is_primary": true,
+         "logo_id": 236167032,
+         "logo_url": "https://cloud.funda.nl/valentina_media/236/167/032.jpg",
+         "name": "Mokum Makelaardij",
+         "association": "NVM",
+         "id": 24933
+        }
+       ],
+       "promo_text": "Stijlvol wonen met label A++, twee slaapkamers en een zonnig balkon!",
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Omval/Overamstel",
+        "city": "Amsterdam",
+        "neighbourhood": "Amstelkwartier-Noord",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-welnastraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/amstelkwartier-noord",
+         "amsterdam/wijk-omval-overamstel",
+         "1096gj",
+         "1096",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "358",
+        "postal_code": "1096GJ",
+        "street_name": "Welnastraat"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/f37bd648-db3c-49c4-8e23-07297bca15ee",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/de4c8436-24fd-429c-84d4-f2534fd86a85",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/72ed5d36-5a2f-46a9-98bd-9ad3347b6d50",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/10f87a72-9b0d-45ce-8a20-fbc396948a59",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/c9978f75-a267-4f8e-ad2e-6c58326a78e6",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/42f219ea-8591-46f8-84ac-0a65398c6493",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/f30a13ab-b1fa-44d7-a599-69993b009fdd",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/259546cb-498d-4999-8f1a-18eed73291ba",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/76cff039-ff34-4630-9fdd-0ac19115bd80",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/51a54e24-32aa-4c97-9303-59461012a71e",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/83fe61f1-32c7-4083-a064-a55c404f85be",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/54e8148f-37c9-4489-9593-bd8a5a7c699e",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/d2018dfc-f7ca-44e7-b252-8767b87f02f5",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/30268c97-c10a-4818-b0de-c082096f21bf",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/25012d18-3e8f-4f24-9b4b-2960402de3b0",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/003d5bc0-2048-41e9-ba12-2cce76f1deeb",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/5cc5622b-448e-4173-bf4a-eb1464cedccc",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/cc7387d5-db75-4aad-92f2-852f7afa11ef",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/fb4b133a-ecc3-4ce3-97e8-aa2d84fad289",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/2a135297-c1b9-4012-83ef-9fe8977e8d5a",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/8e803167-54f6-4665-bf30-0afecceeb1b6",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/760a72d8-514b-4739-9aa3-d71856b55b22",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/3865a390-f3b5-4aa8-9efc-7b15f7e99fba",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/3c5c396c-fca4-4615-ad5f-6e0493d9022c",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/ff350d2b-59c7-4f26-a62b-cec4490211c2",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/a7657484-729a-4e62-9e38-196dd752b6c0",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/d46e3c8b-64bb-4972-9689-c4a9641f5450",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/7397f9b5-e3cf-485b-9bf5-53b4ada9f30f",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/3c5f93cc-1e17-431e-97bb-57b22a9853b4",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/5c6346da-e760-4aa0-bf1e-1049150ed20d",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/c02e6de5-2e62-417a-bd5d-4ffd1fcf7b84",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/a9650d46-337f-4eea-84a7-ed8be042c952",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/c373e546-0490-4a61-bfbe-ddd036aac81e",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/c4f6a8ae-a10e-4228-bb35-8ef21983c573",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/1583d089-4905-4369-b9bd-081c00dd0d20",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/627ca0e6-9bd7-49cd-977c-9ddf13b43047",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/c0161a71-b1a1-450f-b026-9116b81329a6",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/37b9e60a-88c3-4a16-b9ea-33e4bb9e669e",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/51919469-ac96-4046-aa4d-411e4f94ed23",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/307c6ba1-61dd-44a6-9b69-80a03e53232a",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/2f8e9049-b3c7-4cc7-8adc-5d1737f9c36b",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/b437ff13-e209-4799-a487-f84376660ff2",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/3027c982-25f2-4a88-91a4-d9f0a10af32a",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/cc2ce711-57bc-44ec-9dba-fd7aef9e0010",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/dffb000a-e2c6-477b-917a-ff48027fb343",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/031e46d2-28b9-4e62-b570-24c69b3b9430",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/e5b0bb86-e755-4894-820b-36645515f360",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/a0d6ee60-972d-466c-a813-f841c3cf42cd",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/59d9fcd1-5cb1-4617-ae2d-5115b4a8e96e",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/40bd75b1-3e11-466b-ab03-a46eadbb02fb",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/77951ac9-8b13-4dd7-9197-f848843c0aaf",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/b7bf0d42-ce91-47e1-a47f-766627c877b6",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/9cac844f-23d7-4959-a913-d9eb1c4f6d5c",
+        "tiara-media/9b36cc3c-2f0f-4247-9d7c-d7eed96cdb97/c02b8c56-a12d-4623-ac27-72247d29d605"
+       ],
+       "energy_label": "A++",
+       "floor_area": [
+        81
+       ],
+       "floor_area_range": {
+        "gte": 81,
+        "lte": 81
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "d4875cc0-2007-4e2f-ac02-deac185598d8",
+         "office_name": "Mokum Makelaardij",
+         "full_name": "Jochem Kuijs",
+         "office_relative_url": "/makelaar/24933-mokum-makelaardij/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/c884d83d-f055-4659-99db-b5a70a435680",
+         "tiara_office_id": 24933,
+         "office_association": "NVM",
+         "employee_id": "23fba523-fcc4-484a-9f7d-aca37f5ab237",
+         "office_logo_id": 236167032
+        }
+       ],
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         650000
+        ],
+        "selling_price_range": {
+         "gte": 650000,
+         "lte": 650000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246532,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T16:24:44.6841465+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "contact_block_agent_dedicated_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-welnastraat-358/44691995/",
+       "status": "none",
+       "number_of_rooms": 3
+      },
+      "sort": [
+       50000,
+       8246532
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246392",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "566588fb-dbeb-4ec1-97ea-e6148df47c1e",
+         "relative_url": "/makelaar/24690-puur-makelaars-amsterdam/",
+         "is_primary": true,
+         "logo_id": 144024102,
+         "logo_url": "https://cloud.funda.nl/valentina_media/144/024/102.jpg",
+         "name": "PUUR* Makelaars Amsterdam",
+         "association": "NVM",
+         "id": 24690
+        }
+       ],
+       "number_of_bedrooms": 1,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Weesperbuurt/Plantage",
+        "city": "Amsterdam",
+        "neighbourhood": "Sarphatistrook",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-spinozastraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/sarphatistrook",
+         "amsterdam/wijk-weesperbuurt-plantage",
+         "1018hh",
+         "1018",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "G",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "37",
+        "postal_code": "1018HH",
+        "street_name": "Spinozastraat"
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/39baa177-63c1-4580-98a3-40efad5caf2f",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/462ab5ac-108d-4b31-a83a-1f7a9bc27517",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/2cd5258b-3f6a-46e1-923c-fa62be893a26",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/da085697-f1fd-426b-abb1-a994ea9bc018",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/439ad9c3-2305-49d5-b681-a8cf77eb9a15",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/f6dc04d9-7922-4c1d-9796-5822376f4017",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/14b445a7-4e1d-44ef-ad81-f82afb0f5194",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/9708080e-4e53-4a2c-a267-d7823a4d19c9",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/b70ccadb-cef5-4967-8a29-7471cb5caaec",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/467ffad7-9751-4d91-ae46-d4fe3c24d19f",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/d57818ba-4674-480c-b910-9ebc23b24739",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/d474f8fa-984e-4a3a-bd4e-62d069ad6caa",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/f6b9bb76-6376-4da9-be35-fa20e9814666",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/bca6d59b-9512-4f05-8066-2f7f7c96005f",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/a7a9bdeb-ef82-4fbf-9aaf-11bd317191b9",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/990f6f8d-c565-4895-8189-787d8f31261a",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/660bf6a5-dfae-40b0-93c8-76fce075c8bc",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/7d49afb0-b142-4d71-a30d-0cc7319798c7",
+        "tiara-media/e585fbac-5d64-47f5-b555-b5fa46b04378/4404104f-adf1-4d53-80b9-9cdf473c1079"
+       ],
+       "energy_label": "C",
+       "floor_area": [
+        26
+       ],
+       "floor_area_range": {
+        "gte": 26,
+        "lte": 26
+       },
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         295000
+        ],
+        "selling_price_range": {
+         "gte": 295000,
+         "lte": 295000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246392,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-28T05:00:03.8217373+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-spinozastraat-37-g/44691755/",
+       "status": "none",
+       "number_of_rooms": 2
+      },
+      "sort": [
+       50000,
+       8246392
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246325",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "4832538a-479f-4126-b4d1-896acc39ee5c",
+         "relative_url": "/makelaar/24079-makelaardij-van-der-linden-amsterdam/",
+         "is_primary": true,
+         "logo_id": 143623233,
+         "logo_url": "https://cloud.funda.nl/valentina_media/143/623/233.jpg",
+         "name": "Makelaardij Van der Linden Amsterdam",
+         "association": "NVM",
+         "id": 24079
+        }
+       ],
+       "promo_text": "3-kmr appartement aan het water met balkon op het westen",
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "De Kolenkit",
+        "city": "Amsterdam",
+        "neighbourhood": "Kolenkitbuurt-Zuid",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-erasmusgracht",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/kolenkitbuurt-zuid",
+         "amsterdam/wijk-de-kolenkit",
+         "1061bl",
+         "1061",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "510",
+        "postal_code": "1061BL",
+        "street_name": "Erasmusgracht"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/916bca7e-4d6f-460f-8475-eab2a07326f1",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/3bf06af4-78a0-436f-8587-d9b35d0abcc2",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/24e62c68-43af-4795-b14b-a160e99f6f9b",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/ff0bc522-5ba7-4ea2-be53-c6d88c24f763",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/732a7d1a-6a5c-425b-874f-fa4845d64e6b",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/69bd85a9-a18d-48be-8515-68cad4c794dd",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/aa03629a-9816-4f11-a097-9c836419c7e6",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/cbefa438-84be-4dfc-9f3b-3f06c79f5f94",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/b115f10d-f9a0-4f85-b59b-1ece1b241b47",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/68ad8b35-90e0-4012-bb7c-de3d876a66a9",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/84264625-cb7f-467a-9429-695955d7d0d9",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/d01a8130-c2ed-4477-a7ef-7f6e1988e5fe",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/b5ebecfc-97fb-4e39-8418-f2fee5f8fb1f",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/01466390-b5b3-4ab4-aa71-96b4b9ae869f",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/a472e807-cb07-4858-a010-d0b4c561daa8",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/cf85fb43-435a-40d1-8e89-1f4f467411ed",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/a6ce28e6-6297-4a00-96a6-bdd45b21bae9",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/cb70a8fc-e073-4e5c-9c87-39d8fcc1d0c2",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/f106e82c-f805-4027-b9c3-e5f346b3ec04",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/02af03e2-5b2d-4cca-bd0d-2b1c910d0fea",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/b54a99c3-d030-4011-ba47-fd0974a9f184",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/a3710f54-0dfc-459d-be2e-b59facf6eb0f",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/4c9e722f-d455-4456-84e0-ccba5095ce33",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/29990f2a-2eb7-4a75-8507-71d91c85b635",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/364119e6-913a-486b-a092-40d10321a276",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/d52e0ca4-4ccd-420c-8098-7c7cdc4ff648",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/b0b37283-739a-43cc-8d7e-c562a90112b3",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/5a7dc974-a678-45e7-b509-ed97a7310800",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/c7a41625-1291-47c9-9a1c-5fe8c6609c79",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/1e8f9015-7cf3-4e5c-bafc-9be83e877469",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/0fac0bd6-2dea-4d06-8162-8900c9956e0d",
+        "tiara-media/3455bd66-dccc-4412-b893-95835e7596fd/4128a0d8-3a78-4f06-ae76-285871fe230c"
+       ],
+       "energy_label": "A+",
+       "floor_area": [
+        73
+       ],
+       "floor_area_range": {
+        "gte": 73,
+        "lte": 73
+       },
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         550000
+        ],
+        "selling_price_range": {
+         "gte": 550000,
+         "lte": 550000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246325,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T17:43:21.4855266+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "contact_block_agent_dedicated_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-erasmusgracht-510/44691788/",
+       "status": "none",
+       "number_of_rooms": 3
+      },
+      "sort": [
+       50000,
+       8246325
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246294",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "a2fb3226-69f9-4b7c-a245-237a0c1b266c",
+         "relative_url": "/makelaar/24813-twm-makelaardij-amsterdam/",
+         "is_primary": true,
+         "logo_id": 153535464,
+         "logo_url": "https://cloud.funda.nl/valentina_media/153/535/464.jpg",
+         "name": "TWM Makelaardij Amsterdam ",
+         "association": "NVM",
+         "id": 24813
+        }
+       ],
+       "promo_text": "Lichte benedenwoning met patio en afgekochte erfpacht.",
+       "number_of_bedrooms": 1,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "IJplein/Vogelbuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "Vogelbuurt-Zuid",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-meeuwenlaan",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/vogelbuurt-zuid",
+         "amsterdam/wijk-ijplein-vogelbuurt",
+         "1021jb",
+         "1021",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "A",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "147",
+        "postal_code": "1021JB",
+        "street_name": "Meeuwenlaan"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/ad2a1877-fddb-4e52-9004-3b809b27fa88",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/c36e99be-716a-4d8f-bbcc-46dd11e6c529",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/ed3bbf4a-2c16-4491-8579-64ac88848e9a",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/728efe91-13cd-4e04-ac40-e99b4a3c97d6",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/12a0098e-2954-4a27-962a-b55e055a490c",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/ecc3a03a-45b3-4376-b537-49aa46d6cd6a",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/52acdcd6-0d34-4ee8-9bf1-eb522692eb51",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/b7f39540-99e0-4b20-ba03-4ce46ce2decc",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/47bb485a-acbc-4865-b97f-fb8d6c0f20b2",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/41a1cf50-a598-468f-94be-a542cccca61c",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/6287b8f1-a27c-40c9-b659-507e75c368a2",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/c8688825-c48f-4838-960d-8d205631e888",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/bb0b0f66-8913-4013-8aee-efc1d1ec64d6",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/5df81df6-12b1-4295-a5c4-f0a1a294884a",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/d467ca2b-f56e-4859-858a-523255257546",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/28e351d0-bcc0-474a-9690-2ec9e7d31ad1",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/fd360635-26bf-406e-8342-68b1d655b59c",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/60f4ee00-6947-434d-996b-a8f4e7b3fab9",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/2f505dca-ed2a-4f83-be2d-251c3fd11c19",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/232d23be-db43-433a-a65d-9945dbb66cd1",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/1909c3c0-14f2-4a44-be24-1a99b6a49895",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/a3e8928a-843c-4293-bb4c-1173dccab938",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/5e9cac10-c974-489b-bc48-c67757f503cd",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/f6d4f614-9381-4719-a24c-904baefbf9d1",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/cd57027a-4c51-433b-8da5-f2ac40ab46fc",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/4023fd6f-6e6d-4a89-9c8a-4678b8110a30",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/ff685f46-0cfe-4820-ba9a-1cb96644eb6b",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/1e4b4c1d-3615-4742-87be-1eb1c430fc98",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/a4b07873-5304-4591-8294-ab4b95d3c97c",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/ba6c652a-9bec-4b73-b547-b14a8ea3938f",
+        "tiara-media/e2870930-20f2-42a8-abba-8f421232e443/da5453ec-6ddf-44ee-82dd-c6a173b9efd1"
+       ],
+       "energy_label": "E",
+       "floor_area": [
+        73
+       ],
+       "floor_area_range": {
+        "gte": 73,
+        "lte": 73
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "a2fb3226-69f9-4b7c-a245-237a0c1b266c",
+         "office_name": "TWM Makelaardij Amsterdam ",
+         "full_name": "Edith Rothgerber",
+         "office_relative_url": "/makelaar/24813-twm-makelaardij-amsterdam/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/4234b4e0-f1f1-4e08-a787-69295a489100",
+         "tiara_office_id": 24813,
+         "office_association": "NVM",
+         "employee_id": "eebeed04-407b-4c9e-b7a8-4b92165e7d0c",
+         "office_logo_id": 153535464
+        }
+       ],
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         450000
+        ],
+        "selling_price_range": {
+         "gte": 450000,
+         "lte": 450000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246294,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-28T00:00:09.9200795+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-meeuwenlaan-147-a/44691657/",
+       "status": "none",
+       "number_of_rooms": 2
+      },
+      "sort": [
+       50000,
+       8246294
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8246198",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "dfd5bd3f-dc2e-4365-a0d4-87c824bd5f51",
+         "relative_url": "/makelaar/81076-de-plantage-makelaars/",
+         "is_primary": true,
+         "logo_id": 237340408,
+         "logo_url": "https://cloud.funda.nl/valentina_media/237/340/408.jpg",
+         "name": "De Plantage Makelaars",
+         "association": "MZV",
+         "id": 81076
+        }
+       ],
+       "number_of_bedrooms": 3,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Museumkwartier",
+        "city": "Amsterdam",
+        "neighbourhood": "Duivelseiland",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-cornelis-anthoniszstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/duivelseiland",
+         "amsterdam/wijk-museumkwartier",
+         "1071vp",
+         "1071",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "H",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "25",
+        "postal_code": "1071VP",
+        "street_name": "Cornelis Anthoniszstraat"
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/8c3b5ec6-f011-4d35-9cd3-e645c1264533",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/8d80b8de-ec12-4056-b317-8da632acaf74",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/7a390e77-00e6-41c7-93ff-fa47ff06e5cd",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/ffb89ce1-92bf-44ff-89d8-119e0852552b",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/4d996b58-c2fd-4985-bc94-242cd98d71bb",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/064a43e2-4bbb-4e78-bd48-b50c8c1988b5",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/7b14594e-6282-4763-b050-501d9e2baac0",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/7ac13df3-80a3-4bbe-bfda-65ba7f5d436e",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/6d9b4afe-befc-4b22-a45c-5d22ecb8f87b",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/1a8a93f5-ae20-48f6-b887-118a4ddf9757",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/5c546d3a-644b-437b-973c-2ea53e16f8bc",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/728d9e33-891c-4453-8fb1-2119db5f02b1",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/86ae972c-6c95-4e21-a861-aba5e1ca40cc",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/7815233a-cb17-421d-b5ae-2cefd44f2e28",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/91f50ce0-a9ef-47bb-a221-d75d125a0e73",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/621b1657-8b24-4cbe-bd09-27650450a9e0",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/852a18ff-a452-4327-b571-27fdd975e508",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/751e6435-c949-4afd-af84-7fd6e8058edd",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/93dd421f-017e-42b3-abe1-1f75c8f8ba46",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/37bfc584-7123-4209-a888-21ee9ae27f86",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/4ca49582-a301-4148-8ff8-0f6c88e29899",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/cacdffec-e6aa-43fd-91d3-123cedc90826",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/de6ac8a5-2ebb-4d3d-8a64-ca1cd9897f9a",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/1eb43177-0860-4c40-b544-f7e63cedb04d",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/05889f4b-fa3f-40f2-929a-1c1ec241f4bf",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/817636a6-e896-458a-a920-62eed666816d",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/a0a5966e-6793-4f21-ac59-e8318b15ba74",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/6f571116-77c3-40d0-9dda-b0f7b75006ba",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/cb07b84f-41de-4a21-8dbc-5470df2b7467",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/ab818cbd-956e-4d1a-8f55-b3849c0ade37",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/6e88ce1b-da70-4b0e-9fca-8caa7365b318",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/a37bdfdf-8f67-4e5f-b786-59ad0e1757a1",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/c3ed8ee4-08e2-439f-96d2-5d3c328c0c99",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/3f152e64-a999-480b-963b-03b600afeb2b",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/5c0d5674-4fa7-42e7-93dc-9b0b1339ad61",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/1f9790a6-45d1-4857-9595-872247211f53",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/b4cca025-3405-4ace-ae0c-9e24a602ca78",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/972ea09c-81cc-40c3-a8fc-f1c58aea3eae",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/e31c38bf-3d15-46a9-b615-88cbec96e945",
+        "tiara-media/686365a5-8eed-447b-a847-979aecf6776a/3bb9af5e-1643-4108-b12b-2bdf4c408997"
+       ],
+       "energy_label": "C",
+       "floor_area": [
+        103
+       ],
+       "floor_area_range": {
+        "gte": 103,
+        "lte": 103
+       },
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         1050000
+        ],
+        "selling_price_range": {
+         "gte": 1050000,
+         "lte": 1050000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8246198,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-28T00:00:16.4066796+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-cornelis-anthoniszstraat-25-h/80055197/",
+       "status": "none",
+       "number_of_rooms": 4
+      },
+      "sort": [
+       50000,
+       8246198
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8245979",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "13631b08-195e-4470-a330-9d02e728212d",
+         "relative_url": "/makelaar/24858-your-home-makelaars-amsterdam/",
+         "is_primary": true,
+         "logo_id": 186861047,
+         "logo_url": "https://cloud.funda.nl/valentina_media/186/861/047.jpg",
+         "name": "Your Home Makelaars Amsterdam",
+         "association": "NVM",
+         "id": 24858
+        }
+       ],
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Oude Pijp",
+        "city": "Amsterdam",
+        "neighbourhood": "Sarphatiparkbuurt",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-eerste-jan-steenstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/sarphatiparkbuurt",
+         "amsterdam/wijk-oude-pijp",
+         "1072ns",
+         "1072",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "H",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "116",
+        "postal_code": "1072NS",
+        "street_name": "Eerste Jan Steenstraat"
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/1797dc93-b2a5-447b-8af9-67d41a19fdd5",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/8588e35a-e1e9-4cb0-961f-0defb45190bd",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/a5ea0f15-688c-4ed5-9adc-931024232b93",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/d1b1956e-107c-4252-8313-6288e2866a32",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/41606909-0781-4ba9-be49-2673e27f8e23",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/93fe589c-5a83-4bb3-b556-4701c6e45786",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/abe811e6-2469-474c-ac1e-080987ac0803",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/e6fdd0e2-b6f8-470d-bc04-10352d96db60",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/eb498b23-b2a6-477e-99ff-b02f9735c419",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/36dc72d6-bf47-4d69-a4ab-7fd755d8f5e1",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/9011cc3f-2e7c-444f-a218-97cbc844a7dc",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/bbdb744c-ec0c-4dbd-b95a-3388cefbcf05",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/7ea3bc10-6262-48b8-b9fa-d89e09a6745b",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/4059d37d-bf7a-4e09-9e3e-8acb719f2073",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/83661ecc-1b2d-404a-83c3-7deb7eceda24",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/c4277ab1-9b68-4365-ab90-232270c2e59c",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/c06bbd9d-d89d-4f3f-8035-212c3604bb54",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/a9622061-6f21-4d3b-82a2-744d5a964b5d",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/dc8c9dff-c645-4047-8907-4b47509fd616",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/6db66e7c-d8a8-4a5c-a178-a4f8830c86bc",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/3d92a3ea-fbc5-4a08-9b26-bd94c19a6243",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/9a7134c3-84df-4a36-80f0-c1753bd964b8",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/f0d7ebbf-523f-4c1d-a2e6-9864f69a2b69",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/2b3ab291-dea2-43b1-98ea-6d6a25538253",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/684318da-bd0c-4e71-80c5-a1870b8c09f9",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/04ef2fc5-bae9-4d7c-aa0f-63935d8003e8",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/a3b78481-e55a-417c-9623-030f9587545a",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/9e8ec94b-ff6e-43c5-969b-0404857af233",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/3949a806-883d-4a18-aa67-c1aebe33cabf",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/358d2d5e-113e-4c7f-af10-9174d3223220",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/d6d68665-a1b4-4159-85e7-413961046142",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/25025b2e-5c64-4a8a-8e58-4c84ff62d3df",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/e79a84c1-7015-45ec-a064-588bd77535d6",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/f306431f-c3da-46a8-92ee-1f65134f6ca8",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/bc35c431-9b84-44f5-a738-3e5d6964c9bf",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/93b56ed8-60f6-4ead-bbdf-6acc9983452c",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/a17e93e4-e163-4668-8bca-f52eabb3d4c5",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/eb3ddb1f-1126-4132-8ca1-5a554d54a144",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/a706689d-84be-43b5-826f-920d90fedbd2",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/be3c834c-67c1-49e5-96d8-fb765f406ff3",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/ee0b5c09-e785-448f-88ba-6aceb68c4554",
+        "tiara-media/9a47d8aa-80f7-4b15-a5ea-c237348b7b0d/0feecb6f-4f7b-4ba8-b275-7455a271914f"
+       ],
+       "energy_label": "A",
+       "floor_area": [
+        97
+       ],
+       "floor_area_range": {
+        "gte": 97,
+        "lte": 97
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "13631b08-195e-4470-a330-9d02e728212d",
+         "office_name": "Your Home Makelaars Amsterdam",
+         "full_name": "Michael Wielinga",
+         "office_relative_url": "/makelaar/24858-your-home-makelaars-amsterdam/",
+         "image_url": "https://cloud.funda.nl/valentina_media/218/912/415.jpg",
+         "tiara_office_id": 24858,
+         "office_association": "NVM",
+         "employee_id": "79202db0-1aba-42d8-98ae-dec4a46b6acf",
+         "office_logo_id": 186861047
+        }
+       ],
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         850000
+        ],
+        "selling_price_range": {
+         "gte": 850000,
+         "lte": 850000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8245979,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-28T00:00:16.1242926+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-eerste-jan-steenstraat-116-h/44690332/",
+       "status": "none",
+       "number_of_rooms": 4
+      },
+      "sort": [
+       50000,
+       8245979
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8245899",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "5ca8e793-1e61-4528-bc2f-8bfe47ef6ac6",
+         "relative_url": "/makelaar/24258-pappie-en-van-der-zee-makelaars/",
+         "is_primary": true,
+         "logo_id": 146605472,
+         "logo_url": "https://cloud.funda.nl/valentina_media/146/605/472.jpg",
+         "name": "Pappie & Van der Zee Makelaars",
+         "association": "NVM",
+         "id": 24258
+        }
+       ],
+       "promo_text": "Wonen in Watergraafsmeer, eigen grond, ruime slaapkamers, veel licht",
+       "number_of_bedrooms": 2,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Middenmeer",
+        "city": "Amsterdam",
+        "neighbourhood": "Middenmeer-Zuid",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-ohmstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/middenmeer-zuid",
+         "amsterdam/wijk-middenmeer",
+         "1098sr",
+         "1098",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "1",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "5",
+        "postal_code": "1098SR",
+        "street_name": "Ohmstraat"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/a261a2b6-1257-4e43-80ab-f8ee2040ff98",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/2aa5f3f7-bf16-47ce-b442-83d4ba8a36a0",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/abb92477-0d1d-4540-a79e-31f77b197d62",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/8ebcee29-893d-4438-ac10-fd01df78b2c1",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/adf4613d-35dc-4852-a132-100943671e45",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/651cb0f1-2fe4-40c5-b359-9ac3da38291c",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/477b2deb-1ac6-4702-8fe4-2809cb02c2aa",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/9877c4b0-a15e-47c7-9da0-ce93501a7f8e",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/8e09394c-808f-48ed-9636-d278aa371d62",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/0a03b0c7-57a9-485f-bc1f-052845bbb9e1",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/688c37ec-2b71-4b0e-9563-8a22d1fcc5d6",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/c5e8b79f-2503-4c40-a068-5e7d7a9917a6",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/7b9b5e3d-5041-422b-a986-2bbeb492847f",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/5beaf1cf-2db9-462f-aa8c-e8eac70616ba",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/bd6a89e0-936e-424d-807a-c43d03ac7877",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/b8d451d4-1f5e-4258-9ffc-731f60f80b3e",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/49e61f7e-0bf3-4aff-8bd9-d5760498b37d",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/e295619a-22c5-4d1e-9f3d-4ad812ccf07b",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/46744c57-2e33-444c-8cbb-20a53b5f59a9",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/406cfb8a-f2e8-4c8f-9242-b52e112bec7d",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/ec18ee4b-7fed-47b4-8d05-acf4d9e1b6dd",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/4d35dbaf-0cfc-4fc1-8bc2-8a7bed37181a",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/79520ff5-9cb7-499f-a857-e2580238e029",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/ad2212b1-eb52-4660-92fb-8cf58124a02e",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/d783238b-c545-4bbc-a5eb-72fd3c7aca07",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/3438c597-a13f-4ffe-bbad-83c3882ce66a",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/dd89d5b6-1e30-474e-8489-ce83770bebc5",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/2d6646d8-6b20-4f62-9254-5cc7af5ba772",
+        "tiara-media/9d9343a5-c186-4f7d-8132-0d7700c149f1/0269f2ae-9ca9-4e22-a616-b27b042a7838"
+       ],
+       "energy_label": "C",
+       "floor_area": [
+        75
+       ],
+       "floor_area_range": {
+        "gte": 75,
+        "lte": 75
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "5ca8e793-1e61-4528-bc2f-8bfe47ef6ac6",
+         "office_name": "Pappie & Van der Zee Makelaars",
+         "full_name": "Sandra van der Zee",
+         "office_relative_url": "/makelaar/24258-pappie-en-van-der-zee-makelaars/",
+         "image_url": "https://cloud.funda.nl/valentina_media/205/482/241.jpg",
+         "tiara_office_id": 24258,
+         "office_association": "NVM",
+         "employee_id": "34ed8f65-2d4a-4b14-9653-05045d921f52",
+         "office_logo_id": 146605472
+        }
+       ],
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         575000
+        ],
+        "selling_price_range": {
+         "gte": 575000,
+         "lte": 575000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8245899,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T14:36:52.2862503+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "contact_block_agent_dedicated_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-ohmstraat-5-1/44690252/",
+       "status": "none",
+       "number_of_rooms": 3
+      },
+      "sort": [
+       50000,
+       8245899
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8245761",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "13631b08-195e-4470-a330-9d02e728212d",
+         "relative_url": "/makelaar/24858-your-home-makelaars-amsterdam/",
+         "is_primary": true,
+         "logo_id": 186861047,
+         "logo_url": "https://cloud.funda.nl/valentina_media/186/861/047.jpg",
+         "name": "Your Home Makelaars Amsterdam",
+         "association": "NVM",
+         "id": 24858
+        }
+       ],
+       "number_of_bedrooms": 5,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Transvaalbuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "Transvaalbuurt-Oost",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-pretoriusstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/transvaalbuurt-oost",
+         "amsterdam/wijk-transvaalbuurt",
+         "1092ex",
+         "1092",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "3",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "17",
+        "postal_code": "1092EX",
+        "street_name": "Pretoriusstraat"
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/9bf42e24-4c7c-4333-95d8-f7e4801599ca",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/2ef82d38-19e9-43db-9b24-ff7686fb3bbc",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/f90a6833-2ea9-485b-8986-9def6fd5d478",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/d4f3da27-cfe2-4829-8611-ec77956cc249",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/95717c3a-aa09-4d5a-8e07-4458ed2b1f35",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/82c6aecf-f6ae-4a8a-9d06-359cbd7c3c86",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/f4dbb4ff-3c17-47e9-a55b-c36a5c4503b1",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/24221379-f780-40ab-a8ed-165d41dcc16f",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/4b96ed07-c566-4815-bc77-59901f603fde",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/3d40a100-ffe9-43d1-ad64-170b43cc0c6e",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/e76df6aa-debc-45cb-acab-0b96acc48ec7",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/8aa34c1b-772c-46e8-84b7-f618ab6456c8",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/3a000e9f-994d-44fc-9949-ef9b9db656d2",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/c31d3b60-d3ee-494f-a512-c49eb2c39e86",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/77fef319-8696-4f5d-ba91-656689ec069f",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/2241db7f-2945-4536-a4dc-8999787b3151",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/28e67f45-3896-49b4-8ce9-701387355667",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/82c07f86-43d5-41c8-b490-bbb98eb211c3",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/ed78a0f6-3d5e-428a-928b-f4e2e92b441b",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/a1c8c2ed-515e-48ce-a7ce-0c4a59ca4537",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/49749675-bf1a-4fe4-8030-64bb12ef3904",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/8c6b7949-3891-451e-b48a-9c463f56540a",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/901c948d-07fb-4364-9a68-49894fcee56a",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/8e8fe733-b36e-434b-b98b-68223efada8d",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/847c2265-961b-4a51-a39c-8562b486ece2",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/38396900-5481-46c0-881e-993b6ee17385",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/0f872fdf-d3d2-4b12-b11d-c54cb62450e2",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/1a4f8328-fbd6-409e-a7ed-c5a5f28c2aba",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/dbc6892d-321d-461d-adc5-bb51c0a3687c",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/28bbb575-aff5-48e1-922d-dc7ca90a3cc0",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/fe0d78bc-5471-4d32-b12d-431a164f8ba6",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/b93d28a8-0b9a-4192-8da9-f0a65c9a642b",
+        "tiara-media/a7d77e1b-9e6c-48ed-adcb-7100db383596/e0ba170b-ea90-418f-bf86-253aa4dfe72a"
+       ],
+       "energy_label": "C",
+       "floor_area": [
+        144
+       ],
+       "floor_area_range": {
+        "gte": 144,
+        "lte": 144
+       },
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         1285000
+        ],
+        "selling_price_range": {
+         "gte": 1285000,
+         "lte": 1285000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8245761,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-28T00:00:05.8355932+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-pretoriusstraat-17-3/44690124/",
+       "status": "none",
+       "number_of_rooms": 7
+      },
+      "sort": [
+       50000,
+       8245761
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8245643",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "0eb9eca4-4972-4a34-afad-7d361e81c5b1",
+         "relative_url": "/makelaar/24755-amsterdam-at-home-makelaars/",
+         "is_primary": true,
+         "logo_id": 161268132,
+         "logo_url": "https://cloud.funda.nl/valentina_media/161/268/132.jpg",
+         "name": "Amsterdam At Home Makelaars",
+         "association": "NVM",
+         "id": 24755
+        }
+       ],
+       "promo_text": "Brand-New 4-Room Apartment, 21st Floor Views, Lease Paid to 2072!",
+       "number_of_bedrooms": 3,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Amstel III/Bullewijk",
+        "city": "Amsterdam",
+        "neighbourhood": "Amstel III deel A/B-Noord",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-hogehilweg",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/amstel-iii-deel-a-b-noord",
+         "amsterdam/wijk-amstel-iii-bullewijk",
+         "1101cd",
+         "1101",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "B108",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "12",
+        "postal_code": "1101CD",
+        "street_name": "Hogehilweg"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/6759f399-4f7f-47d9-bee8-b539c8ed91b3",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/e8feb0da-ca52-4bcd-8a6c-31ae2413de57",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/10b4ea85-e69a-46f7-af30-cb172b9fc756",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/ca3303f3-c98b-49fb-89ce-4d5626b6481a",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/cdfb40f5-b2e7-4096-a0db-aa3c146880b6",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/96b63dcb-9709-485b-87db-173030174439",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/fb53f7ae-8280-4383-9d37-935092accd3a",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/7752a3e0-152c-4949-a1f1-0400af2e0d51",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/1bbcd954-f593-4310-9101-080fed0f2dd1",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/704e69bf-a593-4075-81d5-dbb2f7e9a6f3",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/58691ce8-2df5-4885-ac66-331a1c2d3c21",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/9f4e3b5b-1ae5-4bdf-9501-1d4c3c404cf7",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/966b0999-85a5-4f5f-88cc-0e638da74f99",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/ca9d3b0e-f2f3-44bd-bdf0-a16dafe862ff",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/3d5440af-aa0d-4cb8-b3d4-410afc5e3cb1",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/6aeea6fd-fe47-4733-be87-d8961d646a77",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/c22a6c60-e440-43ef-ba82-616428a625cd",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/f901d37d-74de-4cd1-8eb1-56438aa998a2",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/ec12f5f4-0900-4700-85c1-2fa0a53c6df4",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/bce84505-dc47-4d45-8276-244dbecfbd92",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/ea59bcf9-256d-4866-bd63-d57f48be3d56",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/328ae99e-e14a-44b8-a094-0ba4146bf22d",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/4e1af4e9-52aa-4699-acd6-e2dae54d4577",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/6ffde8e3-dec5-472a-b53d-062631cb9dba",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/891ebd1e-b474-4ba6-a298-2a64d08d6fea",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/db1b39f4-6f00-4ce5-9bfe-71e300b42cec",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/56e5aff3-29f7-4c77-8228-6c55a4b59fd6",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/c6e55a80-789f-4173-9493-519d8326a75a",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/b7a5a7f1-ffb9-4141-8f1b-38cd0b70b6fe",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/253a1564-86e4-4b2a-88f5-edb87d522290",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/38c4ba19-c011-4b3f-98ae-d1fce68597c6",
+        "tiara-media/776f86fc-5a79-4144-b999-958406305abb/362e5b29-21f3-4617-9f7d-530f6ac74830"
+       ],
+       "energy_label": "A++",
+       "floor_area": [
+        100
+       ],
+       "floor_area_range": {
+        "gte": 100,
+        "lte": 100
+       },
+       "agent_personal_contact": [
+        {
+         "office_id": "0eb9eca4-4972-4a34-afad-7d361e81c5b1",
+         "office_name": "Amsterdam At Home Makelaars",
+         "full_name": "Kim Lunter",
+         "office_relative_url": "/makelaar/24755-amsterdam-at-home-makelaars/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/c3ffc208-53e8-46cc-b6ff-2d309937d85e",
+         "tiara_office_id": 24755,
+         "office_association": "NVM",
+         "employee_id": "598a1a90-b630-436a-b999-2a136b43cdc4",
+         "office_logo_id": 161268132
+        }
+       ],
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         745000
+        ],
+        "selling_price_range": {
+         "gte": 745000,
+         "lte": 745000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8245643,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T12:35:08.8232868+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "contact_block_agent_dedicated_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-hogehilweg-12-b108/44690006/",
+       "status": "none",
+       "number_of_rooms": 4
+      },
+      "sort": [
+       50000,
+       8245643
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8245324",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "452837c7-b43c-450f-8c28-35748d340ba4",
+         "relative_url": "/makelaar/61045-habets-makelaardij-bv/",
+         "is_primary": true,
+         "logo_id": 236372810,
+         "logo_url": "https://cloud.funda.nl/valentina_media/236/372/810.jpg",
+         "name": "Habets Makelaardij B.V.",
+         "association": "VN",
+         "id": 61045
+        }
+       ],
+       "promo_text": "Sfeervol en licht appartement met twee zonnige balkons en airco!",
+       "number_of_bedrooms": 1,
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Transvaalbuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "Transvaalbuurt-West",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-schalk-burgerstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/transvaalbuurt-west",
+         "amsterdam/wijk-transvaalbuurt",
+         "1091lm",
+         "1091",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "84",
+        "postal_code": "1091LM",
+        "street_name": "Schalk Burgerstraat"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "apartment",
+       "photo_image_id": [
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/7d857178-7f3f-4f95-8aa2-1eecd54af9a5",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/e2bfbc7e-1260-4f86-a430-9e9af4c3d4fd",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/f489cc54-49e4-405b-898b-c9f26bdedee3",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/bbfe5dcd-6bd6-4ee4-bcc3-3124d9888306",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/b0e07d3e-7ca9-4bd5-94a3-0464f538d613",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/721a1b56-9435-48d7-9fb3-ec629c904c25",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/3b3069b9-232d-45e3-91d5-a548dbe5ad49",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/aa4a2671-15e0-4326-9209-f63e1a8c4681",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/6805222c-2e35-41a2-b0e2-9c38a72b2d77",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/dca67b37-1fa5-46a6-8c34-ccca2825e294",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/70e03bc1-9b50-4162-bc69-c9ee4fd2b182",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/277cc9a1-b059-450e-882c-b77a45254b43",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/6d83c63d-d7fd-446f-8d44-7da60e38e51a",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/2ad5f7f7-3ffd-4d2b-ab42-752e2d4e06d8",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/2fe11896-0e64-45bb-a88a-67bb2d85d338",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/1045780a-24d4-4846-93a2-2bc0274c8fd8",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/23d1b9ef-fc1f-4b2e-b453-bd3a79b3d72b",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/f521a79a-91ac-4ec0-a50a-a80e252cc6d1",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/7454b2a3-935d-423c-bc9e-52f5b04028e8",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/e83a5512-20a7-4937-859c-034235129e99",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/61d1be6c-2ad5-48be-93da-0dc9627ba85c",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/fa02f54e-42d0-45dc-a6d6-cd33b9b45d7f",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/b56ee061-9f3e-48df-8bda-3c18ddf2b919",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/22f5ba93-c280-4f82-8b0c-a954d2a6f8aa",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/066745ee-773a-47b1-a1bc-c78a81c58e08",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/010de273-387d-443c-b41e-af6045ff4341",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/52433343-097a-4b48-a11a-4c926b8f78b2",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/e3cc817f-6304-4a79-91ae-c2ba48f1da79",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/fba65d77-d15b-482b-9a21-b2f085ceae4d",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/8718d316-3b90-4ea4-8032-c998589b4634",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/214b60f2-e7ce-454a-b137-f5208b338b56",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/7b6b5cde-81ce-46aa-aedb-08f647e6a03f",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/34f70b93-e3b7-4ac1-a083-89f7d2d76207",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/961835db-b254-4665-b820-d3ae5e2b4d2f",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/fcfdca02-fdb9-4fb8-8176-3105c71bcca1",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/13798ed0-ac3e-4157-9fb6-89697b4be036",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/885d7efa-14a5-46df-b074-cddd0bf35403",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/55494db9-8e15-430a-8c61-e0a75cf777a1",
+        "tiara-media/78ea06e3-2023-43b4-8e43-fa7818a63c7b/2c4d7226-8e55-476f-b4cd-2f138f55a0bf"
+       ],
+       "energy_label": "C",
+       "floor_area": [
+        59
+       ],
+       "floor_area_range": {
+        "gte": 59,
+        "lte": 59
+       },
+       "type": "single",
+       "construction_type": "resale",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         485000
+        ],
+        "selling_price_range": {
+         "gte": 485000,
+         "lte": 485000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8245324,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-27T17:00:07.0547729+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_dedicated_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/appartement-schalk-burgerstraat-84/80054323/",
+       "status": "none",
+       "number_of_rooms": 2
+      },
+      "sort": [
+       50000,
+       8245324
+      ]
+     }
+    ]
+   },
+   "status": 200
+  }
+ ]
+}

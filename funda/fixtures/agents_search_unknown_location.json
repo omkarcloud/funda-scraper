@@ -1,0 +1,7 @@
+{
+  "error": true,
+  "url": "https://www.funda.nl/makelaar-zoeken/api/agents/",
+  "statusCode": 404,
+  "statusMessage": "No coordinates found",
+  "message": "No coordinates found"
+}

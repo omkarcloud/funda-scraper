@@ -1,0 +1,2411 @@
+{
+ "took": 16,
+ "responses": [
+  {
+   "took": 16,
+   "timed_out": false,
+   "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+   },
+   "hits": {
+    "total": {
+     "value": 1587,
+     "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8222145",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "919b6e22-43ad-4239-9ee8-e0f0a43af058",
+         "relative_url": "/makelaar/9194-brandsma-de-jong-makelaars-en-taxateurs/",
+         "is_primary": true,
+         "logo_id": 186812970,
+         "logo_url": "https://cloud.funda.nl/valentina_media/186/812/970.jpg",
+         "name": "Brandsma | De Jong makelaars & taxateurs",
+         "association": "NVM",
+         "id": 9194
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Groningen",
+        "wijk": "Buitengebied Zuid-Appingedam",
+        "city": "Appingedam",
+        "neighbourhood": "Laskwerd",
+        "identifiers": [
+         "nl",
+         "appingedam/straat-tolweg",
+         "appingedam",
+         "gemeente-eemsdelta",
+         "provincie-groningen",
+         "appingedam/laskwerd",
+         "eemsdelta/wijk-buitengebied-zuid-appingedam",
+         "9902tj",
+         "9902",
+         "regio-delfzijl-en-omgeving"
+        ],
+        "municipality": "Eemsdelta",
+        "is_bag_address": true,
+        "house_number": "4",
+        "postal_code": "9902TJ",
+        "street_name": "Tolweg"
+       },
+       "plot_area_range": {
+        "gte": 3200,
+        "lte": 3200
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/03770a2a-70f7-4302-b6ce-83046d336f20",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/249fc54f-c5ef-45c9-a0a3-654bef21d7a6",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/5c2c28e9-3c74-42c6-be4a-7bda2867a318",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/7b0b374b-1975-444b-af04-426e6e6b3ac4",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/8feba570-9888-4bd8-85f5-d9ac1fd960a5",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/3ac84d34-f3a6-4fe8-8912-2ab24c468908",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/9a19120d-1bab-4b54-91ff-d23b0363e50e",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/d10a8e9a-1646-4a0a-be45-3bdd04329b6f",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/3e4a7013-1f01-461f-9b84-caddfed50566",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/2bac6007-1daa-44c7-8e68-5e3d8a443630",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/a9ae6a03-fca4-4710-a3c6-a4391d4dfa80",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/7b0b58b6-b935-43bd-86ab-32d098c84c9e",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/f43c46b7-e09d-4497-8009-ccea5ca92f15",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/5e73e125-8cbc-420d-8726-dcc533d0c226",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/ef72afed-109c-462b-8629-5a349e7f8533",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/85a8e510-0119-4384-8453-60c3a4f625db",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/1f1f6e6b-850d-4a0e-9db2-7c9d2cc388f1",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/f0a6c54f-3d83-4feb-8875-ed1d9479b4dc",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/ea57566e-05aa-4e6d-9b4c-9f2ca94d88d1",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/8c17c8af-d1b3-4fa0-ba73-a1570909a9e1",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/60d48bf6-3eef-4e0b-9f14-6f665bf0c53c",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/b125e2dc-74d2-4008-8d3b-b058b60d6d8f",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/a9c774b0-2011-4b3e-a187-da6bbe8a3e27",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/2c2679a4-33da-4724-8da8-82b0a5210ae1",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/0101d462-5e2c-4981-ba12-557240aaced8",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/e88ced40-3dae-46c5-9201-9ba372839b3d",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/def57d2a-f47c-43fe-a50b-df8af8af449b",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/06e108b4-5ad7-46b0-b083-f280d2073c72",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/5a5933bd-61b5-4dcc-b8a4-f8508a65f162",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/65b94275-dcf9-480d-ad3a-7f1a0b465751",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/aa1931f8-d8aa-4b0a-b1dd-a301fbc189f4",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/39b76c74-e637-4da9-8d64-7f46c7f347e3",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/af1bc419-35d3-4cb3-a415-559e33304701",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/9e902a55-fde8-41c0-9ba6-fd383ceb2c44",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/ef3af99a-85cd-4edb-adc0-f52946945f55",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/2e8fd4d2-069a-48f6-a6bb-8ec51613304d",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/1b0f26de-9f2d-4040-ac63-6cd3e6af24d5",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/49f4ca75-611c-4ce4-961c-1335d9335d24",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/7d560902-08c7-44f4-aeab-8c57bcbebf3a",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/2f7d4da2-3dd2-42b1-8863-0a56cdd4455f",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/0bc7d2ab-76f6-424f-a029-7081b93d4aa5",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/79dff199-37d7-4c29-8524-f8b277aea4ac",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/5ffc4d36-e5f5-4368-a1da-0f5990545837",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/b2659179-5a89-4e51-956f-9f1cf30a1bd9",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/eb45308e-e96a-4110-9f51-0ea3c487d74f",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/74a2bb9a-1668-4d0c-9490-820c8aad7c88",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/5f8ee694-9109-4caa-9e35-c7ccf0aec9dd",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/a773c544-1c87-4c6a-9501-9087b00dd75c",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/e84ffbb6-dada-44f3-b5a8-9b0ef492811b",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/e81054b7-0901-487e-834c-0d020bc66f81",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/436041c0-f494-41f8-a0a4-d7c77083cc5e",
+        "tiara-media/8cc431ec-850f-423c-a4ca-f262bad8011d/1c1ec310-ff3f-4b41-95ca-9e6c81cc9cfb"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         250000
+        ],
+        "selling_price_range": {
+         "gte": 250000,
+         "lte": 250000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        3200
+       ],
+       "id": 8222145,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-10T00:00:11.2938545+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/appingedam/bouwgrond-tolweg-4/44677508/",
+       "status": "none"
+      },
+      "sort": [
+       50000,
+       8222145
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8198764",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "b68584cf-da15-49bc-878c-b0d9abfc7c8f",
+         "relative_url": "/makelaar/4304-mooiwonen-makelaars/",
+         "is_primary": true,
+         "logo_id": 158062010,
+         "logo_url": "https://cloud.funda.nl/valentina_media/158/062/010.jpg",
+         "name": "MooiWonen Makelaars ",
+         "association": "NVM",
+         "id": 4304
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Drenthe",
+        "wijk": "Wijk 15 Gasselternijveen",
+        "city": "Gasselternijveen",
+        "neighbourhood": "Gasselterboerveen",
+        "identifiers": [
+         "nl",
+         "gasselternijveen/straat-gasselterboerveen",
+         "gasselternijveen",
+         "gemeente-aa-en-hunze",
+         "provincie-drenthe",
+         "gasselternijveen/gasselterboerveen",
+         "aa-en-hunze/wijk-wijk-15-gasselternijveen",
+         "9514br",
+         "9514",
+         "regio-noord-drenthe"
+        ],
+        "house_number_suffix": "a",
+        "municipality": "Aa en Hunze",
+        "is_bag_address": true,
+        "house_number": "1",
+        "postal_code": "9514BR",
+        "street_name": "Gasselterboerveen"
+       },
+       "plot_area_range": {
+        "gte": 6055,
+        "lte": 6055
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/e7ca562f-68c2-481b-a527-a0aaa9e23993",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/a85ed623-fd0b-4903-a161-a32de38724e4",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/3807c358-1b27-4588-9e44-2dc22e7f0c51",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/bf2f74a6-3479-4fd4-b071-bdf4db34e21a",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/b38fe086-6bea-4fbc-9c73-0d1e6ca4b250",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/f8f25307-c12f-43c8-b4d2-2013ee763fbf",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/3523a433-2c8d-46fb-9aae-9fca74293837",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/0baed772-c686-48a3-a4ed-f91f3b33d256",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/6124cbde-4edc-45c9-9961-8aaec70552ba",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/a748d0df-45d8-49cd-a0a0-5ae1e0fc8f5e",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/6817685e-578e-4b30-b369-bb79c4dd1631",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/13bdeda7-9f60-4371-8609-1250f531b85e",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/4dd32c26-5126-488c-8cab-f5cfec8bae75",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/00f85f91-af22-41b0-af5d-0908cf12c2a2",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/2e7b131c-a19f-4aa8-b429-0498be19dbb0",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/115823c8-333e-449d-b208-7268013e7e33",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/679387b3-6d8a-4d77-93d5-06d5b0fb6a6e",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/a8b238ec-ac9e-42e5-a4bc-3324af6b1aea",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/45a07063-27b5-4958-acf4-f4e161d5de8b",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/8d01a8d8-7572-4928-87e8-278830694160",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/c3e5788e-3a9f-4788-b48b-d8c741beaad0",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/8b91c9f7-293e-41fc-b68e-9c99585ea365",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/762d03bc-8473-4899-be24-8dab36d23c87",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/3614bec1-7f4c-4b2a-9660-87850ae1e610",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/4baba131-b298-488f-b7ea-9b5eec823d04",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/d76a889a-221b-4590-bd2c-5036a6367e73",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/3a02186b-b986-4bc2-9b05-0c3fe0e07384",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/f3ace337-c4e5-4f9b-8c12-378e54094fa2",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/da2068d4-10ff-4875-9217-f87bca0723e8",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/b9a274a7-e4f5-40b1-905f-70e3a9c73047",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/5a56f282-4596-4d50-b033-a1fcbf22f1ee",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/c4e878e0-4850-4b3d-aa89-f50b7d28e89f",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/a082b1d4-4b41-4e02-b4b8-447482d9a8d0",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/fcd1b834-83a5-4cdd-ba21-9a1fdaa357be",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/e938e466-e913-4d44-b597-dc3edad7a535",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/4c201ea9-f145-45e1-9847-55bd9dd87a21",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/201f11e1-a7ea-4ca6-8a94-4e2493e2b360",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/9de176e0-a2d2-451c-a354-d0b036e637ad",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/07faf866-844b-4efd-a56c-f7a94c5c3535",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/a13f0e75-c8ab-4c66-9691-c4c53eaca84a",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/ebc1637e-9f14-4435-9313-89d977f96953",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/fa33b90c-dbfc-4518-b552-c16d31452195",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/0d16f7c2-d587-440b-a0d5-ccdbb8177b42",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/90e21a67-cb6a-437d-b20c-73e83c83667a",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/febba320-eacf-40ae-a29a-d6f02298532a",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/27ab2bc3-9c15-4db0-819b-e3f3b15c7f05",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/1c086d39-c8a4-446a-9c33-e702f01b7c30",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/64227e6e-0f56-48e1-b624-33fbe44a03fb",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/df956598-e97d-4b42-a3f1-20bf1e6e72ed",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/ed4d4cd1-7635-4d35-bce2-67ef695dd283",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/52a8c812-510e-4564-afb6-189957ff2810",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/d95526be-c634-412b-a141-696f93782a29",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/77d46303-0727-4dfa-a184-913b5f859981",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/c4dab31b-ffc3-4b65-9c6d-7623105901b0",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/6ae2cd0f-6524-402f-8101-a02c01c87418",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/7cfe7e63-9986-432c-b53f-67e710bbc72b",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/d6445799-aba0-4de7-9179-3e01c3eccaec",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/3f54a7b7-41f1-4874-9f77-6e91b5f9daaa",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/caf4b8f7-8815-46c8-a6bf-271e6bae9079",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/350d753b-4cec-45a9-99d0-91bf0d102a9c",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/06ae71a4-bff1-4fa9-b07e-b6d33c961505",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/781c5290-a400-4fac-a0ad-7fc94e0fd6a2",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/43fbfe17-0d9d-4188-aa84-9c5a11d7e7e6",
+        "tiara-media/ee256550-220e-417b-b8e2-d712b50ecafd/ffcb5500-0259-4a66-adc0-f8de7ec65c07"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         285000
+        ],
+        "selling_price_range": {
+         "gte": 285000,
+         "lte": 285000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        6055
+       ],
+       "id": 8198764,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-10-21T14:00:02.0394556+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/gasselternijveen/bouwgrond-gasselterboerveen-1-a/44543127/",
+       "status": "under_bid"
+      },
+      "sort": [
+       50000,
+       8198764
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8174598",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "c2103099-67a3-4236-8acd-7579c43792a4",
+         "relative_url": "/makelaar/16038-snelder-zijlstra-makelaars-enschede/",
+         "is_primary": true,
+         "logo_id": 218687649,
+         "logo_url": "https://cloud.funda.nl/valentina_media/218/687/649.jpg",
+         "name": "Snelder Zijlstra Makelaars Enschede",
+         "association": "NVM",
+         "id": 16038
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Overijssel",
+        "wijk": "Wijk 09 Landelijk gebied en kernen",
+        "city": "Enschede",
+        "neighbourhood": "Buurtschap Lonneker-West",
+        "identifiers": [
+         "nl",
+         "enschede/straat-de-braakweg",
+         "enschede",
+         "gemeente-enschede",
+         "provincie-overijssel",
+         "enschede/buurtschap-lonneker-west",
+         "enschede/wijk-wijk-09-landelijk-gebied-en-kernen",
+         "7524ph",
+         "7524",
+         "regio-twente"
+        ],
+        "municipality": "Enschede",
+        "is_bag_address": true,
+        "house_number": "138",
+        "postal_code": "7524PH",
+        "street_name": "De Braakweg"
+       },
+       "plot_area_range": {
+        "gte": 4121,
+        "lte": 4121
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/61de5f1e-4837-49b7-9ade-8e41dbd8789a",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/5ba116d6-a9f6-4dff-a05b-a7008caa2fa8",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/4f209968-fc92-466c-a16b-26c6dbde2c79",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/e732784a-02ed-4ee7-b287-b8eabe3ca866",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/0aaddec4-d0dd-453f-b29e-64cd37da2285",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/e1a39cbe-18f9-446d-808c-0de27fe43db9",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/e97b6e8d-4c5e-426c-9d41-62b1bc23f941",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/71350d09-0aad-4da6-9dab-5457b55d956f",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/af6f11d3-de6b-4f41-83cd-fc446cf93485",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/2a6067da-3e0f-459c-9e10-e96ceaab2794",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/debfbfd4-a376-428e-bb4e-be17c14a2a93",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/b49402f0-c113-4fa0-8980-9879cd852f3f",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/21b275b6-1628-4c2c-a776-07cdf13dbd99",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/1216df9a-4ee8-4909-8f45-f117b0a1dec8",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/0b1a26f1-95c5-4bc5-a97b-eaa43dc16a99",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/efd18902-f96f-426d-9cff-0de6e34a9efe",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/c2726d50-b93a-4bfb-9c69-66b9b192c5c4",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/7e1254cb-b968-4f30-997c-84a842b90f0f",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/9f50fc40-f1b4-4656-9495-70ef1166e2a8",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/d332b564-23f9-4167-ab1d-699196a6e38f",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/b86abdac-c31e-4de7-ae3a-b45354db0622",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/2ab53858-2006-42f1-8ab9-f17db19e7182",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/49112889-0de3-4b78-8973-bca8e47eb4b1",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/d3571415-1d97-402f-9156-5d1b92482fbf",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/ea7be243-41ee-4512-9424-3a98c6f51ce3",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/c2f776cb-e3d2-4c4c-9ff2-f77c969c4e0b",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/e1bb43d5-a606-4cf6-aad6-ae46f4b59695",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/94136ab0-bd41-423b-89b7-03d77192f874",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/e2294c72-9276-45b4-841f-018700cf2933",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/ef4c213c-0b07-4cf6-8b31-601cc27a8603",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/2070dea2-af48-4974-ab55-42b47a3b05ce",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/a3dab24a-6d78-449e-9139-85164bfe84d1",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/f2d1db50-656f-4b82-8c86-2e19b0665312",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/c5929a9e-b5ac-4b35-8418-4c1bcb10474b",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/f0ae67fd-7424-4acf-942c-ecda0e7d2721",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/2e9f9129-826f-4946-add6-9c46ed1f2bee",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/523e7320-ebe7-4f4e-8602-da3b8eca8e2d",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/bf50fcf2-f9ae-4dd2-aabc-27999b6ddbe8",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/dbfe7245-03cf-4a20-a2aa-0a8f7fbe0963",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/e032fc0d-856c-46fd-9b5a-9cd487c7badd",
+        "tiara-media/59316cba-f28a-4723-b533-2f393bfae038/bfb694bd-2a51-4b61-8a64-d23fac587426"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "c2103099-67a3-4236-8acd-7579c43792a4",
+         "office_name": "Snelder Zijlstra Makelaars Enschede",
+         "full_name": "Charles Donkerwolke",
+         "office_relative_url": "/makelaar/16038-snelder-zijlstra-makelaars-enschede/",
+         "image_url": "https://cloud.funda.nl/valentina_media/190/055/037.jpg",
+         "tiara_office_id": 16038,
+         "office_association": "NVM",
+         "employee_id": "abc0fb70-bcca-4e63-9efe-d886e6a6b8cd",
+         "office_logo_id": 218687649
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         800000
+        ],
+        "selling_price_range": {
+         "gte": 800000,
+         "lte": 800000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        4121
+       ],
+       "id": 8174598,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-10-02T00:00:09.1903765+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/enschede/bouwgrond-de-braakweg-138/44529951/",
+       "status": "none"
+      },
+      "sort": [
+       50000,
+       8174598
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8173551",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "2f976eb2-61ea-497e-8329-19d808cc988a",
+         "relative_url": "/makelaar/14221-van-santvoort-eersel/",
+         "is_primary": true,
+         "logo_id": 223755761,
+         "logo_url": "https://cloud.funda.nl/valentina_media/223/755/761.jpg",
+         "name": "Van Santvoort - Eersel",
+         "association": "NVM",
+         "id": 14221
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Brabant",
+        "wijk": "Wijk 02 Oerle",
+        "city": "Veldhoven",
+        "neighbourhood": "Oerle",
+        "identifiers": [
+         "nl",
+         "veldhoven/straat-paleisstraat",
+         "veldhoven",
+         "gemeente-veldhoven",
+         "provincie-noord-brabant",
+         "veldhoven/oerle",
+         "veldhoven/wijk-wijk-02-oerle",
+         "5507le",
+         "5507",
+         "regio-zuidoost-noord-brabant"
+        ],
+        "municipality": "Veldhoven",
+        "is_bag_address": false,
+        "postal_code": "5507LE",
+        "street_name": "Paleisstraat"
+       },
+       "plot_area_range": {
+        "gte": 872,
+        "lte": 872
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/2c76e0d5-fcc9-45eb-bc27-c25b66d6e49f",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/935f2e95-94e7-4844-bee6-a88fcc2ec39b",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/a4216d67-59a2-4bd5-aed9-f7c2981faddb",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/1abaab6d-9a7e-41ef-96ea-810daafd03ac",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/12625c7a-9e9c-4e9f-9b16-1097b93d1914",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/704a36ca-ba08-4be8-8fa9-919f36446705",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/9d027956-cbae-4e62-b80c-bda15d38bd86",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/6c82ea60-7097-473b-a689-ba8ef5fa9d11",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/4aa08300-c264-4371-87f1-0a78bc4223fe",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/1de41593-f1d5-44a1-8b0f-c3a09e48e37a",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/b2c5c953-e501-4e7a-a449-ec7d99a3d550",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/e6e81358-f8be-4e25-85db-12a60c17f6d9",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/2a353d36-b317-4015-8d31-b6af444e3567",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/35f2903e-8566-4c91-bde7-17c82ca62e30",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/10eb1db9-6a38-470b-a248-bd6ec530dfce",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/e6935225-7e04-4984-80fa-5e30ccc94394",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/a92857f8-e7fe-404a-a51c-9b4541bb1b01",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/1746d7de-1473-4e13-9504-47d626a9d7c0",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/61a7f505-5f95-41fd-8917-b066dbb6f4dd",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/84614550-3e96-49be-89ba-ad38fa0930e8",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/c8d93710-ae45-4223-8248-69b46e386a10",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/2921456d-ddd4-4942-a6cc-91fccf8f92b5",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/463ea4d8-6077-44f5-a50a-a33ab9107414",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/d61d15d0-c58d-40ab-8ec3-20c70375ac3f",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/3d9f6502-6e31-4445-b536-fba2fc07515d",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/72272708-fa7d-43e8-95bc-2de96b0afc90",
+        "tiara-media/21fdc722-2062-4152-bb15-9dc9d647442b/838187bf-99e9-4af1-b465-505e84b7c7f5"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "2f976eb2-61ea-497e-8329-19d808cc988a",
+         "office_name": "Van Santvoort - Eersel",
+         "full_name": "Geert Ansems",
+         "office_relative_url": "/makelaar/14221-van-santvoort-eersel/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/6dbb60a7-116a-4525-82fb-5362b88fc0fd",
+         "tiara_office_id": 14221,
+         "office_association": "NVM",
+         "employee_id": "7b30f50e-ff02-4738-88ca-8f8495c601b1",
+         "office_logo_id": 223755761
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         550000
+        ],
+        "selling_price_range": {
+         "gte": 550000,
+         "lte": 550000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        872
+       ],
+       "id": 8173551,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-10-01T16:49:05.6978839+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/veldhoven/bouwgrond-paleisstraat/44528914/",
+       "status": "none"
+      },
+      "sort": [
+       50000,
+       8173551
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8166595",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "219fef7f-78f6-4866-928a-af4520dc12a2",
+         "relative_url": "/makelaar/62450-alblasserwaard-makelaars-en-taxateurs/",
+         "is_primary": true,
+         "logo_id": 188330505,
+         "logo_url": "https://cloud.funda.nl/valentina_media/188/330/505.jpg",
+         "name": "Alblasserwaard Makelaars & Taxateurs",
+         "association": "VN",
+         "id": 62450
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Zuid-Holland",
+        "wijk": "Wijk11-Molenaarsgraaf",
+        "city": "Molenaarsgraaf",
+        "neighbourhood": "Molenaarsgraaf-Oost",
+        "identifiers": [
+         "nl",
+         "molenaarsgraaf/straat-graafdijk-oost-17",
+         "molenaarsgraaf",
+         "gemeente-molenlanden",
+         "provincie-zuid-holland",
+         "molenaarsgraaf/molenaarsgraaf-oost",
+         "molenlanden/wijk-wijk11-molenaarsgraaf",
+         "2973xa",
+         "2973",
+         "regio-zuidoost-zuid-holland"
+        ],
+        "municipality": "Molenlanden",
+        "is_bag_address": false,
+        "postal_code": "2973XA",
+        "street_name": "Graafdijk-oost 17"
+       },
+       "plot_area_range": {
+        "gte": 1820,
+        "lte": 1820
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/865ee5dc-2191-4049-bf10-e2e848852581",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/e7a46df8-ac6a-461e-85c9-9af6194faefe",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/4f71478b-6110-414d-907b-3c7e666aa473",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/e56571dc-42d9-4b8e-aa1e-89d4d6d46ecb",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/57674c4e-4fc9-4ad3-bf14-56a011270ec0",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/b24f94fd-1ceb-4a7d-b3ff-7d36449219d6",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/85276b3e-833a-4957-8a27-e251f0cb9183",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/00addc9f-c6db-4f21-ab01-e329bdfc7bd1",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/3ccdb4eb-cd74-4814-bebe-eab22f28cfac",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/00355c42-70e0-41af-98d7-48e553fbf8fa",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/8c76f64d-63d8-4509-929d-f2b1bb88ead2",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/44b37db3-d9cc-4f3a-ba25-a4bcddcef3b4",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/0c5fc7c8-f4a1-43fe-ba21-f4e2282726e2",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/e4622469-f082-4bdb-b02d-87a1236e6ea0",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/92d52306-d480-414e-a385-af015dec5e6a",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/a46a9b73-b193-4700-b093-83507bc50c3f",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/40d7633d-e024-462b-986b-d7f038011e8a",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/9b09dbe1-a189-4126-9676-54c8ebafaa3f",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/f0b324e5-468f-4e3f-ab11-f5d7d679fa1b",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/02094adf-fa57-4ec4-a274-d4dcd059ce69",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/7ab8ab2e-0f1c-4f0c-99ce-7c7666349406",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/90785641-c342-4de0-8798-b323768c82ca",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/8f1a9e53-2d6f-40f2-888d-e98a2490239e",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/c2f89596-c32a-45cf-8e25-088da2374db2",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/c20c84a8-bf24-431e-89ae-7f0258362f96",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/b206579a-af83-461a-afb5-178b8dfbb0f1",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/6a85a49d-3261-450c-a663-1fa8fcd3b3da",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/49efaf6a-80f6-47c2-8a62-8423800b2fc3",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/84a70363-1934-46d1-8710-85de3c4f8a86",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/831d7720-9aed-482e-a5ca-539ec305ba08",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/06e7411b-d4ee-435f-b6f0-690fbbbf09b0",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/5f4c73ae-161d-49e5-991f-aa00e8d60f37",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/66c667b2-546d-4eda-8306-884f409b252c",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/0fcac8e7-3bb0-48f4-96e7-ed02f52c5dea",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/77288eca-1c6e-4105-abbb-35edc21da4cb",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/b192969c-42d7-4aa0-a6f9-499c0ce65ab1",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/ae99829f-2e30-42df-ac9c-ded63bb51ae7",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/da0959f9-05a0-41f7-8848-8de15d26aa5b",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/0846a3a2-edd5-4f36-a906-85837cc870dc",
+        "tiara-media/b2215b75-ac39-4f51-bbc6-48639595521c/1061e081-c9c2-4d97-bcd2-46005cd01cb9"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "219fef7f-78f6-4866-928a-af4520dc12a2",
+         "office_name": "Alblasserwaard Makelaars & Taxateurs",
+         "full_name": "Odar Alblas",
+         "office_relative_url": "/makelaar/62450-alblasserwaard-makelaars-en-taxateurs/",
+         "image_url": "https://cloud.funda.nl/valentina_media/207/009/618.jpg",
+         "tiara_office_id": 62450,
+         "office_association": "VBO",
+         "employee_id": "57b0f9da-d947-46e6-8176-c379029e34c7",
+         "office_logo_id": 188330505
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         750000
+        ],
+        "selling_price_range": {
+         "gte": 750000,
+         "lte": 750000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        1820
+       ],
+       "id": 8166595,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-09-25T14:12:31.3143649+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/molenaarsgraaf/bouwgrond-graafdijk-oost-17/80975594/",
+       "status": "none"
+      },
+      "sort": [
+       50000,
+       8166595
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8097736",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "0373b9ce-f5fe-449b-b333-e3d9df9f984d",
+         "relative_url": "/makelaar/3147-de-haan-schippers-makelaars-baerz-en-co/",
+         "is_primary": true,
+         "logo_id": 186784277,
+         "logo_url": "https://cloud.funda.nl/valentina_media/186/784/277.jpg",
+         "name": "De Haan Schippers Makelaars | Baerz & Co",
+         "association": "NVM",
+         "id": 3147
+        }
+       ],
+       "promo_text": "Realiseer uw droomwoning op een unieke locatie in het groen",
+       "address": {
+        "country": "NL",
+        "province": "Gelderland",
+        "wijk": "Wijk 04 Gorssel",
+        "city": "Eefde",
+        "neighbourhood": "Verspreide huizen Eefde",
+        "identifiers": [
+         "nl",
+         "eefde/straat-eesterbrinkweg",
+         "eefde",
+         "gemeente-lochem",
+         "provincie-gelderland",
+         "eefde/verspreide-huizen-eefde",
+         "lochem/wijk-wijk-04-gorssel",
+         "7211lk",
+         "7211",
+         "regio-achterhoek"
+        ],
+        "municipality": "Lochem",
+        "is_bag_address": false,
+        "postal_code": "7211LK",
+        "street_name": "Eesterbrinkweg"
+       },
+       "plot_area_range": {
+        "gte": 16940,
+        "lte": 16940
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/368b7834-ec79-4e67-a9ad-8ad272847f23",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/b40e9523-154f-4ae8-94bb-18f7b792ad9c",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/75cb351f-1eed-40da-bccd-925c39526061",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/4532ab1d-bd24-4d8a-a655-3d5887b9be9e",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/5bc16ab7-0d93-46ce-9507-1168573669dd",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/357b628e-7151-4af8-943b-b3c3fc92cec3",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/a6926587-72c8-428e-8887-1aa829111a2e",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/b45cc567-be7d-4053-b380-5bd5af081a1b",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/345cb350-8fc2-4944-9852-3c843b3d5c5d",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/04401f48-825e-412d-bef4-7f6ac6e567e9",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/9f8a080b-adb3-414d-a4cb-115649ac0923",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/9a70fcf8-17a8-415a-ba7f-c8d5d4baf00a",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/5cc7452d-a0df-4067-84a8-e71667468ab8",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/83609fe3-cbe3-49f2-901f-2c91c734326b",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/87180200-9264-4cfc-b5e6-11811aad0096",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/8faac57e-342e-4e89-8412-050da03e1766",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/ed62a8f9-effd-46bb-9a3a-105885e0fa6a",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/f0d14c64-7707-4103-9f40-4ffd58ccf833",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/e063e7dd-0eca-4bf7-947e-b1a07f2dff92",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/1126fde7-e060-4e9f-b75b-d0b5da0e4aea",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/d1976286-34ec-481f-be7d-ab6bb0d07d1c",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/9c0ec7db-630b-4fa1-86f1-498973e7ddcd",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/22098c88-4c96-4476-a459-06ce6f793566",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/92e55586-7e6c-4302-b100-1314913acdad",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/7a046e7a-b0ee-4e61-b64a-8c3301f9bac6",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/68053975-c27c-4e7d-b585-8dd20989e9a3",
+        "tiara-media/9773b238-35b5-4e6c-9004-9f24d05e363d/9a90488d-2c73-4a9c-8cdc-6f10dbf2ea0d"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         925000
+        ],
+        "selling_price_range": {
+         "gte": 925000,
+         "lte": 925000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        16940
+       ],
+       "id": 8097736,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-08-01T01:00:03.5934855+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/eefde/bouwgrond-eesterbrinkweg/44442199/",
+       "status": "none"
+      },
+      "sort": [
+       50000,
+       8097736
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8035074",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "8c2401c4-508a-433b-bef6-ac5ff60d3dc7",
+         "relative_url": "/makelaar/62970-t-en-a-van-es-wij-staan-altijd-voor-u-klaar/",
+         "is_primary": true,
+         "logo_id": 179105402,
+         "logo_url": "https://cloud.funda.nl/valentina_media/179/105/402.jpg",
+         "name": "T&A Van Es, wij staan altijd voor u klaar!",
+         "association": "VN",
+         "id": 62970
+        }
+       ],
+       "promo_text": "Unieke herontwikkelingskans op Glashorst 50 en 52 met 1.521 m² grond!",
+       "address": {
+        "country": "NL",
+        "province": "Gelderland",
+        "wijk": "Wijk 00",
+        "city": "Scherpenzeel (GE)",
+        "neighbourhood": "Scherpenzeel",
+        "identifiers": [
+         "nl",
+         "scherpenzeel-ge/straat-glashorst",
+         "scherpenzeel-ge",
+         "gemeente-scherpenzeel",
+         "provincie-gelderland",
+         "scherpenzeel-ge/scherpenzeel",
+         "scherpenzeel/wijk-wijk-00",
+         "3925bt",
+         "3925",
+         "regio-veluwe"
+        ],
+        "house_number_suffix": "52",
+        "municipality": "Scherpenzeel",
+        "is_bag_address": true,
+        "house_number": "50",
+        "postal_code": "3925BT",
+        "street_name": "Glashorst"
+       },
+       "plot_area_range": {
+        "gte": 1521,
+        "lte": 1521
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/97d0475b-f003-496c-9130-685dfceebd79",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/755c7b81-4ae9-4e02-9b05-5761f32deadc",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/9ae1e120-48a2-4cf1-b72b-99812b0a447c",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/7183e7df-f3bf-4619-b75e-54d7a3dd8078",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/6d114a8b-0969-43b6-92e4-b60c0d395d80",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/cc19a7df-2bb7-4e9b-ba0d-f96b65aca752",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/d5eac3c8-210a-4585-9c25-812ed0b0bf61",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/58e2f9e5-10a7-4e3e-a2e3-1f578c546e87",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/8a5c3cd5-e1d9-44ee-9ae4-0864b1dc81b3",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/d73680ad-9ed5-420e-b147-f070cc68a6dc",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/6fe70e97-80ee-4524-931e-d1e86fb7d3c4",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/a1ebf470-32da-46bf-8b68-ede878e06da0",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/f27684e6-3826-4146-9011-62f0bc8850d5",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/6444d477-b001-4c0f-8b04-d73135c99447",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/4722931b-8033-4b68-ba8d-e8af4a294045",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/58cfe17c-3197-4fe7-a737-5f866642a658",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/da417cb2-feb7-4176-817f-f33e53a8e155",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/8c544c22-0eec-4405-855a-8f3278c335d8",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/61790b23-df83-49bf-b1cd-b79fed389033",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/25181966-b88c-4628-8e66-5aee296a336e",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/f399c4af-54f4-45f5-ae93-22fd99f6bcd1",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/1211c2d4-a3a5-4739-9a7f-0fbe74481dcd",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/5edcbcf5-0a35-4a44-9adb-867d4e96d9e3",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/ac83085e-ed0c-450e-adcb-2721ce0097b7",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/851eee93-e152-4d5d-84d7-4e4157fbfd09",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/2803de92-6596-407f-9423-9f174e5e3d08",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/0c2436f4-e92e-4eda-912b-0c51bfb18c8b",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/4292b0d4-4160-4bbe-95a2-d3fa378a0968",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/5e718abc-c0ed-4d7b-862f-daa2fdd88c9a",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/e5a480eb-26ab-4400-8403-e7a488839a65",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/c1911f6c-347a-47fa-832d-1087a9d59271",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/113b57b9-a0b3-461c-8b01-82f85cb700cd",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/f2e7747e-38e1-4bac-baff-838a9652f6e6",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/49782411-fdb7-4569-b143-fdcd0b023930",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/e9dc5ad9-74a9-4e72-a4ed-79d316cb352b",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/fd2cc8c0-d657-4766-befa-b73f476da742",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/cab96c79-93eb-4248-a283-330035390ec8",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/7cde804b-d49e-4b0e-afc2-87bba59e5886",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/4e476292-8bc6-4e72-9826-3d13ac04b35f",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/ed9236ca-b648-4607-a592-a29a3fce5978",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/0cddbfdd-05b6-4238-bd84-21edae9499f3",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/720c746d-92df-4270-bd2e-96fa9645bf36",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/338514e0-8ca7-418a-b4b0-06667ca81ab9",
+        "tiara-media/9e918978-477b-422f-b102-f5e7a44495a9/d435ef08-c3f2-4a31-957a-749c5acee260"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "8c2401c4-508a-433b-bef6-ac5ff60d3dc7",
+         "office_name": "T&A Van Es, wij staan altijd voor u klaar!",
+         "full_name": "Gerben van Es ",
+         "office_relative_url": "/makelaar/62970-t-en-a-van-es-wij-staan-altijd-voor-u-klaar/",
+         "image_url": "https://cloud.funda.nl/valentina_media/191/603/100.jpg",
+         "tiara_office_id": 62970,
+         "office_association": "VBO",
+         "employee_id": "ce5169ae-189b-40a3-98ed-e63d993aed7b",
+         "office_logo_id": 179105402
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price_range": {},
+        "selling_price_type": "on_request",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        1521
+       ],
+       "id": 8035074,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "03594b4b-b04b-4e30-8500-53650daed499",
+         "open_house_date_range": {
+          "gte": "2026-06-18T15:00:00+02:00",
+          "lte": "2026-06-18T17:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-06-18T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "e1c0bb15-907b-42a2-a1ec-a041107c8394",
+         "open_house_date_range": {
+          "gte": "2026-06-19T15:00:00+02:00",
+          "lte": "2026-06-19T17:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-06-19T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2026-06-08T15:28:04.2784419+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/scherpenzeel-ge/bouwgrond-glashorst-50-52/80844073/",
+       "status": "none"
+      },
+      "sort": [
+       50000,
+       8035074
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7899573",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "fee13f77-9438-44df-9f23-a40903dbf999",
+         "relative_url": "/makelaar/7092-arnoud-de-jong-makelaardij-bv/",
+         "is_primary": true,
+         "logo_id": 140974063,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/974/063.jpg",
+         "name": "Arnoud de Jong Makelaardij B.V.",
+         "association": "NVM",
+         "id": 7092
+        },
+        {
+         "office_id": "9c6f77a1-deb1-4fe8-bb69-7b07bc360911",
+         "relative_url": "/makelaar/7022-dupree-makelaars-reeuwijk/",
+         "is_primary": false,
+         "logo_id": 161440320,
+         "logo_url": "https://cloud.funda.nl/valentina_media/161/440/320.jpg",
+         "name": "Dupree Makelaars Reeuwijk ",
+         "association": "NVM",
+         "id": 7022
+        }
+       ],
+       "promo_text": "Deze kavel betreft één van de mooiste plekjes van Reeuwijk!",
+       "address": {
+        "country": "NL",
+        "province": "Zuid-Holland",
+        "wijk": "Reeuwijk-Brug",
+        "city": "Reeuwijk",
+        "neighbourhood": "Gravekoop",
+        "identifiers": [
+         "nl",
+         "reeuwijk/straat-hortemansdijk",
+         "reeuwijk",
+         "gemeente-bodegraven-reeuwijk",
+         "provincie-zuid-holland",
+         "reeuwijk/gravekoop",
+         "bodegraven-reeuwijk/wijk-reeuwijk-brug",
+         "2811hc",
+         "2811",
+         "regio-oost-zuid-holland"
+        ],
+        "municipality": "Bodegraven-Reeuwijk",
+        "is_bag_address": true,
+        "house_number": "6",
+        "postal_code": "2811HC",
+        "street_name": "Hortemansdijk"
+       },
+       "plot_area_range": {
+        "gte": 459,
+        "lte": 459
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "valentina_media/224/834/681.jpg",
+        "valentina_media/224/834/683.jpg",
+        "valentina_media/224/834/682.jpg",
+        "valentina_media/224/834/717.jpg",
+        "valentina_media/224/834/684.jpg",
+        "valentina_media/224/834/685.jpg",
+        "valentina_media/224/834/719.jpg",
+        "valentina_media/224/834/686.jpg",
+        "valentina_media/224/834/687.jpg",
+        "valentina_media/224/834/688.jpg",
+        "valentina_media/224/834/689.jpg",
+        "valentina_media/224/834/690.jpg",
+        "valentina_media/224/834/691.jpg",
+        "valentina_media/224/834/692.jpg",
+        "valentina_media/224/834/736.jpg",
+        "valentina_media/224/834/737.jpg",
+        "valentina_media/224/834/693.jpg",
+        "valentina_media/224/834/741.jpg",
+        "valentina_media/224/834/694.jpg",
+        "valentina_media/224/834/695.jpg",
+        "valentina_media/224/834/742.jpg",
+        "valentina_media/224/834/696.jpg",
+        "valentina_media/224/834/697.jpg"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         945000
+        ],
+        "selling_price_range": {
+         "gte": 945000,
+         "lte": 945000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        459
+       ],
+       "id": 7899573,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "open_house_datetime_slot": [
+        {
+         "open_house_id": "9d10eebe-0d8a-4a1b-b3f7-5279a3e15e4d",
+         "open_house_date_range": {
+          "gte": "2026-10-03T11:00:00+02:00",
+          "lte": "2026-10-03T15:00:00+02:00"
+         },
+         "is_nvm_open_house_day_participant": true,
+         "open_house_date": "2026-10-03T00:00:00Z",
+         "is_nvm_open_house_day": "true"
+        },
+        {
+         "open_house_id": "d3c5aab6-c635-4e15-8744-71f65e83bdf2",
+         "open_house_date_range": {
+          "gte": "2026-03-28T11:00:00+01:00",
+          "lte": "2026-03-28T15:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-03-28T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        },
+        {
+         "open_house_id": "f8a78ca4-4e8c-4bbe-b961-250805a578e7",
+         "open_house_date_range": {
+          "gte": "2026-03-28T11:00:00+01:00",
+          "lte": "2026-03-28T15:00:00+01:00"
+         },
+         "is_nvm_open_house_day_participant": false,
+         "open_house_date": "2026-03-28T00:00:00Z",
+         "is_nvm_open_house_day": "false"
+        }
+       ],
+       "publish_date": "2026-02-23T10:39:04.7400000+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/reeuwijk/bouwgrond-hortemansdijk-6/43244936/",
+       "status": "none"
+      },
+      "sort": [
+       50000,
+       7899573
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7826355",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "f4cbfa48-340c-44af-9c38-f05f18cfa4de",
+         "relative_url": "/makelaar/62602-de-makelaars-van-altena/",
+         "is_primary": true,
+         "logo_id": 205809956,
+         "logo_url": "https://cloud.funda.nl/valentina_media/205/809/956.jpg",
+         "name": "De Makelaars van Altena",
+         "association": "VN",
+         "id": 62602
+        }
+       ],
+       "promo_text": "Perceel bouwgrond voor een vrijstaande woning met een bestaande hal",
+       "address": {
+        "country": "NL",
+        "province": "Noord-Brabant",
+        "wijk": "Waalwijk",
+        "city": "Waalwijk",
+        "neighbourhood": "Industrieterrein Zanddonk",
+        "identifiers": [
+         "nl",
+         "waalwijk/straat-wilgenweg",
+         "waalwijk",
+         "gemeente-waalwijk",
+         "provincie-noord-brabant",
+         "waalwijk/industrieterrein-zanddonk",
+         "waalwijk/wijk-waalwijk",
+         "5144mc",
+         "5144",
+         "regio-midden-noord-brabant"
+        ],
+        "house_number_suffix": "B",
+        "municipality": "Waalwijk",
+        "is_bag_address": true,
+        "house_number": "2",
+        "postal_code": "5144MC",
+        "street_name": "Wilgenweg"
+       },
+       "plot_area_range": {
+        "gte": 750,
+        "lte": 750
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/27bcd8e8-b98b-4a89-8d51-3c168dd1bcc3/f4773471-84de-4ccb-830f-711da6932ef1",
+        "valentina_media/222/048/116.jpg",
+        "tiara-media/27bcd8e8-b98b-4a89-8d51-3c168dd1bcc3/53b834d8-57fa-4e4b-ac63-27ebb216dc6f",
+        "tiara-media/27bcd8e8-b98b-4a89-8d51-3c168dd1bcc3/4aa661bf-f30c-47aa-a671-84f8142a2aa8",
+        "tiara-media/27bcd8e8-b98b-4a89-8d51-3c168dd1bcc3/12c09dc3-4de2-43c8-bb17-c7c3f003fc05",
+        "tiara-media/27bcd8e8-b98b-4a89-8d51-3c168dd1bcc3/7e3f972f-2d24-4b3e-8799-ddb19c4ca464",
+        "valentina_media/222/048/141.jpg",
+        "valentina_media/222/048/144.jpg",
+        "valentina_media/222/048/147.jpg",
+        "valentina_media/222/048/150.jpg",
+        "valentina_media/222/048/151.jpg",
+        "valentina_media/222/048/152.jpg",
+        "valentina_media/222/048/154.jpg",
+        "valentina_media/222/048/155.jpg",
+        "valentina_media/222/048/157.jpg",
+        "valentina_media/222/048/159.jpg",
+        "valentina_media/222/048/161.jpg",
+        "valentina_media/222/048/163.jpg",
+        "valentina_media/222/048/165.jpg",
+        "valentina_media/222/048/167.jpg",
+        "valentina_media/222/048/172.jpg",
+        "valentina_media/222/048/173.jpg",
+        "valentina_media/222/048/117.jpg",
+        "valentina_media/222/048/122.jpg"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         547500
+        ],
+        "selling_price_range": {
+         "gte": 547500,
+         "lte": 547500
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        750
+       ],
+       "id": 7826355,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2025-12-08T13:52:57.7870000+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/waalwijk/bouwgrond-wilgenweg-2-b/89635354/",
+       "status": "none"
+      },
+      "sort": [
+       50000,
+       7826355
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8141742",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "164f7362-13da-4854-8604-6eced509b8ce",
+         "relative_url": "/makelaar/24585-bert-van-vulpen-makelaars-+-hypotheken-amstelveen/",
+         "is_primary": true,
+         "logo_id": 222754577,
+         "logo_url": "https://cloud.funda.nl/valentina_media/222/754/577.jpg",
+         "name": "Bert van Vulpen makelaars + hypotheken Amstelveen",
+         "association": "NVM",
+         "id": 24585
+        }
+       ],
+       "promo_text": "Unieke bouwkavel aan de Ringvaart! Inclusief bouwvergunning.",
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Aalsmeerderbrug/ Oude Meer/ Rozenburg / Schiphol Rijk",
+        "city": "Aalsmeerderbrug",
+        "neighbourhood": "Aalsmeerderbrug",
+        "identifiers": [
+         "nl",
+         "aalsmeerderbrug/straat-aalsmeerderdijk",
+         "aalsmeerderbrug",
+         "gemeente-haarlemmermeer",
+         "provincie-noord-holland",
+         "aalsmeerderbrug/aalsmeerderbrug",
+         "haarlemmermeer/wijk-aalsmeerderbrug-oude-meer-rozenburg-schiphol-rijk",
+         "1436bc",
+         "1436",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Haarlemmermeer",
+        "is_bag_address": true,
+        "house_number": "250",
+        "postal_code": "1436BC",
+        "street_name": "Aalsmeerderdijk"
+       },
+       "plot_area_range": {
+        "gte": 569,
+        "lte": 569
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/350fd507-adaf-4fca-b43a-ca4344924848",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/f8df6771-42b6-4f12-83c3-2f52267cde3d",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/fd77053c-6a6d-4dfd-9eeb-2f82b6d8d65b",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/999c1a70-8391-4300-8ed1-6604544ea8af",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/f08f699b-3eec-4d4d-93a3-b94b50fd88a4",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/2e787c23-62ca-4ebe-b12a-76606149ffb6",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/beeaef02-eb91-4192-b94f-ea3e75f9ca90",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/a61f8d38-24de-4763-908d-fcd3034a905d",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/1eb56580-fe7c-4276-bfac-eea555163d2f",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/150d4fd9-e29d-4f33-8d45-fbe7f9f156b9",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/00f00ecb-7504-4b8e-863a-651424bedc9c",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/6c13954e-1209-4200-b066-0be806baaba2",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/49fc9f8d-320b-4765-b159-a3f74ffc1d79",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/7504888a-069b-4509-bf64-3bad188c3101",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/ec836ce4-a9d5-4e12-bbf4-6045433a1693",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/8b3632e7-665e-4945-bd5e-9bd584a66e90",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/d6ebc055-9170-4af8-8a28-e76085313931",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/9c161253-e9d8-402a-af38-4b087e760fbc",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/5dbfc941-ccc3-4c40-a5a2-868594c1fe35",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/041d3c7a-c3ff-4921-8988-f00c49526cce",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/dd6e854f-002d-45d2-8611-a8eb455709e3",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/378e8044-8e09-4947-bf8e-ecf3dfd3ab08",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/6b4b9acf-3523-4c7f-991d-6b43f61668f0",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/f8554fdc-fbf9-4125-8877-05df39ab96f2",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/6a626ed8-6b0c-4324-8465-eb7d652d02f8",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/f9e510dd-868d-40f8-93a2-094242f397fd",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/96e66c6e-5823-419f-9ccf-e51f1ac810f0",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/52b55720-a512-4394-acb2-64eb050f2a2f",
+        "tiara-media/bab03e3f-db29-4775-b43f-f9323573418d/1f76c130-b534-470f-93df-28700621cd89"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "164f7362-13da-4854-8604-6eced509b8ce",
+         "office_name": "Bert van Vulpen makelaars + hypotheken Amstelveen",
+         "full_name": "Moreno Hermans",
+         "office_relative_url": "/makelaar/24585-bert-van-vulpen-makelaars-+-hypotheken-amstelveen/",
+         "image_url": "https://cloud.funda.nl/valentina_media/187/787/468.jpg",
+         "tiara_office_id": 24585,
+         "office_association": "NVM",
+         "employee_id": "25530c7c-9e82-4d54-b942-124758eb5866",
+         "office_logo_id": 222754577
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         365000
+        ],
+        "selling_price_range": {
+         "gte": 365000,
+         "lte": 365000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        569
+       ],
+       "id": 8141742,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-09-08T22:00:01.8380282+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/aalsmeerderbrug/bouwgrond-aalsmeerderdijk-250/44596105/",
+       "status": "under_bid"
+      },
+      "sort": [
+       47500,
+       8141742
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7994963",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "3c0a2482-e9c3-4fc5-9c9e-60c89a67227e",
+         "relative_url": "/makelaar/11167-van-casteren-makelaardij-en-taxatiebureau/",
+         "is_primary": true,
+         "logo_id": 177319057,
+         "logo_url": "https://cloud.funda.nl/valentina_media/177/319/057.jpg",
+         "name": "Van Casteren Makelaardij en Taxatiebureau",
+         "association": "NVM",
+         "id": 11167
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Brabant",
+        "wijk": "Langenboom",
+        "city": "Langenboom",
+        "neighbourhood": "Langenboom",
+        "identifiers": [
+         "nl",
+         "langenboom/straat-dorpsstraat-89",
+         "langenboom",
+         "gemeente-land-van-cuijk",
+         "provincie-noord-brabant",
+         "langenboom/langenboom",
+         "land-van-cuijk/wijk-langenboom",
+         "5453jt",
+         "5453",
+         "regio-noordoost-noord-brabant"
+        ],
+        "municipality": "Land van Cuijk",
+        "is_bag_address": false,
+        "postal_code": "5453JT",
+        "street_name": "Dorpsstraat 89"
+       },
+       "plot_area_range": {
+        "gte": 1275,
+        "lte": 1275
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/42a24ab7-1825-48be-aef5-9ef614afe62b",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/fd2058f8-a75e-4dbf-8c34-49a39f42a378",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/eea92335-4e42-4f28-a37f-dc59382d145c",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/2b45975d-5058-4376-866d-34b556d40382",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/46787046-e349-456c-b835-0bad1c99604d",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/21e73c71-d65f-448a-90cd-778d66c7e967",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/9b145997-971b-4f9b-8092-06ebb52bcf2a",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/86fa8c1a-f643-4010-863c-2489b22a9cb7",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/c9dc84bb-9526-463f-8244-f21df8fa09cb",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/21e76e3a-5ca7-41b8-ad49-edaf2589fd7e",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/93e67aa4-b5bd-40b5-a6d2-6b0ddc0bece3",
+        "tiara-media/4dbd8a98-f190-41b8-9d97-6ee298c87c7a/f4c6b8c0-731a-488f-9315-86d017af008b"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         395000
+        ],
+        "selling_price_range": {
+         "gte": 395000,
+         "lte": 395000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        1275
+       ],
+       "id": 7994963,
+       "available_media_types": [
+        "floor_plan",
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-05-08T16:58:58.4058451+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "toppositie",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/langenboom/bouwgrond-dorpsstraat-89/43349326/",
+       "status": "none"
+      },
+      "sort": [
+       42500,
+       7994963
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8231060",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "1bcf43e7-2508-4671-9d74-a69bab01e38e",
+         "relative_url": "/makelaar/13150-makelaardij-sjuul-van-de-klok/",
+         "is_primary": true,
+         "logo_id": 234844627,
+         "logo_url": "https://cloud.funda.nl/valentina_media/234/844/627.jpg",
+         "name": "Makelaardij Sjuul van de Klok",
+         "association": "NVM",
+         "id": 13150
+        }
+       ],
+       "promo_text": "Laat je droom uitkomen en ga je eigen woning bouwen op dit kavel!",
+       "address": {
+        "country": "NL",
+        "province": "Gelderland",
+        "wijk": "Horssen",
+        "city": "Horssen",
+        "neighbourhood": "Horssen",
+        "identifiers": [
+         "nl",
+         "horssen/straat-rijdt",
+         "horssen",
+         "gemeente-druten",
+         "provincie-gelderland",
+         "horssen/horssen",
+         "druten/wijk-horssen",
+         "6631an",
+         "6631",
+         "regio-arnhem-nijmegen"
+        ],
+        "municipality": "Druten",
+        "is_bag_address": false,
+        "postal_code": "6631AN",
+        "street_name": "Rijdt"
+       },
+       "plot_area_range": {
+        "gte": 359,
+        "lte": 359
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/f2a94416-48fb-4291-b43d-614fb02eb0b7",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/43c1d32c-fb4a-4813-9a0e-a63d5e318586",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/a46c8782-36dd-4dcb-9e67-758768f79d02",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/1abb450a-58d0-4dac-aafa-f74537dc0f7c",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/6e686313-d8c3-4101-897e-d1cdc89d27df",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/00fa6e12-f73c-4d6b-9e23-98d57a509a7b",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/4ec0338b-05fe-436a-a1f4-57f2f794a157",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/f0ec022b-cf91-4ce1-9de1-bdeb362a5b7b",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/2bc742f3-7535-404f-9b1f-dc8460e06c0c",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/017f16c4-5743-44ce-9e18-0c00ae171f12",
+        "tiara-media/c7dcc725-8835-4f5f-b20b-a34d90570a28/a90a6805-3d9d-4508-9c46-196855dd43b8"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "1bcf43e7-2508-4671-9d74-a69bab01e38e",
+         "office_name": "Makelaardij Sjuul van de Klok",
+         "full_name": "Sjuul van de Klok",
+         "office_relative_url": "/makelaar/13150-makelaardij-sjuul-van-de-klok/",
+         "image_url": "https://cloud.funda.nl/valentina_media/198/719/895.jpg",
+         "tiara_office_id": 13150,
+         "office_association": "NVM",
+         "employee_id": "5cb5a359-8098-422b-8d4b-8cfc6bbd61d9",
+         "office_logo_id": 234844627
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         149000
+        ],
+        "selling_price_range": {
+         "gte": 149000,
+         "lte": 149000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        359
+       ],
+       "id": 8231060,
+       "available_media_types": [
+        "floor_plan",
+        "video"
+       ],
+       "publish_date": "2026-11-16T12:52:09.4825419+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/horssen/bouwgrond-rijdt/44686423/",
+       "status": "none"
+      },
+      "sort": [
+       40000,
+       8231060
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8225732",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "e74db4a8-10e1-41e6-961b-be6944570889",
+         "relative_url": "/makelaar/16231-prisma-era-makelaars-delden/",
+         "is_primary": true,
+         "logo_id": 141723258,
+         "logo_url": "https://cloud.funda.nl/valentina_media/141/723/258.jpg",
+         "name": "Prisma Era Makelaars Delden",
+         "association": "NVM",
+         "id": 16231
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Overijssel",
+        "wijk": "Wijk 05 Hengevelde",
+        "city": "Haaksbergen",
+        "neighbourhood": "Verspreide huizen Bretelerveld",
+        "identifiers": [
+         "nl",
+         "haaksbergen/straat-kortenroelefsweg",
+         "haaksbergen",
+         "gemeente-haaksbergen",
+         "provincie-overijssel",
+         "haaksbergen/verspreide-huizen-bretelerveld",
+         "haaksbergen/wijk-wijk-05-hengevelde",
+         "7482pp",
+         "7482",
+         "regio-twente"
+        ],
+        "municipality": "Haaksbergen",
+        "is_bag_address": true,
+        "house_number": "2",
+        "postal_code": "7482PP",
+        "street_name": "Kortenroelefsweg"
+       },
+       "plot_area_range": {
+        "gte": 2500,
+        "lte": 2500
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/ad9ddd2b-fe40-4c65-8b65-4d12bfad6d0d",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/d4d4e9ae-17de-4db5-abb4-744b13fd749e",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/0eab413b-d9fe-4d17-a71e-29535e512783",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/7520213a-cced-454d-81cd-923af55ec3e8",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/17b1dbbd-f5f4-4eda-a5e0-8e4915fd4836",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/0896a441-7418-4f74-a155-f91b57c77124",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/b3d58677-f68f-499c-bd7e-89f99a2a54d7",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/43c628fb-adfb-4b27-95ea-995c37ed39a7",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/660d9127-b1b0-4a6e-bbce-aa1ff756c935",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/e688eaf7-6732-4004-ae6a-c11edf508f5b",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/a457b7d1-6f16-43b0-90ba-245118b0a2ab",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/92a6cacb-5ed0-4cd2-bed1-399f67793016",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/762f9fa6-5839-4649-9983-ec0734fbd144",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/241991de-ebca-493f-bbb9-f8970c40f2c4",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/0ccc794d-4a0a-4d5d-917a-b0c835f1fd98",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/f1acb329-b45e-48a9-af70-a5e9c3decb19",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/cb9cb413-7d51-43e8-962c-01a26c321143",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/affea7b4-da31-4feb-81bb-19c1a6c43a59",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/9a2942ea-0650-458c-88e9-01a2c1857508",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/59797425-f9ee-48da-9414-478362c75d4e",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/cffc5950-a07c-42e7-89d6-a6dfd40e4cbb",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/51dc3515-62d9-4de8-bfc1-8f2b49bd3281",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/9f84adb6-59d6-4d7f-8c89-fcd207b8ae42",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/991b967c-c683-4cf0-9d63-f2e1c7a5a6da",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/71417bce-3b2c-4452-bbc7-35b655c0b637",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/b1d93594-1e51-448e-9cad-4bf1d2deebc0",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/bff55acc-2711-41bc-8c39-5e37d8ed25f3",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/0b07e675-45ff-4ed3-9a21-2136e0119a7c",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/b7c9b22f-debc-4cdb-84f0-ca20654e0812",
+        "tiara-media/ee85452d-6002-4b15-967e-9233fe034716/9f01cb65-4410-41a4-91a1-af02bfcf1a76"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "e74db4a8-10e1-41e6-961b-be6944570889",
+         "office_name": "Prisma Era Makelaars Delden",
+         "full_name": "Nancy Assink-Ottenschot",
+         "office_relative_url": "/makelaar/16231-prisma-era-makelaars-delden/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/058c14ca-7d36-4157-b26a-139cf5c5f732",
+         "tiara_office_id": 16231,
+         "office_association": "NVM",
+         "employee_id": "b884edbe-bd90-45ce-ae8d-43c792df6df8",
+         "office_logo_id": 141723258
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         375000
+        ],
+        "selling_price_range": {
+         "gte": 375000,
+         "lte": 375000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        2500
+       ],
+       "id": 8225732,
+       "available_media_types": [
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-11T13:55:46.8000297+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/haaksbergen/bouwgrond-kortenroelefsweg-2/44670195/",
+       "status": "none"
+      },
+      "sort": [
+       40000,
+       8225732
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8220433",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "b10bcf47-2038-46b4-857d-5d3fbc0c52ee",
+         "relative_url": "/makelaar/7021-de-pater-makelaardij-waddinxveen-nvm/",
+         "is_primary": true,
+         "logo_id": 166890975,
+         "logo_url": "https://cloud.funda.nl/valentina_media/166/890/975.jpg",
+         "name": "De Pater Makelaardij Waddinxveen NVM",
+         "association": "NVM",
+         "id": 7021
+        }
+       ],
+       "promo_text": "Royaal perceel met mogelijkheden voor nieuwbouw",
+       "address": {
+        "country": "NL",
+        "province": "Zuid-Holland",
+        "wijk": "Wijk 01",
+        "city": "Waddinxveen",
+        "neighbourhood": "Groenswaard 3",
+        "identifiers": [
+         "nl",
+         "waddinxveen/straat-noordeinde",
+         "waddinxveen",
+         "gemeente-waddinxveen",
+         "provincie-zuid-holland",
+         "waddinxveen/groenswaard-3",
+         "waddinxveen/wijk-wijk-01",
+         "2742ab",
+         "2742",
+         "regio-oost-zuid-holland"
+        ],
+        "municipality": "Waddinxveen",
+        "is_bag_address": true,
+        "house_number": "83",
+        "postal_code": "2742AB",
+        "street_name": "Noordeinde"
+       },
+       "plot_area_range": {
+        "gte": 1065,
+        "lte": 1065
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/496428cf-a758-4893-bed9-b5c6c6fc6cf4",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/27d591a8-0bdd-4431-a59b-30e66842bd07",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/97af6b61-51b3-4507-80ba-2a52abd385ea",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/b1871bcc-59d1-4eda-a90e-7c53304d379f",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/a633116e-2284-4605-8df5-ed61a8390102",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/b5d5b652-203c-4c72-83ba-f843b77c9949",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/12558db1-4847-4825-bea1-161818d4dd31",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/81148d63-e5c3-4c40-b1b1-af1754597407",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/70ef9358-9f0a-4b5a-94e3-6dc14bb91ac1",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/ff5a36d7-942d-4346-9e46-3136033d6e06",
+        "tiara-media/c0280931-e5bd-41d8-bdbb-db97b509d83f/8ba94ead-936b-4ee9-b0fb-c706ed4d561a"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "b10bcf47-2038-46b4-857d-5d3fbc0c52ee",
+         "office_name": "De Pater Makelaardij Waddinxveen NVM",
+         "full_name": "Marcel van der Velden",
+         "office_relative_url": "/makelaar/7021-de-pater-makelaardij-waddinxveen-nvm/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/759ac895-6a5b-4083-9e25-5a44cbb52b2e",
+         "tiara_office_id": 7021,
+         "office_association": "NVM",
+         "employee_id": "4554a4e8-3155-4897-8d60-0c246f08ef35",
+         "office_logo_id": 166890975
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         575000
+        ],
+        "selling_price_range": {
+         "gte": 575000,
+         "lte": 575000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        1065
+       ],
+       "id": 8220433,
+       "available_media_types": [
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-11-06T14:15:28.9807046+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "contact_block_agent_branding",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/waddinxveen/bouwgrond-noordeinde-83/44675896/",
+       "status": "none"
+      },
+      "sort": [
+       40000,
+       8220433
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8193297",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "cf77dad6-ab8d-4262-b7a7-c31364f23b4b",
+         "relative_url": "/makelaar/3203-drieklomp-makelaars-en-rentmeesters-gorssel/",
+         "is_primary": true,
+         "logo_id": 234703454,
+         "logo_url": "https://cloud.funda.nl/valentina_media/234/703/454.jpg",
+         "name": "Drieklomp Makelaars en Rentmeesters Gorssel",
+         "association": "NVM",
+         "id": 3203
+        },
+        {
+         "office_id": "7f89aa90-c247-4d20-836b-f58c337efb75",
+         "relative_url": "/makelaar/81107-dwe-nieuwbouw-makelaars/",
+         "is_primary": false,
+         "logo_id": 236532309,
+         "logo_url": "https://cloud.funda.nl/valentina_media/236/532/309.jpg",
+         "name": "DWE Nieuwbouw Makelaars",
+         "association": "MZV",
+         "id": 81107
+        }
+       ],
+       "promo_text": "Exclusieve bouwkavel aan de rand van Boekelo",
+       "address": {
+        "country": "NL",
+        "province": "Overijssel",
+        "wijk": "Wijk 09 Landelijk gebied en kernen",
+        "city": "Enschede",
+        "neighbourhood": "Dorp Boekelo",
+        "identifiers": [
+         "nl",
+         "enschede/straat-bastinglaan",
+         "enschede",
+         "gemeente-enschede",
+         "provincie-overijssel",
+         "enschede/dorp-boekelo",
+         "enschede/wijk-wijk-09-landelijk-gebied-en-kernen",
+         "7548an",
+         "7548",
+         "regio-twente"
+        ],
+        "municipality": "Enschede",
+        "is_bag_address": true,
+        "house_number": "20",
+        "postal_code": "7548AN",
+        "street_name": "Bastinglaan"
+       },
+       "plot_area_range": {
+        "gte": 20442,
+        "lte": 20442
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "land",
+       "photo_image_id": [
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/3fefe305-b042-4218-ad1b-b621d27ab493",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/1464e0f6-7174-4e54-9e2e-8c4adcdeea39",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/1a1915e8-c1be-41b2-a2e0-dd26f5912a87",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/a9fc9845-5c3e-40e5-8f18-ad0884db7c7d",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/17b1feef-9e30-4b0a-973d-2a05e47a4f11",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/bac9002e-0f0a-49fd-a37f-1d14aa367d4c",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/de7ea7d5-9bbb-4032-86e8-64893ca6cb68",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/acc2ccb0-211f-4f73-87ac-d691c627c698",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/2488fb19-d9dd-41b1-bba9-b2a2143afe6b",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/a9bfe257-f7b6-4b98-a415-3a98ba626e5f",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/56c50942-315d-40bf-a50b-a8c0e526d385",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/2d40a24a-9a7c-421e-b36f-632a3b3b9a56",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/bc7403f3-6a13-4125-8ebd-f70e8d7c53a3",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/a0c31bfb-b6e5-4cbe-8c1f-f5c1515719b2",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/2620ab28-c2ed-4856-87bd-0feec68702eb",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/cdf0cdcc-65bc-4c80-890b-3975075f5e65",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/77c3a633-b010-4b60-8e77-a1504c75cb3a",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/72d25553-09c6-42a4-9ef7-10c0ab055d58",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/c94cc8ac-99ab-4f0a-bf8e-815c6e0cdd60",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/7bc4d0f4-c07f-46fd-9ad7-1aa6aee5f552",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/40dfb4f8-07cf-4620-8c9d-a543bc091de4",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/073fc939-2d40-484f-9ac7-450eb2a397db",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/74287fa1-dc0a-4613-93a6-a191deff7ca3",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/565f8e0c-e75d-4628-a4b5-f57f08d9a580",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/038da681-ea6c-4977-bb8c-d7336e085036",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/af3ee8de-3140-4a45-a007-133d9540717d",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/6f6945dd-044a-46c9-b0f9-00b127bc7f5a",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/420302f7-198e-4366-ada1-e3b6b85ea712",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/3a916c34-7f4c-408d-87e0-39a3d84b7320",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/7855a5b3-8d22-45ac-9250-770b120574b4",
+        "tiara-media/229f5c8d-2188-4644-a8e0-cd4bb2622fd8/ffc45685-a494-412f-8260-41f07ad40e37"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "cf77dad6-ab8d-4262-b7a7-c31364f23b4b",
+         "office_name": "Drieklomp Makelaars en Rentmeesters Gorssel",
+         "full_name": "Arno Oosterveld",
+         "office_relative_url": "/makelaar/3203-drieklomp-makelaars-en-rentmeesters-gorssel/",
+         "image_url": "https://cloud.funda.nl/funda-brokerpresentation/41709cd9-4259-46d5-abb8-8a7919584ce2",
+         "tiara_office_id": 3203,
+         "office_association": "NVM",
+         "employee_id": "fcc305cc-42ba-4b53-917d-fa4356a6b5af",
+         "office_logo_id": 234703454
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         1750000
+        ],
+        "selling_price_range": {
+         "gte": 1750000,
+         "lte": 1750000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        20442
+       ],
+       "id": 8193297,
+       "available_media_types": [
+        "photo_360",
+        "video"
+       ],
+       "publish_date": "2026-10-16T10:12:06.7951701+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/enschede/bouwgrond-bastinglaan-20/44548650/",
+       "status": "none"
+      },
+      "sort": [
+       40000,
+       8193297
+      ]
+     }
+    ]
+   },
+   "status": 200
+  }
+ ]
+}

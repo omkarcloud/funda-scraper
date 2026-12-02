@@ -1,0 +1,7 @@
+{
+  "error": true,
+  "url": "https://www.funda.nl/beoordeel-makelaar/api/reviews-bff/api/v1/reviews/?website=Wonen&transactionType=Sale&page=1&pageSize=5&officeIds=99999999",
+  "statusCode": 404,
+  "statusMessage": "Reviews API responded with 404",
+  "message": "Reviews API responded with 404"
+}

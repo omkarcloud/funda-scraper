@@ -1,0 +1,1659 @@
+{
+ "took": 4,
+ "responses": [
+  {
+   "took": 4,
+   "timed_out": false,
+   "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+   },
+   "hits": {
+    "total": {
+     "value": 132,
+     "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8243193",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "aaa95e47-14f5-4553-8cfa-943e968c6fc8",
+         "relative_url": "/makelaar/60557-linger-og-makelaars-en-taxateurs/",
+         "is_primary": true,
+         "logo_id": 194490447,
+         "logo_url": "https://cloud.funda.nl/valentina_media/194/490/447.jpg",
+         "name": "Linger OG Makelaars en Taxateurs",
+         "association": "VN",
+         "id": 60557
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "IJburg-West",
+        "city": "Amsterdam",
+        "neighbourhood": "Steigereiland-Noord",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-ijburglaan-49-p",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/steigereiland-noord",
+         "amsterdam/wijk-ijburg-west",
+         "1086zj",
+         "1086",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1086ZJ",
+        "street_name": "IJburglaan 49 P"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/c3c5adc2-7893-4977-8bc3-93970a4c0f76",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/49670f4a-7b2d-440b-8ede-f3021c405402",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/cf70c661-dff2-432c-818d-09743b19add4",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/44e4d2c5-ffe6-45aa-8f47-55ec1b2111ba",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/09e14fdf-bbd4-41a0-8e06-e8827d3661fd",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/8959a2bb-ceac-4cc7-b6ea-26c36c59a91d",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/81235b1d-77f3-443a-ab09-87d8c20e69e9",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/ff1eba78-9488-4ffd-97f8-8b162a6149df",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/fc72588f-bb7f-4b60-bc9c-45c7164e741d",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/2016efb9-001e-4dc1-8618-fd42fab53804",
+        "tiara-media/ec3435dd-01a6-4236-ba25-cb6093255aae/20e3221c-b1a0-4ce2-9ece-b675ec361398"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         30000
+        ],
+        "selling_price_range": {
+         "gte": 30000,
+         "lte": 30000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8243193,
+       "available_media_types": [],
+       "publish_date": "2026-11-25T22:38:38.4807205+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "floorplan",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-ijburglaan-49-p/80052192/",
+       "status": "none"
+      },
+      "sort": [
+       20000,
+       8243193
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8239642",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "44f11334-fc47-49a7-9212-ff347889aa28",
+         "relative_url": "/makelaar/10364-vanhuyse-partner-in-wonen/",
+         "is_primary": true,
+         "logo_id": 156474441,
+         "logo_url": "https://cloud.funda.nl/valentina_media/156/474/441.jpg",
+         "name": "VanHuyse - Partner in Wonen",
+         "association": "NVM",
+         "id": 10364
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Buitenveldert-West",
+        "city": "Amsterdam",
+        "neighbourhood": "Buitenveldert-Zuid-Midden",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-zuid-hollandstraat-112",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/buitenveldert-zuid-midden",
+         "amsterdam/wijk-buitenveldert-west",
+         "1082em",
+         "1082",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1082EM",
+        "street_name": "Zuid-Hollandstraat 112"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/ec42a539-fe53-4af7-91f6-6f9308612b59",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/410e6032-9d12-4780-ad0c-827edf4e5fe7",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/5441116e-1cc3-46ac-b565-cfe92b158cef",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/8a5f9419-8646-449f-97fc-7f7418895fd2",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/95ebdae2-40e3-498f-ab2a-5486a985a480",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/bc1e00e0-6b6a-43d2-b736-51f14e837c9d",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/0d085be0-07d3-417c-927f-2fc789ea5add",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/e915cf33-dfb1-441d-a02b-15480d2cb834",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/31fb0c6f-73cf-4e73-9423-424429453abc",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/06498a87-412d-46fc-b114-4fd863724f73",
+        "tiara-media/a750c248-6833-490e-902c-9bf11c497fa3/7c646356-3920-47ca-b35f-3ead9b0d9259"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "44f11334-fc47-49a7-9212-ff347889aa28",
+         "office_name": "VanHuyse - Partner in Wonen",
+         "full_name": "Ramon Sjoers",
+         "office_relative_url": "/makelaar/10364-vanhuyse-partner-in-wonen/",
+         "image_url": "https://cloud.funda.nl/valentina_media/210/410/334.jpg",
+         "tiara_office_id": 10364,
+         "office_association": "NVM",
+         "employee_id": "fa3a88c3-ac6a-4d45-9658-0a7f9591905d",
+         "office_logo_id": 156474441
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         50000
+        ],
+        "selling_price_range": {
+         "gte": 50000,
+         "lte": 50000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8239642,
+       "available_media_types": [],
+       "publish_date": "2026-11-24T09:21:42.8215727+01:00",
+       "product_entitlement": [
+        "all_characteristics",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_d",
+        "saved_search_push_notification"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-zuid-hollandstraat-112/44684005/",
+       "status": "none"
+      },
+      "sort": [
+       20000,
+       8239642
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7830988",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "9891c94b-c024-47b3-bb6c-0f7e9f5a40c0",
+         "relative_url": "/makelaar/63869-van-de-langenberg-makelaardij/",
+         "is_primary": true,
+         "logo_id": 188921741,
+         "logo_url": "https://cloud.funda.nl/valentina_media/188/921/741.jpg",
+         "name": "Van de Langenberg Makelaardij ",
+         "association": "VN",
+         "id": 63869
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Buitenveldert-Oost",
+        "city": "Amsterdam",
+        "neighbourhood": "Buitenveldert-Oost-Midden",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-drakenstein",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/buitenveldert-oost-midden",
+         "amsterdam/wijk-buitenveldert-oost",
+         "1083xt",
+         "1083",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "79",
+        "postal_code": "1083XT",
+        "street_name": "Drakenstein"
+       },
+       "plot_area_range": {
+        "gte": 18,
+        "lte": 18
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "valentina_media/222/243/488.jpg",
+        "valentina_media/222/243/483.jpg",
+        "valentina_media/222/243/489.jpg",
+        "valentina_media/222/243/487.jpg",
+        "valentina_media/222/243/484.jpg",
+        "valentina_media/222/243/486.jpg",
+        "valentina_media/222/243/485.jpg"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         56000
+        ],
+        "selling_price_range": {
+         "gte": 56000,
+         "lte": 56000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        18
+       ],
+       "id": 7830988,
+       "available_media_types": [],
+       "publish_date": "2025-12-12T01:15:02.0570000+01:00",
+       "product_entitlement": [
+        "publication"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-drakenstein-79/89649987/",
+       "status": "sold_under_reservation"
+      },
+      "sort": [
+       17000,
+       7830988
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8241422",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+         "relative_url": "/makelaar/24067-broersma-wonen/",
+         "is_primary": true,
+         "logo_id": 222582925,
+         "logo_url": "https://cloud.funda.nl/valentina_media/222/582/925.jpg",
+         "name": "Broersma Wonen",
+         "association": "NVM",
+         "id": 24067
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Chassébuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "De Wester Quartier",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-van-speijkstraat-pp",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/de-wester-quartier",
+         "amsterdam/wijk-chassebuurt",
+         "1057kh",
+         "1057",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1057KH",
+        "street_name": "Van Speijkstraat PP"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/b4294835-c86c-495c-a741-1aefabf39cfe",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/524c1fe6-c174-4c38-aaa9-1d3ff0784c1b",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/0aae05a7-6459-40e6-99f6-aa1f19dc3672",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/513e5703-665f-442d-9081-333498c5392c",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/7833de5b-fd99-4c68-9de7-cbc74b3f96d1",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/64be9efd-ac89-427a-b0d4-6aa0049d8395",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/9dd48314-63d0-406b-8805-0cae34eed6cd",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/155bd770-5022-4ee5-9d7a-0a68008fa75e",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/7db7eb1e-4ca2-4101-a57a-eb4b7109ece2",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/165759ad-3a21-4e3f-ba53-e1b854416a48",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/0448db69-c8da-477b-967f-855e2a420a01",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/d1ba9950-4b6f-4ddd-8f91-11c96e8d31f6",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/047b08f4-01be-4a66-95d4-ac9028651f61",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/3f71463c-c504-455c-b491-48cfc156dc56",
+        "tiara-media/d5ecae3d-0b4f-427b-90ff-2a3ce9ab7364/e250f6e2-2c07-4432-afc0-9579c6d97020"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+         "office_name": "Broersma Wonen",
+         "full_name": "Daniël de Bont",
+         "office_relative_url": "/makelaar/24067-broersma-wonen/",
+         "image_url": "https://cloud.funda.nl/valentina_media/157/086/921.jpg",
+         "tiara_office_id": 24067,
+         "office_association": "NVM",
+         "employee_id": "38a2142b-5ab2-481a-a377-a1c9c5522095",
+         "office_logo_id": 222582925
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         62500
+        ],
+        "selling_price_range": {
+         "gte": 62500,
+         "lte": 62500
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8241422,
+       "available_media_types": [],
+       "publish_date": "2026-11-24T15:36:02.1259747+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_medium",
+        "has_multiple_pictures",
+        "highlights",
+        "large_photo",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_b",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "search_small_agent_logo",
+        "video",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-van-speijkstraat-pp/44696885/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       8241422
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8141548",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "2d3f87d9-2119-4bde-9331-34b451f5781a",
+         "relative_url": "/makelaar/24852-vondel-makelaars/",
+         "is_primary": true,
+         "logo_id": 141647067,
+         "logo_url": "https://cloud.funda.nl/valentina_media/141/647/067.jpg",
+         "name": "Vondel Makelaars",
+         "association": "NVM",
+         "id": 24852
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Haarlemmerbuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "Westelijke eilanden",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-vierwindenstraat",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/westelijke-eilanden",
+         "amsterdam/wijk-haarlemmerbuurt",
+         "1013cw",
+         "1013",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1013CW",
+        "street_name": "Vierwindenstraat"
+       },
+       "plot_area_range": {
+        "gte": 23,
+        "lte": 23
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/7c39500b-9ce7-4655-9179-cdb57dc50aa9",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/54853db4-fe37-4d44-9f5d-86b01b452deb",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/f8e11c40-4c5d-44ba-959b-893b41bb7c1b",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/45290819-bad1-49cc-88be-8efdd67e4876",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/93c3d054-d0df-4b8c-93bb-a04778cf74ef",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/7e212d12-ad34-4c3d-b205-eb70c199878f",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/c0f9ac0a-8f1b-45c4-9761-d1e896e9d7f1",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/1534cdc5-bf01-42d8-b796-56fc8d581fec",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/76270e03-ef34-4882-8d7b-29e8d637d09c",
+        "tiara-media/e161c83b-8456-47b2-8a61-d9b5bbc40497/8102a1dc-d314-481e-92fd-729e39041ae1"
+       ],
+       "energy_label": "unknown",
+       "agent_personal_contact": [
+        {
+         "office_id": "2d3f87d9-2119-4bde-9331-34b451f5781a",
+         "office_name": "Vondel Makelaars",
+         "full_name": "Christoph Schram",
+         "office_relative_url": "/makelaar/24852-vondel-makelaars/",
+         "image_url": "https://cloud.funda.nl/valentina_media/176/576/783.jpg",
+         "tiara_office_id": 24852,
+         "office_association": "NVM",
+         "employee_id": "61b48d17-51f2-4adb-af22-74ca2b694769",
+         "office_logo_id": 141647067
+        }
+       ],
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         65000
+        ],
+        "selling_price_range": {
+         "gte": 65000,
+         "lte": 65000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "plot_area": [
+        23
+       ],
+       "id": 8141548,
+       "available_media_types": [],
+       "publish_date": "2026-09-08T16:27:07.9066574+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-vierwindenstraat/44596901/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       8141548
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8122708",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "4832538a-479f-4126-b4d1-896acc39ee5c",
+         "relative_url": "/makelaar/24079-makelaardij-van-der-linden-amsterdam/",
+         "is_primary": true,
+         "logo_id": 143623233,
+         "logo_url": "https://cloud.funda.nl/valentina_media/143/623/233.jpg",
+         "name": "Makelaardij Van der Linden Amsterdam",
+         "association": "NVM",
+         "id": 24079
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "IJburg-West",
+        "city": "Amsterdam",
+        "neighbourhood": "Joris Ivenspleinbuurt",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-johan-van-der-keukenstraat-89",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/joris-ivenspleinbuurt",
+         "amsterdam/wijk-ijburg-west",
+         "1087bn",
+         "1087",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1087BN",
+        "street_name": "Johan van der Keukenstraat 89"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/2c57306a-eb45-4317-8d24-b2e53a4e46de",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/2b0b07fd-18e8-4f66-9f01-8b50180a45ce",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/f7d26a6b-bf80-4a77-b643-76438c3730b8",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/3ee9f024-b156-44d6-b477-169c05726142",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/138ecda7-143a-4c76-8a60-ea9dd08bd4ff",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/c35873e4-a019-4a72-a5a7-2842265aaac6",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/efcf596e-e19c-4526-bad0-7318d33e8974",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/ebc64a28-e339-4e67-8e04-a0d80aa064cb",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/f4979d76-39c8-4592-b317-54aa940aec56",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/67439e18-d43d-465d-bc45-f7f71d89265f",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/6b1ed182-8648-48f4-8f21-6b992c6f43ea",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/698ce400-fd2c-4571-b97a-a3142a95b697",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/a0bb9b08-21ea-4a82-8a47-6b8410fa56cb",
+        "tiara-media/20d52dab-3156-4671-a0d3-25f277a7b47e/a3ba8730-4a53-4560-a46e-2ae98153843e"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         22500
+        ],
+        "selling_price_range": {
+         "gte": 22500,
+         "lte": 22500
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8122708,
+       "available_media_types": [],
+       "publish_date": "2026-08-27T07:00:04.9592381+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-johan-van-der-keukenstraat-89/44577161/",
+       "status": "under_bid"
+      },
+      "sort": [
+       16700,
+       8122708
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8083269",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "820b5fba-8b60-405f-ab1b-ac8b23f3b67d",
+         "relative_url": "/makelaar/24749-zelfverkopennl/",
+         "is_primary": true,
+         "logo_id": 140974303,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/974/303.jpg",
+         "name": "Zelfverkopen.nl",
+         "association": "NVM",
+         "id": 24749
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Buitenveldert-West",
+        "city": "Amsterdam",
+        "neighbourhood": "Buitenveldert-Zuid-Midden",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-van-nijenrodeweg",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/buitenveldert-zuid-midden",
+         "amsterdam/wijk-buitenveldert-west",
+         "1082jk",
+         "1082",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "A",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "794",
+        "postal_code": "1082JK",
+        "street_name": "Van Nijenrodeweg"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/6f609eeb-3024-4851-8042-98427ef7068c",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/0c3e5d4f-398d-4125-b129-1735589bffe7",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/613a64dd-4a3d-4205-b202-b6c503d433d1",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/1b0b8309-408d-4070-a9dc-1ff13f64366f",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/cdc41c8f-bb09-4256-993a-08c0630dd47b",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/ad53b7fe-ff13-47d7-a874-f3d6c55aae1c",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/0781e6f8-c42a-45d9-b1ef-785485656a7e",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/faaa504a-8e26-4ae5-9056-afeca76a2f53",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/fd3c23af-b4de-42b2-b1ad-de2d398c8daf",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/4e5388cb-c262-4e32-bf29-3af99715d9d3",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/d8c26fff-cf9f-4df1-9d2e-28f1a9782683",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/31b119a9-df88-4e76-8004-fdf1aa95c05b",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/ce3709e8-9573-4c85-8b02-6a00ab39cea3",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/41c867f3-5aed-4bd0-a24e-ba986cb6a50c",
+        "tiara-media/66e0e58f-be75-4847-861a-3cbef26ea2ad/01b5811f-6301-4d58-920c-2fab5a8457b7"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         75000
+        ],
+        "selling_price_range": {
+         "gte": 75000,
+         "lte": 75000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 8083269,
+       "available_media_types": [],
+       "publish_date": "2026-07-15T12:30:47.5010807+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-van-nijenrodeweg-794-a/44438622/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       8083269
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8056989",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+         "relative_url": "/makelaar/24067-broersma-wonen/",
+         "is_primary": true,
+         "logo_id": 222582925,
+         "logo_url": "https://cloud.funda.nl/valentina_media/222/582/925.jpg",
+         "name": "Broersma Wonen",
+         "association": "NVM",
+         "id": 24067
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Sloterdijk Nieuw-West",
+        "city": "Amsterdam",
+        "neighbourhood": "Sloterdijk Donauhoek",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-donauweg-11-a-76",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/sloterdijk-donauhoek",
+         "amsterdam/wijk-sloterdijk-nieuw-west",
+         "1043aj",
+         "1043",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1043AJ",
+        "street_name": "Donauweg 11 A 76"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/cd0b604e-1166-4278-928d-4f7223c9afad",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/9683e17c-eea5-4573-9dbc-7ba75c0b92b3",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/7353c633-bc33-4c18-8c69-cae0460682b1",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/7a0cbd02-7f2b-418a-bd45-5c6225df25cb",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/6fcf1179-5f27-416d-9073-476738d56652",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/5765cf3d-87a8-4ec0-b477-242336a87eb8",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/cbb6d715-0cd0-4aff-b074-84be0338d0a3",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/5f649061-4553-4e5a-b5eb-fdd4820e6c81",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/fd2685b2-36ea-48a5-8c4e-b4e96689003f",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/463345e5-0251-4cac-ba7d-f74f3c1442a2",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/5d8860a4-d8dd-4dd0-b076-2f18e2fb7102",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/7d903a7c-0c7f-4637-bbcd-5fea13b568ee",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/a188aeb1-eed8-4d56-b815-61ce3e6fa737",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/7d8e0ebd-0573-4153-be13-ba8a5692aa35",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/62392346-a5ac-4d93-841c-9a90704f12b5",
+        "tiara-media/14ddb4ca-2d70-45fe-9d97-7585114c6949/1f0f7389-621a-4838-bb29-641c420fa156"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         125000
+        ],
+        "selling_price_range": {
+         "gte": 125000,
+         "lte": 125000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "id": 8056989,
+       "available_media_types": [],
+       "publish_date": "2026-06-23T11:34:49.8293084+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-donauweg-11-a-76/44401342/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       8056989
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8056978",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+         "relative_url": "/makelaar/24067-broersma-wonen/",
+         "is_primary": true,
+         "logo_id": 222582925,
+         "logo_url": "https://cloud.funda.nl/valentina_media/222/582/925.jpg",
+         "name": "Broersma Wonen",
+         "association": "NVM",
+         "id": 24067
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Sloterdijk Nieuw-West",
+        "city": "Amsterdam",
+        "neighbourhood": "Sloterdijk Donauhoek",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-donauweg-11-a-148",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/sloterdijk-donauhoek",
+         "amsterdam/wijk-sloterdijk-nieuw-west",
+         "1043aj",
+         "1043",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1043AJ",
+        "street_name": "Donauweg 11 A 148"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/52a56696-894b-4aab-ba08-44f4d22c6398",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/a5a40e42-f1cc-46c5-b6a6-0f2e36429a53",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/9c7b6de9-4daa-4697-81dc-6b5ba818126e",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/9800dfd2-9679-4b89-86ef-78ec6dad801c",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/9fdb88cb-cafd-4039-a19a-13bb8e7d3157",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/b71fd14a-0643-41cd-87d8-90bf5c8905e9",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/2106c1d1-2cca-4a81-8a02-6d11f0daade1",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/d83a8251-8398-4891-8d6b-7260d669c21f",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/f2acd30e-2673-468e-96b5-e2f5e92a8925",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/b81d41ec-2fbf-4c69-a42f-187261b5d3a8",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/1a7c3076-4af9-4422-b8a3-61e3ed7b3874",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/dcd37ed9-dcd8-487a-b910-e82e455e3975",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/50610249-cd5f-4434-b1e0-08b252bac5a2",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/8117c1fa-14e4-4216-bf69-c61efde01f33",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/da2743f1-81ba-43c4-9457-0377bf1fd06c",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/e956f8b0-18ab-41ee-88be-9f960e236565",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/3b828373-d4cd-4985-b305-b22841f14b49",
+        "tiara-media/37b0692a-00e7-4a3f-89d5-edc48bea128a/9b4aa387-28ed-471c-a716-e0e7fa1175cb"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         450000
+        ],
+        "selling_price_range": {
+         "gte": 450000,
+         "lte": 450000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "vrij_op_naam"
+       },
+       "zoning": "residential",
+       "id": 8056978,
+       "available_media_types": [],
+       "publish_date": "2026-06-23T11:35:07.3461755+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-donauweg-11-a-148/44401331/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       8056978
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "8022662",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "66978c7e-e88d-41e7-8c6d-bca962fca91e",
+         "relative_url": "/makelaar/81260-kouwen-real-estate/",
+         "is_primary": true,
+         "logo_id": 185881070,
+         "logo_url": "https://cloud.funda.nl/valentina_media/185/881/070.jpg",
+         "name": "KOUWEN Real Estate",
+         "association": "MZV",
+         "id": 81260
+        }
+       ],
+       "promo_text": "Moderne en beveiligde parkeergarage op steenworp van Amsterdam CS",
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Noordelijke IJ-oevers-West",
+        "city": "Amsterdam",
+        "neighbourhood": "Overhoeks",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-badhuiskade",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/overhoeks",
+         "amsterdam/wijk-noordelijke-ij-oevers-west",
+         "1031kv",
+         "1031",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "351",
+        "postal_code": "1031KV",
+        "street_name": "Badhuiskade"
+       },
+       "blikvanger": {
+        "enabled": false
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/4a117c31-a3a2-4280-b102-dc7c60d3079c",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/0b0fda24-ef49-4213-8c4e-7cac2a015346",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/7242e688-a406-430a-98e0-22dc628949cc",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/74fbeef3-a6a5-4c2b-b6ab-f6b2f8e753a6",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/4c322851-a709-417b-a454-84b854f1efdb",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/692fbb5a-aa6f-48cb-a841-7ef483cdd4b7",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/231f0355-a1df-42b5-8f20-624b2f3ebd92",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/43ff9247-bdf6-42c1-bac3-f9585cc39a86",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/dde9b948-0ee7-4cc3-9e06-4a367b245d57",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/bd6cd657-a720-4390-b37c-5be1c63e3441",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/2d2edee9-6dcd-47d2-a570-d4001b32ccc3",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/4a1edd10-ae49-44b7-9230-895484e3923b",
+        "tiara-media/2848372d-bd3c-40dd-be0b-09c2cc9c71dd/17f68846-deea-4dee-b51d-37b4e4879076"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy",
+        "rent"
+       ],
+       "price": {
+        "selling_price": [
+         60500
+        ],
+        "selling_price_range": {
+         "gte": 60500,
+         "lte": 60500
+        },
+        "selling_price_type": "regular",
+        "rent_price_condition": "per_month",
+        "rent_price": [
+         292
+        ],
+        "rent_price_range": {
+         "gte": 292,
+         "lte": 292
+        },
+        "selling_price_condition": "vrij_op_naam",
+        "rent_price_type": "regular"
+       },
+       "zoning": "residential",
+       "id": 8022662,
+       "available_media_types": [],
+       "publish_date": "2026-05-29T15:34:59.8330771+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "extra_large_photo",
+        "extra_photos",
+        "floorplan",
+        "foto360",
+        "gallery_scroll_large",
+        "has_multiple_pictures",
+        "highlights",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "multiple_pictures",
+        "preview_gallery",
+        "promo_text",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_a",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "saved_search_push_notification_photo",
+        "search_large_agent_logo",
+        "search_personal_contact_block",
+        "video",
+        "viewing_planner",
+        "virtual_staging",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koophuur/amsterdam/parkeergelegenheid-badhuiskade-351/80831661/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       8022662
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7683101",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "a8357f31-c0fc-496d-bd44-8b09754e2422",
+         "relative_url": "/makelaar/24067-broersma-wonen/",
+         "is_primary": true,
+         "logo_id": 222582925,
+         "logo_url": "https://cloud.funda.nl/valentina_media/222/582/925.jpg",
+         "name": "Broersma Wonen",
+         "association": "NVM",
+         "id": 24067
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Houthavens",
+        "city": "Amsterdam",
+        "neighbourhood": "Houthavens-West",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-wiborgeiland",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/houthavens-west",
+         "amsterdam/wijk-houthavens",
+         "1014zc",
+         "1014",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "163",
+        "postal_code": "1014ZC",
+        "street_name": "Wiborgeiland"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "valentina_media/215/599/670.jpg",
+        "valentina_media/215/599/674.jpg",
+        "valentina_media/215/599/678.jpg",
+        "valentina_media/215/599/681.jpg",
+        "valentina_media/215/599/685.jpg",
+        "valentina_media/215/599/689.jpg",
+        "valentina_media/215/599/692.jpg",
+        "valentina_media/215/599/695.jpg",
+        "valentina_media/215/599/698.jpg",
+        "valentina_media/215/599/700.jpg"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         55000
+        ],
+        "selling_price_range": {
+         "gte": 55000,
+         "lte": 55000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 7683101,
+       "available_media_types": [],
+       "publish_date": "2025-08-22T18:30:01.8870000+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-wiborgeiland-163/43038564/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       7683101
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7672011",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "2d264037-896c-4376-b9af-66fdf37b7e34",
+         "relative_url": "/makelaar/12299-kolt-makelaardij/",
+         "is_primary": true,
+         "logo_id": 146605414,
+         "logo_url": "https://cloud.funda.nl/valentina_media/146/605/414.jpg",
+         "name": "Kolt Makelaardij",
+         "association": "NVM",
+         "id": 12299
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Oostelijk Havengebied",
+        "city": "Amsterdam",
+        "neighbourhood": "KNSM-eiland",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-knsm-laan-pp-skydome",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/knsm-eiland",
+         "amsterdam/wijk-oostelijk-havengebied",
+         "1019lg",
+         "1019",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1019LG",
+        "street_name": "KNSM-laan PP Skydome"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "valentina_media/215/080/475.jpg",
+        "valentina_media/215/080/463.jpg",
+        "valentina_media/215/080/465.jpg",
+        "valentina_media/215/080/467.jpg",
+        "valentina_media/215/080/469.jpg",
+        "valentina_media/215/080/471.jpg",
+        "valentina_media/215/080/473.jpg",
+        "valentina_media/215/080/477.jpg",
+        "valentina_media/215/080/479.jpg",
+        "valentina_media/215/080/481.jpg"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         40000
+        ],
+        "selling_price_range": {
+         "gte": 40000,
+         "lte": 40000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 7672011,
+       "available_media_types": [],
+       "publish_date": "2025-08-13T13:45:03.2430000+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-knsm-laan-pp-skydome/43027474/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       7672011
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7617781",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "faee983c-8e5d-4c6c-ab74-58b0a6112985",
+         "relative_url": "/makelaar/24550-van-de-steege-makelaarsgroep-amsterdam-west/",
+         "is_primary": true,
+         "logo_id": 140948688,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/948/688.jpg",
+         "name": "Van de Steege Makelaarsgroep Amsterdam-West",
+         "association": "NVM",
+         "id": 24550
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "De Punt",
+        "city": "Amsterdam",
+        "neighbourhood": "Dijkgraafpleinbuurt",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-dijkgraafplein-pp04",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/dijkgraafpleinbuurt",
+         "amsterdam/wijk-de-punt",
+         "1069en",
+         "1069",
+         "regio-groot-amsterdam"
+        ],
+        "municipality": "Amsterdam",
+        "is_bag_address": false,
+        "postal_code": "1069EN",
+        "street_name": "Dijkgraafplein PP04"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "valentina_media/212/387/116.jpg",
+        "valentina_media/212/387/119.jpg",
+        "valentina_media/212/387/121.jpg",
+        "valentina_media/212/387/124.jpg",
+        "valentina_media/212/387/127.jpg",
+        "valentina_media/212/387/130.jpg",
+        "valentina_media/212/387/133.jpg",
+        "valentina_media/212/387/135.jpg",
+        "valentina_media/212/387/209.jpg",
+        "valentina_media/212/387/211.jpg",
+        "valentina_media/212/387/212.jpg",
+        "valentina_media/212/387/224.jpg",
+        "valentina_media/212/387/215.jpg",
+        "valentina_media/212/387/217.jpg",
+        "valentina_media/212/387/219.jpg",
+        "valentina_media/212/387/221.jpg"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         20500
+        ],
+        "selling_price_range": {
+         "gte": 20500,
+         "lte": 20500
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 7617781,
+       "available_media_types": [],
+       "publish_date": "2025-06-20T15:53:50.7930000+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-dijkgraafplein-pp04/43062144/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       7617781
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "7515998",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "022fda2a-e01b-41a2-aa36-4ea8c83f2d75",
+         "relative_url": "/makelaar/24545-booij-makelaardij-amsterdam/",
+         "is_primary": true,
+         "logo_id": 140974688,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/974/688.jpg",
+         "name": "Booij Makelaardij Amsterdam",
+         "association": "NVM",
+         "id": 24545
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Haarlemmerbuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "Haarlemmerbuurt-West",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-brouwersgracht",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/haarlemmerbuurt-west",
+         "amsterdam/wijk-haarlemmerbuurt",
+         "1013he",
+         "1013",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "A",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "230",
+        "postal_code": "1013HE",
+        "street_name": "Brouwersgracht"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "valentina_media/207/694/372.jpg",
+        "valentina_media/207/694/374.jpg",
+        "valentina_media/207/694/377.jpg",
+        "valentina_media/207/694/378.jpg",
+        "valentina_media/207/694/380.jpg",
+        "valentina_media/207/694/381.jpg",
+        "valentina_media/207/694/382.jpg",
+        "valentina_media/207/694/383.jpg",
+        "valentina_media/207/694/384.jpg",
+        "valentina_media/207/694/385.jpg"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         125000
+        ],
+        "selling_price_range": {
+         "gte": 125000,
+         "lte": 125000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 7515998,
+       "available_media_types": [],
+       "publish_date": "2025-04-04T15:52:15.2370000+02:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-brouwersgracht-230-a/43960351/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       7515998
+      ]
+     },
+     {
+      "_index": "search-listings-prod-20261020133717",
+      "_id": "6288043",
+      "_score": null,
+      "_source": {
+       "agent": [
+        {
+         "office_id": "022fda2a-e01b-41a2-aa36-4ea8c83f2d75",
+         "relative_url": "/makelaar/24545-booij-makelaardij-amsterdam/",
+         "is_primary": true,
+         "logo_id": 140974688,
+         "logo_url": "https://cloud.funda.nl/valentina_media/140/974/688.jpg",
+         "name": "Booij Makelaardij Amsterdam",
+         "association": "NVM",
+         "id": 24545
+        }
+       ],
+       "address": {
+        "country": "NL",
+        "province": "Noord-Holland",
+        "wijk": "Haarlemmerbuurt",
+        "city": "Amsterdam",
+        "neighbourhood": "Haarlemmerbuurt-West",
+        "identifiers": [
+         "nl",
+         "amsterdam/straat-brouwersgracht",
+         "amsterdam",
+         "gemeente-amsterdam",
+         "provincie-noord-holland",
+         "amsterdam/haarlemmerbuurt-west",
+         "amsterdam/wijk-haarlemmerbuurt",
+         "1013he",
+         "1013",
+         "regio-groot-amsterdam"
+        ],
+        "house_number_suffix": "A-17",
+        "municipality": "Amsterdam",
+        "is_bag_address": true,
+        "house_number": "230",
+        "postal_code": "1013HE",
+        "street_name": "Brouwersgracht"
+       },
+       "object_type": "parking",
+       "photo_image_id": [
+        "valentina_media/155/913/369.jpg",
+        "valentina_media/155/913/362.jpg",
+        "valentina_media/155/913/363.jpg",
+        "valentina_media/155/913/361.jpg",
+        "valentina_media/155/913/366.jpg",
+        "valentina_media/155/913/371.jpg",
+        "valentina_media/155/913/370.jpg",
+        "valentina_media/155/913/365.jpg",
+        "valentina_media/155/913/364.jpg",
+        "valentina_media/155/913/368.jpg"
+       ],
+       "energy_label": "unknown",
+       "type": "single",
+       "offering_type": [
+        "buy"
+       ],
+       "price": {
+        "selling_price": [
+         110000
+        ],
+        "selling_price_range": {
+         "gte": 110000,
+         "lte": 110000
+        },
+        "selling_price_type": "regular",
+        "selling_price_condition": "kosten_koper"
+       },
+       "zoning": "residential",
+       "id": 6288043,
+       "available_media_types": [],
+       "publish_date": "2022-03-16T14:10:19.0630000+01:00",
+       "product_entitlement": [
+        "agent_name",
+        "agent_profile_link",
+        "all_characteristics",
+        "association_logo",
+        "brochure",
+        "comparable_objects_list",
+        "has_multiple_pictures",
+        "ldp_agent_logo",
+        "ldp_personal_contact_block",
+        "map_result_price_marker",
+        "medium_photo",
+        "multiple_pictures",
+        "promotional_products_eligibility",
+        "publication",
+        "ranking_position_c",
+        "saved_search_email_photo",
+        "saved_search_push_notification",
+        "viewing_planner",
+        "virtual_tour"
+       ],
+       "object_detail_page_relative_url": "/detail/koop/amsterdam/parkeergelegenheid-brouwersgracht-230-a-17/42633406/",
+       "status": "none"
+      },
+      "sort": [
+       16700,
+       6288043
+      ]
+     }
+    ]
+   },
+   "status": 200
+  }
+ ]
+}

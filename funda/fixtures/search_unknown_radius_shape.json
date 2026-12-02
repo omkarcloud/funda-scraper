@@ -1,0 +1,18 @@
+{
+ "took": 1,
+ "responses": [
+  {
+   "error": {
+    "root_cause": [
+     {
+      "type": "illegal_argument_exception",
+      "reason": "Shape with ID [zzzqqq-0] not found"
+     }
+    ],
+    "type": "illegal_argument_exception",
+    "reason": "Shape with ID [zzzqqq-0] not found"
+   },
+   "status": 400
+  }
+ ]
+}
